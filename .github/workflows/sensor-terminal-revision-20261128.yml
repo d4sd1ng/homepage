@@ -30,8 +30,8 @@ jobs:
             apt-get update -qq
             apt-get install -y -qq --no-install-recommends kicad
             board=/workspace/hardware/terminal_block_revision/sensor_terminal_routing_CANDIDATE_NOT_FOR_ORDER.kicad_pcb
-            kicad-cli pcb export svg --help
-            kicad-cli pcb export svg --layers F.Cu,F.Silkscreen,F.Fab,Edge.Cuts --page-size-mode 2 --output /reports/sensor.svg "$board"
+
+            kicad-cli pcb export svg --mode-single --layers F.Cu,F.Silkscreen,F.Fab,Edge.Cuts --page-size-mode 2 --output /reports/sensor.svg "$board"
           '
           python3 - <<'PY'
           import pathlib,base64,zlib
