@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
+<link rel="stylesheet" href="survey.css">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>KI-Systeme für den Mittelstand | Nurovelle</title>
@@ -4152,28 +4153,45 @@ void main(){
 
 
 <!-- Exit-Intent Survey Start -->
-<div id="exit-survey" style="position:fixed; inset:0; background:rgba(0,0,0,0.8); display:none; align-items:center; justify-content:center; color:#fff; font-family:'Inter', sans-serif; z-index:99999;">
-  <div style="background:#121212; border:1px solid #c5a059; padding:32px; border-radius:12px; max-width:400px; width:90%; box-shadow:0 10px 30px rgba(0,0,0,0.5);">
-    <h3 style="margin:0 0 16px; font-family:'Exo 2', sans-serif; font-size:20px; color:#c5a059;">Fast zu früh!</h3>
-    <p style="margin-bottom:20px; font-size:15px; opacity:0.9;">Was hält dich davon ab, Nurovelle heute zu starten?</p>
-    <textarea id="exit-response" style="width:100%; padding:10px; margin-bottom:16px; background:#1a1a1a; color:#fff; border:1px solid #333; border-radius:6px; min-height:80px;"></textarea>
-    <button id="exit-submit" style="width:100%; padding:10px; background:#c5a059; color:#000; border:none; border-radius:6px; font-weight:bold; cursor:pointer;">Absenden</button>
+<div id="exit-survey">
+  <div class="modal-content">
+    <h3>Fast zu früh!</h3>
+    <p>Was hält dich davon ab, Nurovelle heute zu starten?</p>
+    <textarea id="exit-response"></textarea>
+    <button id="exit-submit">Absenden</button>
   </div>
 </div>
+<!-- Exit-Intent Survey End -->
+<!-- Post-Purchase Survey Start -->
+<div id="pp-survey">
+  <div class="modal-content">
+    <h3>Was hat dich fast vom Kauf abgehalten?</h3>
+    <textarea id="pp-response"></textarea>
+    <button id="pp-submit">Absenden</button>
+  </div>
+</div>
+<button id="pp-feedback-trigger">Feedback?</button>
 <script>
-  let exitIntentTriggered = false;
+  // Exit-intent
+  let exitTriggered = false;
   document.addEventListener("mousemove", (e) => {
-    if (e.clientY < 40 && !exitIntentTriggered) {
-      exitIntentTriggered = true;
+    if (e.clientY < 40 && !exitTriggered) {
+      exitTriggered = true;
       document.getElementById("exit-survey").style.display = "flex";
     }
   });
-  document.getElementById("exit-submit").addEventListener("click", () => {
-    console.log("Exit feedback:", document.getElementById("exit-response").value);
+  document.getElementById("exit-submit").onclick = () => {
+    console.log("Exit:", document.getElementById("exit-response").value);
     document.getElementById("exit-survey").style.display = "none";
-  });
+  };
+  // Post-purchase
+  document.getElementById("pp-feedback-trigger").onclick = () => document.getElementById("pp-survey").style.display = "flex";
+  document.getElementById("pp-submit").onclick = () => {
+    console.log("Post-Purchase:", document.getElementById("pp-response").value);
+    document.getElementById("pp-survey").style.display = "none";
+  };
 </script>
-<!-- Exit-Intent Survey End -->
+<!-- Post-Purchase Survey End -->
 
 
 </body>
