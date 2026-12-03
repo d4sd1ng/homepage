@@ -602,6 +602,46 @@ h1, main > section > .section-inner > h2 {
 @media (max-width: 640px) {
   .label-list { column-count: 1; }
 }
+
+
+/* ==========================================================================
+   CRO: Guarantee Bar Styles
+   ========================================================================== */
+.nv-guarantee-bar {
+  background: var(--nv-matte-black);
+  border-bottom: 2px solid var(--nv-gold-highlight);
+  padding: 10px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.nv-guarantee-bar__inner {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--side);
+  font-size: var(--t-fliesstext);
+}
+.nv-guarantee-bar__label {
+  color: var(--nv-gold-highlight);
+  font-weight: 700;
+  font-family: "Exo 2", Inter, Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: var(--t-kicker-sektion);
+}
+.nv-guarantee-bar__item {
+  color: var(--color-text-light);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.nv-guarantee-bar__item strong { color: var(--nv-gold-highlight); }
+.nv-guarantee-bar__item--highlight { color: var(--nv-gold-highlight); }
 </style>
 
 <link rel="canonical" href="https://nurovelle.de/homepage/paket-buero.html" />
@@ -689,8 +729,19 @@ h1, main > section > .section-inner > h2 {
   </div>
 </header>
 <main id="inhalt">
+<!-- CRO: Sticky Guarantee Bar -->
+<div style="background: #121212; border-bottom: 2px solid #c5a059; padding: 10px 0; position: sticky; top: 0; z-index: 100; font-family: 'Inter', sans-serif;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: center; padding: 0 20px; font-size: 14px;">
+    <span style="color: #c5a059; font-weight: bold; font-family: 'Exo 2', sans-serif;">🛡️ Garantie:</span>
+    <span style="color: #fff;"><strong>399 € einmalig</strong> · <strong>69 €/Monat kündbar</strong> (nach 12 Mt.)</span>
+    <span style="color: #c5a059;">✓ Software gehört Ihnen</span>
+    <span style="color: #c5a059;">✓ 30 Tage Geld-zurück auf Einrichtung</span>
+    <span style="color: #c5a059;">✓ DSGVO-konform · Server DE · Keine US-Cloud</span>
+    <span style="color: #c5a059;">✓ E-Mail Support &lt;24h</span>
+  </div>
+</div>
 <!-- ============================ HERO ============================ -->
-<section class="section section--landing"><div class="section-inner detail-hero"><div><div class="kicker">Büropaket</div><h1>Eine Anmeldung statt vier Programme – kein Datensalat.</h1><p class="sub">Für kleine und mittlere Betriebe mit einem klassischen Büroalltag: Posteingang, Bewertungen, internes Wissen, Onboarding.</p><p class="lead">Vier Handgriffe, die im Büroalltag jeden Tag anfallen – in einem Programm, das Ihnen gehört. Eine Anmeldung, eine Oberfläche, eine Datenbank. Keine vier Programme, kein Datensalat.</p><div class="actions"><a class="btn" href="#preis">Büropaket anfragen</a></div></div><div class="visual-card visual-card--empty" aria-hidden="true"><!-- Platzhalter fuer die Workflow-Grafik dieser Seite. Zum Einsetzen den Kommentar durch die Grafik ersetzen: <picture><source srcset="assets/detail_pages_grafics/DATEI.webp" type="image/webp" /><img src="assets/detail_pages_grafics/DATEI.png" alt="Ablauf" /></picture> --></div></div></section>
+<section class="section section--landing"><div class="section-inner detail-hero"><div><div class="kicker">Büropaket</div><h1>Eine Anmeldung statt vier Programme – kein Datensalat.</h1><p class="sub">Für kleine und mittlere Betriebe mit einem klassischen Büroalltag: Posteingang, Bewertungen, internes Wissen, Onboarding.</p><p class="lead">Vier Handgriffe, die im Büroalltag jeden Tag anfallen – in einem Programm, das Ihnen gehört. Eine Anmeldung, eine Oberfläche, eine Datenbank. Keine vier Programme, kein Datensalat.</p><div class="actions"><a class="btn" href="#preis">Bürounverbindlich starten</a></div></div><div class="visual-card visual-card--empty" aria-hidden="true"><!-- Platzhalter fuer die Workflow-Grafik dieser Seite. Zum Einsetzen den Kommentar durch die Grafik ersetzen: <picture><source srcset="assets/detail_pages_grafics/DATEI.webp" type="image/webp" /><img src="assets/detail_pages_grafics/DATEI.png" alt="Ablauf" /></picture> --></div></div></section>
 <!-- ===== cards ===== -->
 <section class="section section--landing"><div class="section-inner content-grid"><article class="panel"><h2>Was ist das Büropaket?</h2><p>Ein fertiges Programm für Posteingang, Bewertungsanfragen, internes Wissen und Onboarding-Checklisten. Jede Nachricht bekommt sofort eine Kategorie und eine Dringlichkeit, jede Zuordnung lässt sich mit einem Klick korrigieren.</p></article><article class="panel summary"><h2>Ihnen gehört das Werkzeug</h2><p>Software und Daten liegen in Ihrer eigenen, getrennten Instanz auf Ihrem eigenen kleinen EU-Server in Deutschland. Kein zentraler Dienst eines Anbieters, keine geteilte Datenbank.</p><p>Die Software läuft auch ohne den Anbieter weiter. Auf Wunsch übernimmt der Anbieter per Servicevertrag die Aktualisierungen.</p></article></div></section>
 <!-- ===== ausgangslage ===== -->
@@ -783,7 +834,7 @@ h1, main > section > .section-inner > h2 {
 </ul>
 </article>
 <p class="text text--after">Haben Sie bereits ein Paket von uns, läuft ein weiteres auf derselben Installation mit: dann 349 € einmalig und 39 € je Monat statt der Preise oben.</p>
-<div class="actions"><a class="btn" href="index.html#kontakt">Büropaket anfragen</a><a class="btn" href="https://calendly.com/d4sd1ng/30min" target="_blank" rel="noopener">Erstgespräch vereinbaren</a></div>
+<div class="actions"><a class="btn" href="index.html#kontakt">Bürounverbindlich starten</a><a class="btn" href="https://calendly.com/d4sd1ng/30min" target="_blank" rel="noopener">Erstgespräch vereinbaren</a></div>
 </div></section>
 <!-- ===== faq ===== -->
 <section class="section" id="faq"><div class="section-inner">

@@ -1842,6 +1842,24 @@ canvas.nv-step-viz {
  .nv-pack__intro, .nv-pack__subtitle { max-width: 100%; }
  .nv-pack__inner > .seo-placement, .downloads-section .section-head > .seo-placement { top: auto; left: auto; right: auto; margin-bottom: 12px; }
 }
+
+
+/* ==========================================================================
+   CRO: Comparison Table Styles
+   ========================================================================== */
+.nv-pack__comparison { margin-top: 48px; overflow-x: auto; }
+.nv-pack__comparison table { width: 100%; border-collapse: collapse; font-family: "Inter", Arial, sans-serif; font-size: var(--t-fliesstext); }
+.nv-pack__comparison thead tr { background: var(--nv-matte-black); border-bottom: 2px solid var(--nv-gold-highlight); }
+.nv-pack__comparison th { padding: 16px 12px; text-align: left; color: var(--nv-gold-highlight); font-family: "Exo 2", Inter, Arial, sans-serif; font-weight: 600; font-size: var(--t-kicker-sektion); letter-spacing: 0.08em; text-transform: uppercase; }
+.nv-pack__comparison th:not(:first-child) { text-align: center; }
+.nv-pack__comparison tbody tr { border-bottom: 1px solid rgba(255,255,255,0.08); }
+.nv-pack__comparison tbody tr:nth-child(even) { background: rgba(255,255,255,0.02); }
+.nv-pack__comparison td { padding: 12px; color: var(--color-text-light); }
+.nv-pack__comparison td:first-child { font-weight: 500; color: var(--color-text-muted); }
+.nv-pack__comparison td:not(:first-child) { text-align: center; }
+.nv-pack__comparison .check { color: var(--nv-gold-highlight); font-weight: 600; }
+.nv-pack__comparison .price { color: var(--nv-gold-highlight); font-weight: 700; font-size: var(--t-kartentitel); }
+.nv-pack__comparison .small { font-size: 12px; color: var(--color-text-muted); }
 </style>
 
 <meta name="description" content="Nurovelle entwickelt KI-Agenten, Automatisierungen und Software für den Mittelstand — von der kostenlosen Potenzialanalyse bis zum laufenden System." />
@@ -2223,8 +2241,79 @@ canvas.nv-step-viz {
           </span>
         </a>
       </article>
+
     </div>
-    <p class="nv-pack__note">Einführungspreis, gültig für Abschlüsse bis 31.12.2026. Alle Beträge netto zzgl. 19 % MwSt. Der Servicevertrag umfasst Sicherheits- und Funktionsaktualisierungen, Fehlerbehebung und Unterstützung per E-Mail; Mindestlaufzeit 12 Monate, danach monatlich kündbar. Die Software gehört Ihnen und läuft auch ohne Servicevertrag weiter. Nicht enthalten, weil es direkt auf Ihren Namen läuft: der Server (empfohlen 4 Kerne / 8 GB, Standort Deutschland) sowie Versandgebühren Ihres Nachrichtenanbieters. Ein weiteres Paket auf derselben Installation kostet 349 € einmalig und 39 € je Monat.</p>
+    <!-- CRO: 3-Tier Comparison Table -->
+    <div class="nv-pack__comparison">
+      <table>
+        <thead>
+          <tr>
+            <th>Merkmal</th>
+            <th>Betreuungspaket</th>
+            <th>Handwerkspaket</th>
+            <th>Büropaket</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Einrichtung (einmalig)</td>
+            <td class="price">799 €</td>
+            <td class="price">799 €</td>
+            <td class="price">399 €</td>
+          </tr>
+          <tr>
+            <td>Servicevertrag (monatlich, kündbar)</td>
+            <td class="price">69 €</td>
+            <td class="price">69 €</td>
+            <td class="price">69 €</td>
+          </tr>
+          <tr>
+            <td>Kernfunktionen (je 4 Handgriffe)</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+          </tr>
+          <tr>
+            <td>Eigener Server in DE (Ihnen gehört die Software)</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+          </tr>
+          <tr>
+            <td>Läuft ohne Servicevertrag weiter</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+          </tr>
+          <tr>
+            <td>30 Tage Geld-zurück-Garantie auf Einrichtung</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+          </tr>
+          <tr>
+            <td>DSGVO-konform / Keine US-Cloud</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+          </tr>
+          <tr>
+            <td>E-Mail-Support (&lt;24h Reaktionszeit)</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+          </tr>
+          <tr>
+            <td>Zusatzpaket auf gleicher Installation</td>
+            <td class="small">349 € / 39 € mtl.</td>
+            <td class="small">349 € / 39 € mtl.</td>
+            <td class="small">349 € / 39 € mtl.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="nv-pack__note">Einführungspreis bis 31.12.2026, netto zzgl. 19 % MwSt. Servicevertrag: Mindestlaufzeit 12 Monate, dann monatlich kündbar. Software gehört Ihnen und läuft ohne Vertrag weiter. Server (empf. 4 Kerne/8 GB, DE) &amp; Versandkosten separat.</p>
+
   </div>
 </section>
 
