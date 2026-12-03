@@ -1,0 +1,36 @@
+
+/* Nurovelle Survey Modals - Brand-Aligned */
+#exit-survey, #pp-survey {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.8);
+    display: none; align-items: center; justify-content: center;
+    color: #fff; font-family: "Inter", Arial, sans-serif;
+    z-index: 99999;
+}
+#exit-survey .modal-content, #pp-survey .modal-content {
+    background: #121212; border: 1px solid #c5a059;
+    padding: 32px; border-radius: 12px;
+    max-width: 400px; width: 90%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+#exit-survey h3, #pp-survey h3 {
+    margin: 0 0 16px; font-family: "Exo 2", Inter, Arial, sans-serif;
+    font-size: 20px; color: #c5a059;
+}
+#exit-survey textarea, #pp-survey textarea {
+    width: 100%; padding: 10px; margin-bottom: 16px;
+    background: #1a1a1a; color: #fff;
+    border: 1px solid #333; border-radius: 6px;
+    min-height: 80px; box-sizing: border-box;
+}
+#exit-survey button, #pp-survey button {
+    width: 100%; padding: 10px; background: #c5a059;
+    color: #000; border: none; border-radius: 6px;
+    font-weight: bold; cursor: pointer;
+}
+#pp-feedback-trigger {
+    position: fixed; bottom: 24px; right: 24px;
+    z-index: 10000; padding: 10px 16px;
+    background: #c5a059; color: #000;
+    border: none; border-radius: 6px;
+    font-weight: bold; cursor: pointer;
+}
