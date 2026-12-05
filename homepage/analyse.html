@@ -246,18 +246,18 @@ main h3 { font: var(--w-zwischentitel) var(--t-zwischentitel)/1.2 "Exo 2",Inter,
 .analysis-layout { display: grid; grid-template-columns: 500px minmax(0,1fr); align-items: center; gap: 90px; margin-top: 52px; width: 100%; }
 .form-panel { width: 100%; min-width: 0; border: 1.25px solid transparent; border-radius: 10px; background-image: linear-gradient(#080B09,#080B09), var(--gold-3); background-origin: border-box; background-clip: padding-box, border-box; padding: 13px; }
 .form-panel h3 { font-size: 24px; line-height: 1.05; margin-bottom: 16px; text-transform: uppercase; background: var(--gold-1); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
-.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; width: 100%; }
+#nurovelle-analysis-form .form-section { min-width: 0; margin: 0 0 20px; padding: 0; border: 0; }
+#nurovelle-analysis-form .form-section legend { margin-bottom: 12px; padding: 0; font-family: "Inter",Arial,sans-serif; font-weight: 600; }
+.form-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; width: 100%; }
 .form-grid > * { min-width: 0; width: 100%; }
-.form-grid input, .form-grid select, .form-grid textarea { height: 40px; border: 1px solid rgba(240,160,90,.82); border-radius: 5px; background: rgba(235,235,226,.96); color: #111; font-family: "Inter",Arial,sans-serif; font-size: 13px; font-weight: 500; padding: 0 10px; outline: none; }
+#nurovelle-analysis-form .form-field--textarea { grid-column: 1/-1; }
+#nurovelle-analysis-form .form-field__label { display: block; margin-bottom: 6px; font-family: "Inter",Arial,sans-serif; font-size: 14px; line-height: 1.5; }
+.form-grid input, .form-grid select, .form-grid textarea { display: block; box-sizing: border-box; width: 100%; min-width: 0; height: 48px; border: 1px solid rgba(240,160,90,.82); border-radius: 5px; background: rgba(235,235,226,.96); color: #111; font-family: "Inter",Arial,sans-serif; font-size: 16px; font-weight: 500; padding: 0 10px; outline: none; }
 .form-grid input:focus, .form-grid select:focus, .form-grid textarea:focus { box-shadow: 0 0 0 2px rgba(212,175,55,.34); }
-.form-grid textarea { grid-column: 1/-1; height: 68px; padding-top: 9px; resize: none; }
-.form-grid .hero-cta { grid-column: 1/-1; margin-top: 4px; width: 100%; border: 0; background: none; padding: 0; cursor: pointer; }
-.form-grid .hero-cta .golden-button { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-width: 0; height: 44px; font-size: 13px; line-height: 1.2; }
-.consent-row { grid-column: 1/-1; display: flex; align-items: flex-start; gap: 10px; border: 1px solid rgba(212,175,55,.36); border-radius: 5px; background: #000; padding: 11px 12px; font-size: 12px; line-height: 1.45; color: #aeb7b2; }
-.consent-row input { width: auto; height: auto; flex: 0 0 auto; margin-top: 2px; accent-color: #d4af37; }
-.form-grid input, .form-grid select, .form-grid textarea { height: 40px; border: 1px solid rgba(240,160,90,.82); border-radius: 5px; background: rgba(235,235,226,.96); color: #111; font-family: "Inter",Arial,sans-serif; font-size: 13px; font-weight: 500; padding: 0 10px; outline: none; }
-.form-grid input:focus, .form-grid select:focus, .form-grid textarea:focus { box-shadow: 0 0 0 2px rgba(212,175,55,.34); }
-.form-grid textarea { grid-column: 1/-1; height: 68px; padding-top: 9px; resize: none; }
+.form-grid textarea { grid-column: 1/-1; height: 160px; min-height: 160px; padding: 12px 10px; line-height: 1.5; resize: vertical; }
+#nurovelle-analysis-form .form-field__hint, #nurovelle-analysis-form .form-field__error { display: block; margin-top: 6px; font-size: 12px; line-height: 1.5; }
+#nurovelle-analysis-form .form-field__error:empty { display: none; }
+#nurovelle-analysis-form .consent-row .required-mark { display: inline; }
 .form-grid .hero-cta { grid-column: 1/-1; margin-top: 4px; width: 100%; border: 0; background: none; padding: 0; cursor: pointer; }
 .form-grid .hero-cta .golden-button { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-width: 0; height: 44px; font-size: 13px; line-height: 1.2; }
 .consent-row { grid-column: 1/-1; display: flex; align-items: flex-start; gap: 10px; border: 1px solid rgba(212,175,55,.36); border-radius: 5px; background: #000; padding: 11px 12px; font-size: 12px; line-height: 1.45; color: #aeb7b2; }
@@ -338,6 +338,7 @@ h1, main h2 {\n  -webkit-text-stroke: .6px rgba(255,248,207,.40);\n  background-
   /* Hero und Raster *//* Hero und Raster */
   .detail-hero { grid-template-columns: minmax(0,1fr); gap: 28px; }
   .analysis-layout { grid-template-columns: minmax(0,1fr); gap: 32px; margin-top: 40px; }
+  .form-grid { grid-template-columns: minmax(0,1fr); }
   .pair-grid, .faq-grid { grid-template-columns: minmax(0,1fr); }
   .pair-grid { gap: 16px; }
   .pair { grid-template-columns: minmax(0,1fr); gap: 6px; }

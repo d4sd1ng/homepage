@@ -2896,3 +2896,27 @@ Status: geprüft
 - `tools/analysis_runtime_verification.json`: tatsächliche Testnachweise und PDF-Hash. `tools/analytics/README.md` aktualisiert. `output/pdf/analysedokument-test-2026-12-03.pdf`: echtes Test-PDF aus dem Backend, 14 A4-Seiten.
 - Getestet: Ergebnis-Client lädt echten Bericht mit 13 Befunden, 14 Empfehlungen, Unternehmensdaten, sieben Scores und zwei Roadmap-Phasen. Desktop 1440 x 1000, Mobile 390 x 844, Reduced Motion, keine fehlgeschlagenen Requests und keine JavaScript-Seitenfehler. Genau ein GET zur korrekten Same-Origin-Report-API beim Seitenaufruf; keine unbeabsichtigte Reporterzeugung beim Laden. PDF über vorhandenen `PDF erzeugen`-Button tatsächlich erzeugt, Erfolgsmeldung geprüft, alle 14 Seiten gerendert und als Kontaktbogen angesehen. Keine Texte außerhalb der Seiten und keine internen ROI-Debugdaten im PDF. Homepage, Analyseseite, bestehende Health-API und Analytics-Dashboard nach Deployment auf Erreichbarkeit geprüft.
 - Nicht geändert: Score-/Befund-/Empfehlungsregeln, bestehende Ergebnis- und PDF-Vorlage, übrige Website-Texte und Layouts, Analytics-Einwilligung, Datenbankschema sowie Produktions-Notion-/Newsletter-Konfiguration. Kein Commit oder Push durch diese Arbeit.
+
+## 2026-12-05 - Formularfelder einspaltig und gleichmäßig dimensioniert
+
+Status: geprüft
+
+- `homepage/analyse.html`, bestehender Inline-CSS-Formularbereich: `.form-grid` einspaltig; Eingaben und Auswahllisten volle gemeinsame Breite und 48 px Höhe; Textarea volle Breite, 160 px Höhe und vertikal vergrößerbar. Fehlende Styles für bestehende `.form-section`, `.form-field__label`, `.form-field__hint` und `.form-field__error` auf das Analyseformular begrenzt ergänzt. Doppelte vorhandene Formularregeln innerhalb dieses Bereichs zusammengeführt.
+- HTML, Texte, IDs, Formularfelder, Validierung, Submit-, Übergabe-, Consent-, Honeypot-, Analytics- und Backend-Logik unverändert; Logo und übrige CRO-Optimierungen nicht geändert.
+- Geprüft: Desktop 1440 x 1100 und Mobil 390 x 844 mit Reduced Motion; neun Felder untereinander ohne Überschneidungen, gleiche Breiten und erwartete Höhen; keine JavaScript-Seitenfehler. Vier bestehende Formular-Regressionstests bestanden; Diff ohne Whitespacefehler. Kein neuer Produktions-Lead angelegt. Lokal umgesetzt, nicht deployt.
+
+## 2026-12-05 - Desktopformular zweispaltig
+
+Status: geprüft
+
+- `homepage/analyse.html`: `.form-grid` auf Desktop mit zwei gleich breiten Spalten; `.form-field--textarea` über beide Spalten. Vorhandener Mobil-Breakpoint bis 900 px behält eine Spalte. Einheitliche Feldhöhe 48 px und Textarea-Höhe 160 px erhalten.
+- Texte, HTML-Felder, IDs, Formular-/Validierungs-/Consent-/Honeypot-/Analytics-Logik, Logo und übrige CRO-Optimierungen unverändert.
+- Desktop 1440 x 1100 und Mobil 390 x 844 mit Reduced Motion geprüft: Spaltenpositionen, volle Textarea-Breite, Feldgrößen und keine JavaScript-Seitenfehler. Lokal umgesetzt, nicht deployt.
+
+## 2026-12-05 - Freigegebenes Formular live veröffentlicht
+
+Status: geprüft
+
+- Nach ausdrücklicher Freigabe den Formularblock und seinen CSS-Bereich gezielt in die bestehende Live-Analyseseite übertragen; zugehörige vorhandene `form-validation.js` eingebunden. Sämtliche zuvor vorhandenen Inline-Scripts exakt erhalten. Keine vollständige Übertragung der übrigen lokalen Seite.
+- Live-Dateien vorher unter `/opt/nurovelle-analytics/frontend-backups/20261205T094042Z-approved-form-layout` gesichert. Nur `nurovell_frontend` für die neue statische Datei neu gestartet; Backend, Datenbank und Newsletter-Worker unverändert.
+- Öffentlich ausgeliefertes HTML und Validierungsdatei bytegenau mit den Deployment-Dateien abgeglichen; beide HTTP 200 unter dem bestehenden `/homepage/`-Pfad. Keine Formularanfrage abgesendet.
