@@ -3007,3 +3007,11 @@ Status: geprüft
 - Deployment-Kandidat: Tagline auf allen 34 produktiven Seiten mobil sichtbar; fünf Seitentypen bei 320/390/1440/1920 px mit gleichen Logo-/Textblockhöhen und ohne Kollisionen geprüft. Nur Frontendcontainer für neue statische Assets neu gestartet; Backend, Datenbank und Newsletter-Worker unverändert.
 - Die noch nicht freigegebene Desktop-Hero-CTA-Korrektur und die lokale Feedback-CTA-Verschiebung wurden nicht mit deployt; Vergleichstabelle nicht ergänzt. Unabhängige lokale Assets und Löschungen unberührt.
 - Live-Browserprüfung bestanden: Haupt-/Analyseseite, Impressum, Datenschutz, AGB, Cookie- und Analyse-Rechtshinweise sowie Branchenseite auf Mobil; Analyse, Impressum, Datenschutz und Deep-Analyse auf Desktop. Gemeinsame Höhe 34/40 px (Branchenseiten-Rundung unter 0,5 px), Tagline sichtbar, kein Marken-/CTA-Überlauf. Beide finalen Assets öffentlich HTTP 200.
+
+## 2026-12-05 - Vergleich und CTA-Anpassungen freigegeben und live
+
+Status: geprüft
+
+- Nach ausdrücklicher Deployment-Freigabe Vergleichstabelle aus PR #124 in die bestehende Live-Paketsektion übernommen; vorhandenen goldenen Feedback-CTA darunter in den Inhaltsfluss verschoben. Hero-CTAs ab 901 px nebeneinander; bestehende Haupt-/Neben-CTA-Gewichtung aus PR #126 gezielt auf `.hero-actions` angewendet. Übrige Live-CTAs und sämtliche Inline-Scripts erhalten.
+- `homepage/index.html`, `homepage/survey.css`: lokale CTA-Korrekturen abgeschlossen. Live-Dateien vorher unter `/opt/nurovelle-analytics/frontend-backups/20261205T183932Z-approved-comparison-cta` gesichert und atomar aktualisiert; keine Container-Neustarts.
+- Öffentliches HTML HTTP 200; Browserprüfungen bei 1440/1920/390 px: Vergleich sichtbar, Feedback darunter und funktionsfähig, Desktop-Hero-CTAs auf gleicher Höhe, keine JavaScript-Seitenfehler. Statistik vor Interaktion abgelehnt; keine Umfrageantworten abgesendet. Vier bestehende Formular-Regressionstests bestanden.

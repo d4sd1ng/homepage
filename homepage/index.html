@@ -299,6 +299,9 @@ a:active .golden-button,
 }
 .hero-text { font-family: "Inter", Arial, sans-serif; font-size: var(--t-fliesstext); font-weight: var(--w-fliesstext); line-height: var(--nv-section-body-line); color: var(--color-text-muted); max-width: 528px; margin: 0; padding: 0 0 64px; }
 .hero-actions { display: flex; gap: 14.4px; flex-wrap: wrap; align-items: center; }
+@media (min-width: 901px) {
+  .hero-actions { flex-wrap: nowrap; width: max-content; }
+}
 .hero-cta .golden-button { min-width: 256px; font-size: 12.8px; }@media (max-width: 640px) {
   .hero-cta .golden-button {
     min-width: 0;
@@ -2371,6 +2374,7 @@ canvas.nv-step-viz {
         </tbody>
       </table>
     </div>
+    <button id="pp-feedback-trigger" class="hero-cta" type="button"><span class="golden-button"><span class="golden-text">Feedback?</span></span></button>
     <p class="nv-pack__note">Einführungspreis bis 31.12.2026, netto zzgl. 19 % MwSt. Servicevertrag: Mindestlaufzeit 12 Monate, dann monatlich kündbar. Software gehört Ihnen und läuft ohne Vertrag weiter. Server (empf. 4 Kerne/8 GB, DE) &amp; Versandkosten separat.</p>
 
   </div>
@@ -4319,7 +4323,6 @@ void main(){
     <button id="pp-submit" class="hero-cta" type="button"><span class="golden-button"><span class="golden-text">Absenden</span></span></button>
   </div>
 </div>
-<button id="pp-feedback-trigger" class="hero-cta" type="button"><span class="golden-button"><span class="golden-text">Feedback?</span></span></button>
 <script>
   // Exit-intent
   let exitTriggered = false;
