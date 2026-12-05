@@ -1215,7 +1215,8 @@ const NUROVELLE_RESULT_BASE = window.NUROVELLE_RESULT_BASE || 'https://nurovelle
 const NUROVELLE_API_TIMEOUT_MS = Number(window.NUROVELLE_API_TIMEOUT_MS || 20000);
 
 const analysisForm = document.querySelector('#nurovelle-analysis-form');
-const analysisSubmit = document.querySelector('#nurovelle-analysis-submit');
+const analysisSubmit = analysisForm?.querySelector('[type="submit"]');
+let analysisInFlight = false;
 const analysisStatus = document.querySelector('#nurovelle-analysis-status');
 const analysisResult = document.querySelector('#nurovelle-analysis-result');
 const analysisResultTitle = document.querySelector('#nurovelle-analysis-result-title');
@@ -1393,7 +1394,24 @@ function getFormState(form) {
 
 function prefillFromQuery(form) {
   const params = new URLSearchParams(window.location.search);
-  if (!params.size) return false;
+  let transferred = false;
+  try {
+    const raw = sessionStorage.getItem('nurovelle-analyse-uebergabe');
+    if (raw) {
+      const values = JSON.parse(raw);
+      if (!values || typeof values !== 'object' || Array.isArray(values)) {
+        throw new Error('Invalid form transfer');
+      }
+      for (const [key, value] of Object.entries(values)) {
+        if (typeof value === 'string') params.set(key, value);
+      }
+      sessionStorage.removeItem('nurovelle-analyse-uebergabe');
+      transferred = true;
+    }
+  } catch (error) {
+    setAnalysisStatus('Die gespeicherten Formularangaben konnten nicht übernommen werden. Bitte prüfen Sie Ihre Angaben.');
+  }
+  if (!params.size) return { prefilled: false, transferred: false };
   for (const [key, value] of params.entries()) {
     const field = form.elements.namedItem(key);
     if (!field) continue;
@@ -1402,8 +1420,10 @@ function prefillFromQuery(form) {
     } else if ('value' in field) {
       field.value = value;
     }
+    field.dispatchEvent(new Event('input', { bubbles: true }));
+    field.dispatchEvent(new Event('change', { bubbles: true }));
   }
-  return true;
+  return { prefilled: true, transferred };
 }
 
 function hasRequiredFormData(form) {
@@ -1431,7 +1451,7 @@ async function postLeadWithRetry(payload, maxAttempts = 3) {
 }
 
 async function startAnalysis(form) {
-  if (!form.reportValidity()) return;
+  if (analysisInFlight || !form.reportValidity()) return;
 
   if (String(new FormData(form).get('website_confirmation') || '').trim()) {
     setAnalysisStatus('Anfrage konnte nicht verarbeitet werden.');
@@ -1443,6 +1463,7 @@ async function startAnalysis(form) {
   const industry = branchToIndustry[formState.branche] || 'service';
   const resultBase = NUROVELLE_RESULT_BASE.endsWith('/') ? NUROVELLE_RESULT_BASE : `${NUROVELLE_RESULT_BASE}/`;
 
+  analysisInFlight = true;
   if (analysisSubmit) analysisSubmit.disabled = true;
   setAnalysisStatus('Analyse wird gestartet...');
 
@@ -1505,6 +1526,10 @@ async function startAnalysis(form) {
     setAnalysisStatus('Lead wird gespeichert...');
     try {
       await postLeadWithRetry({
+        analysis_id: analysisId,
+        result_url: resultUrl,
+        industry,
+        source: 'nurovelle_homepage_analysis',
         name: `${formState.vorname} ${formState.nachname}`.trim(),
         email: formState.email,
         phone: formState.telefon,
@@ -1556,22 +1581,32 @@ async function startAnalysis(form) {
     });
     setAnalysisStatus('Analyse-Flow fehlgeschlagen.');
   } finally {
+    analysisInFlight = false;
     if (analysisSubmit) analysisSubmit.disabled = false;
   }
 }
 
 if (analysisForm) {
-  const wasPrefilled = prefillFromQuery(analysisForm);
+  const prefill = prefillFromQuery(analysisForm);
   analysisForm.addEventListener('submit', (event) => {
     event.preventDefault();
     startAnalysis(analysisForm);
   });
 
-  if (wasPrefilled && hasRequiredFormData(analysisForm)) {
-    const signature = window.location.search;
-    if (sessionStorage.getItem('nurovelle-analysis-autostart') !== signature) {
-      sessionStorage.setItem('nurovelle-analysis-autostart', signature);
+  if (prefill.prefilled && hasRequiredFormData(analysisForm)) {
+    if (prefill.transferred) {
       window.setTimeout(() => startAnalysis(analysisForm), 250);
+    } else {
+      const signature = window.location.search;
+      let shouldStart = false;
+      try {
+        shouldStart = sessionStorage.getItem('nurovelle-analysis-autostart') !== signature;
+        if (shouldStart) sessionStorage.setItem('nurovelle-analysis-autostart', signature);
+      } catch (error) {
+        shouldStart = false;
+        setAnalysisStatus('Bitte starten Sie die Analyse über die Schaltfläche.');
+      }
+      if (shouldStart) window.setTimeout(() => startAnalysis(analysisForm), 250);
     }
   }
 }
