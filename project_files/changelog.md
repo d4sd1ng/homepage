@@ -2920,3 +2920,30 @@ Status: geprüft
 - Nach ausdrücklicher Freigabe den Formularblock und seinen CSS-Bereich gezielt in die bestehende Live-Analyseseite übertragen; zugehörige vorhandene `form-validation.js` eingebunden. Sämtliche zuvor vorhandenen Inline-Scripts exakt erhalten. Keine vollständige Übertragung der übrigen lokalen Seite.
 - Live-Dateien vorher unter `/opt/nurovelle-analytics/frontend-backups/20261205T094042Z-approved-form-layout` gesichert. Nur `nurovell_frontend` für die neue statische Datei neu gestartet; Backend, Datenbank und Newsletter-Worker unverändert.
 - Öffentlich ausgeliefertes HTML und Validierungsdatei bytegenau mit den Deployment-Dateien abgeglichen; beide HTTP 200 unter dem bestehenden `/homepage/`-Pfad. Keine Formularanfrage abgesendet.
+
+## 2026-12-05 - Nurovelle-Stil für Umfragen und linke Büropaket-Karte
+
+Status: geprüft
+
+- `homepage/paket-buero.html`: ausschließlich die linke Karte „Was ist das Büropaket?“ mit `.panel--green` auf die bestehende grüne Card-Fläche `#112A20` umgestellt; Goldrahmen, Geometrie und Text erhalten.
+- `homepage/index.html`: Buttons `#exit-submit`, `#pp-submit` und `#pp-feedback-trigger` mit den vorhandenen `.hero-cta`, `.golden-button`, `.golden-text` ausgezeichnet; IDs und sichtbare Texte erhalten.
+- `homepage/survey.css`: beide `.modal-content`-Flächen im bestehenden grünen Nurovelle-Card-Material mit Goldrahmen; Überschriften in Exo 2 mit vorhandenem Goldverlauf, Texte und Felder in Inter; Buttons übernehmen bestehendes CTA-Material mit dazugehörigen Hover-/Active-Zuständen. Styles auf die vorhandenen Umfrage-IDs begrenzt, Reduced Motion berücksichtigt, mobile Breite und Höhe begrenzt.
+- Geprüft: Browser bei 1440, 1920 und 390 px Breite mit Reduced Motion; Dialoge innerhalb der Fensterbreite, CTA-Höhen 44/48 px, Öffnen und Schließen beider Umfragen, keine JavaScript-Seitenfehler. Vorhandene Scripts in beiden HTML-Dateien bytegleich erhalten; keine neuen APIs oder Datenübertragungen. Screenshots unter `/tmp/nurovelle-pr-review/neu-*` erstellt.
+- Nicht geändert: Umfragefragen, Texte, Umfrageverarbeitung, Analyseformular, Logo, rechte Büropaket-Karte, übrige Paket-/CRO-Inhalte und PR #125. Lokale Vorschau, noch nicht committed, gepusht oder deployt.
+
+## 2026-12-05 - Gleiche Größe beider Umfragefenster
+
+Status: geprüft
+
+- `homepage/survey.css`: beide `.modal-content`-Flächen als Flex-Spalte mit gleicher Mindesthöhe 340 px; auf niedrigen Fenstern durch die verfügbare Höhe begrenzt. Gleiche Textfelder und untere CTA-Position durch automatischen oberen Textfeldabstand erhalten.
+- Screenshots bei 1440/1920 px: beide Fenster 440 x 340 px; bei 390 px: beide 342 x 340 px. Öffnen/Schließen, CTA-Höhen und keine JavaScript-Seitenfehler erneut geprüft. Texte, IDs, Verarbeitung und übrige Komponenten unverändert. Noch nicht gepusht oder deployt.
+
+## 2026-12-05 - Freigegebene Umfragefenster und grüne Karte deployt
+
+Status: geprüft
+
+- Vorherige Live-Dateien unter `/opt/nurovelle-analytics/frontend-backups/20261205T100254Z-approved-survey-card-style` gesichert. Umfragen aus dem freigegebenen lokalen Stand mit Stylesheet gezielt in die bisher umfragefreie Live-Homepage eingebunden. Sämtliche vorhandenen Live-Scripts unverändert erhalten; ausschließlich die bestehende PR-Umfragelogik ergänzt.
+- Auf der Live-Büropaketseite ausschließlich linke Karte „Was ist das Büropaket?“ grün gesetzt. Keine vollständige Übertragung der übrigen lokalen HTML-Seiten und keine Änderung am Analyseformular.
+- `homepage/survey.css`: vorhandene CTA-Maße und Fokusrahmen für die drei Umfragebuttons explizit auf die Umfrage-IDs begrenzt, damit die Darstellung unabhängig von bisher nicht deployten allgemeinen CTA-Änderungen aus PR #126 gleich bleibt. Kein neuer Buttonstil.
+- Nur `nurovell_frontend` für die neue statische CSS-Datei neu gestartet. CSS öffentlich HTTP 200 und bytegenau mit lokaler Datei verglichen. Backend, Datenbank und Newsletter-Worker unverändert. PR #125 nicht geändert.
+- Live-Browserprüfung: 1440/1920/390 px, Reduced Motion, identische Größen beider Fenster (440 x 340 bzw. 342 x 340 px), CTA 44/48 px, grüne Karte, keine JavaScript-Seitenfehler. Vor der Interaktionsprüfung Statistik abgelehnt; keine Umfrageantworten abgesendet. Bestehende vier Formular-Regressionstests erneut bestanden.
