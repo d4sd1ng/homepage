@@ -2947,3 +2947,63 @@ Status: geprüft
 - `homepage/survey.css`: vorhandene CTA-Maße und Fokusrahmen für die drei Umfragebuttons explizit auf die Umfrage-IDs begrenzt, damit die Darstellung unabhängig von bisher nicht deployten allgemeinen CTA-Änderungen aus PR #126 gleich bleibt. Kein neuer Buttonstil.
 - Nur `nurovell_frontend` für die neue statische CSS-Datei neu gestartet. CSS öffentlich HTTP 200 und bytegenau mit lokaler Datei verglichen. Backend, Datenbank und Newsletter-Worker unverändert. PR #125 nicht geändert.
 - Live-Browserprüfung: 1440/1920/390 px, Reduced Motion, identische Größen beider Fenster (440 x 340 bzw. 342 x 340 px), CTA 44/48 px, grüne Karte, keine JavaScript-Seitenfehler. Vor der Interaktionsprüfung Statistik abgelehnt; keine Umfrageantworten abgesendet. Bestehende vier Formular-Regressionstests erneut bestanden.
+
+## 2026-12-05 - Hero-CTAs auf Desktop nebeneinander
+
+Status: geprüft
+
+- `homepage/index.html`: `.hero-actions` verwendet ab 901 px Breite eine nicht umbrechende Reihe in Inhaltsbreite. Bestehende CTA-Texte, Größen, Materialien, Ziele und Mobilregeln erhalten; nur die Desktop-Anordnung geändert.
+- Browserprüfung bei 901, 1024, 1440 und 1920 px: beide Buttons auf gleicher Höhe, ohne Überschneidung und innerhalb der Fensterbreite. Mobil 390 px unverändert; Reduced Motion und keine JavaScript-Seitenfehler geprüft.
+- Nutzerfreigabe für PR #50 erhalten; PR #126 weiterhin nicht freigegeben. Keine PRs gemergt, keine Änderung gepusht oder deployt.
+
+## 2026-12-05 - Feedback-CTA direkt unter dem Paketvergleich
+
+Status: geprüft
+
+- `homepage/index.html`: vorhandenen `#pp-feedback-trigger` direkt nach `.nv-pack__comparison` und vor `.nv-pack__note` in den Inhaltsfluss verschoben. Vorhandene `.hero-cta`-/`.golden-button`-/`.golden-text`-Struktur, Buttontext, ID und Umfrage-Handler erhalten.
+- `homepage/survey.css`: feste Position unten rechts entfernt; Button steht mit 24 px Abstand unter der Tabelle. Kompakte Sonder-Mindestbreite entfernt; bestehende allgemeine CTA-Breite gilt.
+- Browserprüfung bei 1440, 1920 und 390 px: Button unter der Tabelle und innerhalb der Fensterbreite, Feedbackfenster öffnet; Reduced Motion, keine JavaScript-Seitenfehler. Tabelleninhalt, Texte, übrige Komponenten und Umfragelogik unverändert. Lokal, noch nicht gepusht oder deployt.
+
+## 2026-12-05 - Finale Wordmark und finales Logo eingebunden
+
+Status: geprüft
+
+- 35 produktive HTML-/CSS-Dateien unter `homepage/`: bisherige Verweise auf `Nurovelle_schrift_gold.png` und `nurovelle_logo_gold.png` durch die vorhandenen finalen Dateien `assets/hero/Wordmark_final.png` und `assets/hero/nurovelle_logo_transparent_final.webp` ersetzt. Relative Unterseitenpfade erhalten; Header, bestehende Masken und Logo-Wasserzeichen berücksichtigt. Dateiliste des Prüflaufs: `/tmp/nurovelle-logo-changes.json`.
+- `homepage/shared-header-footer.css`: Wordmark-Seitenverhältnis auf die tatsächlichen 2048/682 korrigiert. Intrinsische Bildattribute betroffener HTML-Images auf die Maße der finalen Dateien gesetzt. Header-Höhen, bestehende Bildcontainer, Navigation, Tagline und vorhandene Effekte erhalten. Keine Bilddateien bearbeitet oder alte Assets gelöscht.
+- 34 produktive Seiten im Browser auf erfolgreiche finale Asset-Requests und geladene Headerbilder geprüft; Header bei 1440, 1920 und 390 px ohne Logo-Überlauf aufgenommen. Alle vorhandenen Inline-Scripts unverändert. Diff ohne Whitespacefehler.
+- Nicht geändert: unbenutztes HTML-Beispiel `nurovelle_logo_crop.png` innerhalb der Animationsreferenz `nurovelle-animations.css`, historische Projektvorgaben, Formular- und Umfragelogik sowie übrige Inhalte. Lokaler Stand, noch nicht committed, gepusht oder deployt.
+
+## 2026-12-05 - Tagline auf allen produktiven Seiten auch mobil sichtbar
+
+Status: geprüft
+
+- `homepage/shared-header-footer.css`, `homepage/nurovelle.css`, `homepage/detail_chatbots.html` und `homepage/detail_datenabgleich.html`: vorhandene mobile Ausblendregeln für `.logo-tagline` entfernt.
+- Neun Branchenseiten unter `homepage/detailseiten/branchen/`: vorhandene Wordmark mit `.logo-text` umschlossen und den bestehenden Text „Building intelligent systems“ in `.logo-tagline` ergänzt, da die Tagline dort bisher fehlte. Wordmark, Linkziele und übrige Inhalte erhalten.
+- 34 produktive Header enthalten genau eine Tagline; im Browser auf allen 34 Seiten bei 390 px sichtbar und innerhalb der Fensterbreite geprüft. Desktop- und Mobil-Header der Analyseseite aufgenommen. Keine neuen Schriften, Farben, Funktionen oder Bildbearbeitung. Lokaler Stand, noch nicht gepusht oder deployt.
+
+## 2026-12-05 - Wortmarke vergrößert und Logo proportional verkleinert
+
+Status: geprüft
+
+- Bestehende Header-Regeln in `homepage/shared-header-footer.css`, `homepage/nurovelle.css`, `homepage/nurovelle-mobil.css`, den drei Paketseiten, `homepage/potenzialanalyse-deep.html`, `homepage/detail_chatbots.html` und `homepage/detail_datenabgleich.html` angepasst: Wortmarkenfläche auf Desktop 220 x 38 px, mobil 32 px hoch und bis 180 px breit; Logo 20 x 26 px, mittig statt um 4 px versetzt.
+- Wortmarke per `cover` proportional dargestellt, sodass transparente vertikale Bildränder nicht mehr die sichtbare Schrift verkleinern. Vorhandene Bilddateien unverändert; verschachtelte Wordmark-Images und deren Masken entsprechend angepasst.
+- Abweichende Tagline-Sperrung und Großbuchstaben-Transformation in den bisherigen Seitenregeln an den vorhandenen gemeinsamen Tagline-Stil angeglichen. Text, Schriftgröße, Sichtbarkeit und Funktionen erhalten.
+- Tagline auf allen 34 produktiven Seiten mobil sichtbar geprüft; zusätzlich fünf Seitentypen bei 320, 390, 1440 und 1920 px auf Wortmarke/Tagline-Proportionen, Headerhöhe, Überschneidungen und vollständig sichtbaren Header-CTA geprüft. Desktop- und Mobilvorschau aktualisiert. Nicht gepusht oder deployt.
+
+## 2026-12-05 - Logo und Wortmarke mit Tagline gleich hoch
+
+Status: geprüft
+
+- Bestehende Header-Regeln verwenden gemeinsame komponentenbezogene Größenwerte: Logo und `.logo-text` sind auf Desktop jeweils 40 px, mobil jeweils 34 px und bei maximal 360 px jeweils 26 px hoch. Wortmarke und Tagline teilen sich die Texthöhe; Wortmarkenbreite auf Desktop 180 px und mobil bis 150 px begrenzt. Tagline bleibt untergeordnet und sichtbar.
+- Änderungen in den zuvor betroffenen neun Header-Quelldateien; Seiten mit eigenständigen Header-Regeln erhalten dieselben Werte. Transparente Wordmark-Ränder nur über CSS ausgeglichen, Bilddateien unverändert.
+- Fünf Seitentypen bei 320, 390, 1440 und 1920 px geprüft: Höhe von Logo und Textblock jeweils gemessen identisch; keine Überschneidung zwischen Marke und CTA, CTA vollständig innerhalb des Viewports. Vorschauen unter `/tmp/nurovelle-pr-review/ausgewogener-header-*.png`. Noch nicht gepusht oder deployt.
+
+## 2026-12-05 - Freigegebenes finales Branding live veröffentlicht
+
+Status: geprüft
+
+- Nach Nutzerfreigabe Logo, Wortmarke und überall sichtbare Tagline gezielt auf den bestehenden Live-Stand übertragen, einschließlich aller Rechtstext- und Branchenseiten. Abweichende Live-Header-Regeln berücksichtigt; keine vollständige Übertragung übriger lokaler HTML-Seiten.
+- 36 HTML-/CSS-Dateien und die zwei unveränderten verwendeten Assets (`Wordmark_final.png`, `nurovelle_logo_transparent_final.webp`) ausgerollt. Vorherigen Stand unter `/opt/nurovelle-analytics/frontend-backups/20261205T171931Z-approved-final-branding` gesichert. Vorher-/Nachher-Hashes geprüft; 38 ausgerollte Dateien stimmen exakt mit dem geprüften Deployment-Kandidaten überein. Alle bestehenden Inline-Scripts erhalten.
+- Deployment-Kandidat: Tagline auf allen 34 produktiven Seiten mobil sichtbar; fünf Seitentypen bei 320/390/1440/1920 px mit gleichen Logo-/Textblockhöhen und ohne Kollisionen geprüft. Nur Frontendcontainer für neue statische Assets neu gestartet; Backend, Datenbank und Newsletter-Worker unverändert.
+- Die noch nicht freigegebene Desktop-Hero-CTA-Korrektur und die lokale Feedback-CTA-Verschiebung wurden nicht mit deployt; Vergleichstabelle nicht ergänzt. Unabhängige lokale Assets und Löschungen unberührt.
+- Live-Browserprüfung bestanden: Haupt-/Analyseseite, Impressum, Datenschutz, AGB, Cookie- und Analyse-Rechtshinweise sowie Branchenseite auf Mobil; Analyse, Impressum, Datenschutz und Deep-Analyse auf Desktop. Gemeinsame Höhe 34/40 px (Branchenseiten-Rundung unter 0,5 px), Tagline sichtbar, kein Marken-/CTA-Überlauf. Beide finalen Assets öffentlich HTTP 200.

@@ -131,16 +131,16 @@ img { display: block; max-width: 100%; }
   backdrop-filter: blur(6.4px);
 }
 .header-inner { position: relative; z-index: 1; height: 100%; padding: 0 var(--page-gutter); display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; }
-.logo-wordmark { height: calc(var(--logo-h) * 1); width: auto; display: block; align-self: center; }
-.logo-link { display: inline-flex; align-items: center; gap: 19px; height: var(--logo-box); perspective: 480px; text-decoration: none; flex: 0 0 auto; }
+.logo-wordmark { height: auto; width: var(--brand-word-width); display: block; align-self: center;  object-fit: cover; object-position: center 55%;  flex: 1; min-height: 0; }
+.logo-link { --brand-height: 40px; --brand-word-width: 180px; display: inline-flex; align-items: center; gap: 19px; height: var(--logo-box); perspective: 480px; text-decoration: none; flex: 0 0 auto; }
 .logo-spin { 
   display: block;
   position: relative;
-  top: -4px; 
-  width: var(--logo-w); 
-  height: var(--logo-h); 
+  top: 0;
+  width: calc(var(--brand-height) * 1000 / 1297);
+  height: var(--brand-height);
   animation: none; 
-  background: url("assets/hero/nurovelle_logo_gold.png") center / contain no-repeat;
+  background: url("assets/hero/nurovelle_logo_transparent_final.webp") center / contain no-repeat;
   filter: drop-shadow(0 0 6.4px #fae3853d); 
   transform-style: preserve-3d; 
   transform-origin: center; 
@@ -149,8 +149,8 @@ img { display: block; max-width: 100%; }
 @keyframes nv-logo-y-spin {
   from { transform: rotateY(0deg); } 
   to { transform: rotateY(360deg); } }
-.logo-text { display: flex; flex-direction: column; align-items: flex-end; justify-content: center; gap: 2.4px; }
-.logo-tagline { display: block; color: var(--color-text-light); font: 700 7.2px/1.1 "Inter", Arial, sans-serif; letter-spacing: 0.16em; text-transform: uppercase; white-space: nowrap; }
+.logo-text { display: flex; flex-direction: column; align-items: flex-end; justify-content: center; gap: 2.4px;  height: var(--brand-height); }
+.logo-tagline { display: block; color: var(--color-text-light); font: 700 var(--brand-tagline-size, 7.2px)/1.1 "Inter", Arial, sans-serif; letter-spacing: 0.04em; white-space: nowrap;  flex-shrink: 0; }
 .nv-breadcrumb {
   display: inline-flex;
   max-width: 100%;
@@ -562,7 +562,7 @@ h1, main > section > .section-inner > h2 {
    ========================================================================== */
 @media (max-width: 900px) {
   /* Kopfzeile */
-  .logo-wordmark { height: calc(var(--logo-h) * 0.72); }
+  .logo-wordmark { height: auto;  width: var(--brand-word-width);  flex: 1; min-height: 0; }
   .nv-breadcrumb { overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
   .nv-breadcrumb::-webkit-scrollbar { display: none; }
   .header-cta .golden-button { min-width: 0; padding: 0 .6em; font-size: 8.8px; letter-spacing: .02em; }
@@ -642,6 +642,13 @@ h1, main > section > .section-inner > h2 {
 }
 .nv-guarantee-bar__item strong { color: var(--nv-gold-highlight); }
 .nv-guarantee-bar__item--highlight { color: var(--nv-gold-highlight); }
+
+@media (max-width: 900px) {
+  .logo-link { --brand-height: 34px; --brand-word-width: clamp(110px, calc(100vw - 240px), 150px); }
+}
+@media (max-width: 360px) {
+  .logo-link { --brand-height: 26px; --brand-word-width: 110px; --brand-tagline-size: 6.4px; }
+}
 </style>
 
 <link rel="canonical" href="https://nurovelle.de/homepage/paket-handwerk.html" />
@@ -670,7 +677,7 @@ h1, main > section > .section-inner > h2 {
       <span class="logo-spin" aria-hidden="true"></span>
 
             <span class="logo-text">
-              <img class="logo-wordmark" src="assets/hero/Nurovelle_schrift_gold.png" alt="Nurovelle — Building Intelligent Systems" width="1098" height="250" />
+              <img class="logo-wordmark" src="assets/hero/Wordmark_final.png" alt="Nurovelle — Building Intelligent Systems" width="2048" height="682" />
               <span class="logo-tagline">Building Intelligent Systems</span>
             </span>
           </a>
