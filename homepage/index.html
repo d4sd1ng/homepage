@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
+<link rel="stylesheet" href="survey.css">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>KI-Systeme für den Mittelstand | Nurovelle</title>
@@ -4149,5 +4150,50 @@ void main(){
 })();
 </script>
 <script src="analysis-offers.js" defer></script>
+
+
+<!-- Exit-Intent Survey Start -->
+<div id="exit-survey">
+  <div class="modal-content">
+    <h3>Fast zu früh!</h3>
+    <p>Was hält dich davon ab, Nurovelle heute zu starten?</p>
+    <textarea id="exit-response"></textarea>
+    <button id="exit-submit">Absenden</button>
+  </div>
+</div>
+<!-- Exit-Intent Survey End -->
+<!-- Post-Purchase Survey Start -->
+<div id="pp-survey">
+  <div class="modal-content">
+    <h3>Was hat dich fast vom Kauf abgehalten?</h3>
+    <textarea id="pp-response"></textarea>
+    <button id="pp-submit">Absenden</button>
+  </div>
+</div>
+<button id="pp-feedback-trigger">Feedback?</button>
+<script>
+  // Exit-intent
+  let exitTriggered = false;
+  document.addEventListener("mousemove", (e) => {
+    if (e.clientY < 40 && !exitTriggered) {
+      exitTriggered = true;
+      document.getElementById("exit-survey").style.display = "flex";
+    }
+  });
+  document.getElementById("exit-submit").onclick = () => {
+    console.log("Exit:", document.getElementById("exit-response").value);
+    document.getElementById("exit-survey").style.display = "none";
+  };
+  // Post-purchase
+  document.getElementById("pp-feedback-trigger").onclick = () => document.getElementById("pp-survey").style.display = "flex";
+  document.getElementById("pp-submit").onclick = () => {
+    console.log("Post-Purchase:", document.getElementById("pp-response").value);
+    document.getElementById("pp-survey").style.display = "none";
+  };
+</script>
+<!-- Post-Purchase Survey End -->
+
+
 </body>
+
 </html>
