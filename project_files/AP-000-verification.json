@@ -1,0 +1,62 @@
+{
+  "ap000_1": {
+    "completed": true,
+    "main_cleanup_merge": "342b4513a9ae93f463e16465f939e53c0960cebc",
+    "workflow_pr": 128,
+    "hardware_branches_deleted": 4,
+    "exact_archive_tags": true,
+    "historical_download_links_verified": true
+  },
+  "ap000_2": {
+    "historical_branches_deleted": 4,
+    "full_detail_pages_archive_file_count": 10,
+    "detail_pages_not_introduced_to_main": true
+  },
+  "ap000_3": {
+    "cta_source": "a3cb1b08ad1973af42c2e463e96ae33dab995802",
+    "cta_commits": 13,
+    "native_conflict_files": 6,
+    "resolved": true,
+    "blanket_ours_theirs": false,
+    "form_regression_pass": 4,
+    "engagement_regression_pass": 6,
+    "javascript_parsed": 47,
+    "changed_external_css_parsed": 6,
+    "corrected_inline_css_parsed": 2,
+    "live_package_note_preserved": true,
+    "desktop_css_width": 1295,
+    "mobile_css_width": 341,
+    "homepage_horizontal_overflow": false,
+    "analysis_mobile_overflow_matches_live_snapshot": {
+      "css_width": 341,
+      "scroll_width": 373
+    },
+    "consent_ui_and_withdrawal_verified": true,
+    "readonly_questions": 48,
+    "readonly_report_findings": 13,
+    "readonly_report_recommendations": 14,
+    "pdf": {
+      "analysis_id": "9423f873-4f3b-4ead-9e94-e3c79c4aded5",
+      "status": "generated",
+      "source": "current backend PDF service with existing marked test report and isolated memory persistence/path",
+      "database_report_unchanged": true,
+      "new_analysis_or_lead_created": false,
+      "findings": 13,
+      "recommendations": 14,
+      "memory_persistence_calls": [
+        {
+          "analysis_id": "9423f873-4f3b-4ead-9e94-e3c79c4aded5",
+          "fields": [
+            "pdf_path"
+          ]
+        }
+      ],
+      "pdf_sha256": "4ab55a34c0c9d93ce8d6abb731f2c207bbf4cd4d9faa29f1f24cae067baa586d"
+    },
+    "pdf_pages": 14,
+    "pdf_out_of_page_text_objects": 0,
+    "new_production_records_created": false,
+    "main_consolidation_merged": false,
+    "deployment_performed": false
+  }
+}

@@ -1,0 +1,67 @@
+name: nurovelle-analytics
+
+services:
+  umami:
+    image: nurovelle-umami:3.5.1
+    build:
+      context: ./source
+      args:
+        BASE_PATH: /analytics
+    init: true
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3301:3000"
+    environment:
+      DATABASE_URL: postgresql://umami:${POSTGRES_PASSWORD:?required}@db:5432/umami
+      APP_SECRET: ${APP_SECRET:?required}
+      TWO_FACTOR_ENCRYPTION_KEY: ${TWO_FACTOR_ENCRYPTION_KEY:?required}
+      DISABLE_TELEMETRY: "1"
+      DISABLE_UPDATES: "1"
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - database
+      - proxy
+    labels:
+      traefik.enable: ${ANALYTICS_PUBLIC:-false}
+      traefik.docker.network: traefik-network
+      traefik.http.routers.nurovelle-analytics.rule: (Host(`nurovelle.de`) || Host(`www.nurovelle.de`)) && (Path(`/analytics`) || PathPrefix(`/analytics/`))
+      traefik.http.routers.nurovelle-analytics.priority: "200"
+      traefik.http.routers.nurovelle-analytics.entrypoints: websecure
+      traefik.http.routers.nurovelle-analytics.tls: "true"
+      traefik.http.routers.nurovelle-analytics.middlewares: security-headers@file
+      traefik.http.services.nurovelle-analytics.loadbalancer.server.port: "3000"
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "--silent", "http://localhost:3000/analytics/api/heartbeat"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 60s
+
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: umami
+      POSTGRES_USER: umami
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?required}
+    volumes:
+      - analytics-data:/var/lib/postgresql/data
+    networks:
+      - database
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U umami -d umami"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  analytics-data:
+
+networks:
+  database:
+    internal: true
+  proxy:
+    external: true
+    name: traefik-network

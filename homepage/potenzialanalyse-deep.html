@@ -135,15 +135,15 @@ img { display: block; max-width: 100%; }
   display: block;
   position: relative;
   align-self: center;
-  height: var(--logo-h);
-  width: auto;
-}
+  height: auto;
+  width: var(--brand-word-width);
+ object-fit: cover; object-position: center 55%;  flex: 1; min-height: 0; }
 .logo-wordmark img {
   display: block;
   height: 100%;
-  width: auto;
+  width: 100%;
   filter: var(--gold-glow);
-}
+ object-fit: cover; object-position: center 55%; }
 .logo-wordmark::after {
   content: "";
   position: absolute;
@@ -151,10 +151,10 @@ img { display: block; max-width: 100%; }
   background-image: var(--gold-text-alt, var(--gold-1));
   background-size: 100% 100%;
   mix-blend-mode: overlay;
-  -webkit-mask-image: url("assets/hero/Nurovelle_schrift_gold.png");
-  mask-image: url("assets/hero/Nurovelle_schrift_gold.png");
-  -webkit-mask-size: contain;
-  mask-size: contain;
+  -webkit-mask-image: url("assets/hero/Wordmark_final.png");
+  mask-image: url("assets/hero/Wordmark_final.png");
+  -webkit-mask-size: cover;
+  mask-size: cover;
   -webkit-mask-repeat: no-repeat;
   mask-repeat: no-repeat;
   -webkit-mask-position: center;
@@ -163,13 +163,13 @@ img { display: block; max-width: 100%; }
   mask-mode: alpha;
   pointer-events: none;
 }
-.logo-link { display: inline-flex; align-items: center; gap: 19px; height: var(--logo-box); perspective: 480px; text-decoration: none; flex: 0 0 auto; }
+.logo-link { --brand-height: 40px; --brand-word-width: 180px; display: inline-flex; align-items: center; gap: 19px; height: var(--logo-box); perspective: 480px; text-decoration: none; flex: 0 0 auto; }
 .logo-spin { 
   display: block;
   position: relative;
-  top: -4px; 
-  width: var(--logo-w); 
-  height: var(--logo-h);
+  top: 0;
+  width: calc(var(--brand-height) * 1000 / 1297);
+  height: var(--brand-height);
   flex: 0 0 auto;
   }
 .logo-spin img,
@@ -189,8 +189,8 @@ img { display: block; max-width: 100%; }
   background-image: var(--gold-text-alt, var(--gold-1));
   background-size: 100% 100%;
   mix-blend-mode: overlay;
-  -webkit-mask-image: url("assets/hero/nurovelle_logo_gold.png");
-  mask-image: url("assets/hero/nurovelle_logo_gold.png");
+  -webkit-mask-image: url("assets/hero/nurovelle_logo_transparent_final.webp");
+  mask-image: url("assets/hero/nurovelle_logo_transparent_final.webp");
   -webkit-mask-size: contain;
   mask-size: contain;
   -webkit-mask-repeat: no-repeat;
@@ -204,8 +204,8 @@ img { display: block; max-width: 100%; }
 @keyframes nv-logo-y-spin {
   from { transform: rotateY(0deg); } 
   to { transform: rotateY(360deg); } }
-.logo-text { display: flex; flex-direction: column; align-items: flex-end; justify-content: center; gap: 2.4px; }
-.logo-tagline { display: block; color: var(--color-text-light); font: 700 7.2px/1.1 "Inter", Arial, sans-serif; letter-spacing: 0.16em; text-transform: uppercase; white-space: nowrap; }
+.logo-text { display: flex; flex-direction: column; align-items: flex-end; justify-content: center; gap: 2.4px;  height: var(--brand-height); }
+.logo-tagline { display: block; color: var(--color-text-light); font: 700 var(--brand-tagline-size, 7.2px)/1.1 "Inter", Arial, sans-serif; letter-spacing: 0.04em; white-space: nowrap;  flex-shrink: 0; }
 .nv-breadcrumb {
   display: inline-flex;
   max-width: 100%;
@@ -617,7 +617,7 @@ h1, main > section > .section-inner > h2 {
    ========================================================================== */
 @media (max-width: 900px) {
   /* Kopfzeile */
-  .logo-wordmark { height: calc(var(--logo-h) * 0.72); }
+  .logo-wordmark { height: auto;  width: var(--brand-word-width);  flex: 1; min-height: 0; }
   .nv-breadcrumb { overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
   .nv-breadcrumb::-webkit-scrollbar { display: none; }
   .header-cta .golden-button { min-width: 0; padding: 0 .6em; font-size: 8.8px; letter-spacing: .02em; }
@@ -656,6 +656,13 @@ h1, main > section > .section-inner > h2 {
    Blockende, weil die Basisregel doppelt im Stylesheet vorkommt. */
 @media (max-width: 640px) {
   .label-list { column-count: 1; }
+}
+
+@media (max-width: 900px) {
+  .logo-link { --brand-height: 34px; --brand-word-width: clamp(110px, calc(100vw - 240px), 150px); }
+}
+@media (max-width: 360px) {
+  .logo-link { --brand-height: 26px; --brand-word-width: 110px; --brand-tagline-size: 6.4px; }
 }
 </style>
 
@@ -727,16 +734,20 @@ h1, main > section > .section-inner > h2 {
   }
 }
 </script>
+<link rel="stylesheet" href="analytics-consent.css" />
+<script src="analytics-config.js" defer></script>
+<script src="engagement.js" defer></script>
+<script src="analytics-consent.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
 <header class="site-header">
   <div class="header-inner">
     <a class="logo-link" href="index.html" aria-label="Nurovelle Startseite">
-      <span class="logo-spin" aria-hidden="true"><img src="assets/hero/nurovelle_logo_gold.png" alt="" width="58" height="46"></span>
+      <span class="logo-spin" aria-hidden="true"><img src="assets/hero/nurovelle_logo_transparent_final.webp" alt="" width="1000" height="1297"></span>
 
             <span class="logo-text">
-              <span class="logo-wordmark"><img src="assets/hero/Nurovelle_schrift_gold.png" alt="Nurovelle" width="1098" height="250"></span>
+              <span class="logo-wordmark"><img src="assets/hero/Wordmark_final.png" alt="Nurovelle" width="2048" height="682"></span>
               <span class="logo-tagline">Building Intelligent Systems</span>
             </span>
           </a>

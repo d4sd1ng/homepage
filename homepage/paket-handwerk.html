@@ -131,16 +131,16 @@ img { display: block; max-width: 100%; }
   backdrop-filter: blur(6.4px);
 }
 .header-inner { position: relative; z-index: 1; height: 100%; padding: 0 var(--page-gutter); display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; }
-.logo-wordmark { height: calc(var(--logo-h) * 1); width: auto; display: block; align-self: center; }
-.logo-link { display: inline-flex; align-items: center; gap: 19px; height: var(--logo-box); perspective: 480px; text-decoration: none; flex: 0 0 auto; }
+.logo-wordmark { height: auto; width: var(--brand-word-width); display: block; align-self: center;  object-fit: cover; object-position: center 55%;  flex: 1; min-height: 0; }
+.logo-link { --brand-height: 40px; --brand-word-width: 180px; display: inline-flex; align-items: center; gap: 19px; height: var(--logo-box); perspective: 480px; text-decoration: none; flex: 0 0 auto; }
 .logo-spin { 
   display: block;
   position: relative;
-  top: -4px; 
-  width: var(--logo-w); 
-  height: var(--logo-h); 
+  top: 0;
+  width: calc(var(--brand-height) * 1000 / 1297);
+  height: var(--brand-height);
   animation: none; 
-  background: url("assets/hero/nurovelle_logo_gold.png") center / contain no-repeat;
+  background: url("assets/hero/nurovelle_logo_transparent_final.webp") center / contain no-repeat;
   filter: drop-shadow(0 0 6.4px #fae3853d); 
   transform-style: preserve-3d; 
   transform-origin: center; 
@@ -149,8 +149,8 @@ img { display: block; max-width: 100%; }
 @keyframes nv-logo-y-spin {
   from { transform: rotateY(0deg); } 
   to { transform: rotateY(360deg); } }
-.logo-text { display: flex; flex-direction: column; align-items: flex-end; justify-content: center; gap: 2.4px; }
-.logo-tagline { display: block; color: var(--color-text-light); font: 700 7.2px/1.1 "Inter", Arial, sans-serif; letter-spacing: 0.16em; text-transform: uppercase; white-space: nowrap; }
+.logo-text { display: flex; flex-direction: column; align-items: flex-end; justify-content: center; gap: 2.4px;  height: var(--brand-height); }
+.logo-tagline { display: block; color: var(--color-text-light); font: 700 var(--brand-tagline-size, 7.2px)/1.1 "Inter", Arial, sans-serif; letter-spacing: 0.04em; white-space: nowrap;  flex-shrink: 0; }
 .nv-breadcrumb {
   display: inline-flex;
   max-width: 100%;
@@ -562,7 +562,7 @@ h1, main > section > .section-inner > h2 {
    ========================================================================== */
 @media (max-width: 900px) {
   /* Kopfzeile */
-  .logo-wordmark { height: calc(var(--logo-h) * 0.72); }
+  .logo-wordmark { height: auto;  width: var(--brand-word-width);  flex: 1; min-height: 0; }
   .nv-breadcrumb { overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
   .nv-breadcrumb::-webkit-scrollbar { display: none; }
   .header-cta .golden-button { min-width: 0; padding: 0 .6em; font-size: 8.8px; letter-spacing: .02em; }
@@ -602,6 +602,53 @@ h1, main > section > .section-inner > h2 {
 @media (max-width: 640px) {
   .label-list { column-count: 1; }
 }
+
+
+/* ==========================================================================
+   CRO: Guarantee Bar Styles
+   ========================================================================== */
+.nv-guarantee-bar {
+  background: var(--nv-matte-black);
+  border-bottom: 2px solid var(--nv-gold-highlight);
+  padding: 10px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.nv-guarantee-bar__inner {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--side);
+  font-size: var(--t-fliesstext);
+}
+.nv-guarantee-bar__label {
+  color: var(--nv-gold-highlight);
+  font-weight: 700;
+  font-family: "Exo 2", Inter, Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: var(--t-kicker-sektion);
+}
+.nv-guarantee-bar__item {
+  color: var(--color-text-light);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.nv-guarantee-bar__item strong { color: var(--nv-gold-highlight); }
+.nv-guarantee-bar__item--highlight { color: var(--nv-gold-highlight); }
+
+@media (max-width: 900px) {
+  .logo-link { --brand-height: 34px; --brand-word-width: clamp(110px, calc(100vw - 240px), 150px); }
+}
+@media (max-width: 360px) {
+  .logo-link { --brand-height: 26px; --brand-word-width: 110px; --brand-tagline-size: 6.4px; }
+}
 </style>
 
 <link rel="canonical" href="https://nurovelle.de/homepage/paket-handwerk.html" />
@@ -617,6 +664,10 @@ h1, main > section > .section-inner > h2 {
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="theme-color" content="#050505" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Meine Leute tippen ungern lange Texte.", "acceptedAnswer": {"@type": "Answer", "text": "Der Regiebericht funktioniert auch als hochgeladene Sprachnachricht. Das System schreibt nur mit, nichts wird bewertet."}}, {"@type": "Question", "name": "Woher weiß das System, welches Material ich meine?", "acceptedAnswer": {"@type": "Answer", "text": "Es kennt nur Ihren eigenen, gepflegten Artikelstamm. Unbekanntes Material wird nicht gebucht, sondern fällt auf."}}, {"@type": "Question", "name": "Kann jemand eine Abnahme unterschreiben, obwohl noch etwas offen ist?", "acceptedAnswer": {"@type": "Answer", "text": "Nicht ohne Vorbehalt. Solange ein Mangel offen ist, lässt das System nur „unter Vorbehalt\" oder „verweigert\" zu."}}, {"@type": "Question", "name": "Läuft das auf irgendeinem Server?", "acceptedAnswer": {"@type": "Answer", "text": "In einem Rechenzentrum in Deutschland, in Ihrer eigenen, getrennten Instanz, die Ihnen gehört."}}, {"@type": "Question", "name": "Was kostet mich der Betrieb?", "acceptedAnswer": {"@type": "Answer", "text": "Ein kleiner eigener EU-Server plus optionaler Servicevertrag. Den aktuellen Serverpreis bitte beim Anbieter prüfen. Keine Fremd-Cloud nötig."}}]}</script>
+<link rel="stylesheet" href="analytics-consent.css" />
+<script src="analytics-config.js" defer></script>
+<script src="engagement.js" defer></script>
+<script src="analytics-consent.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
@@ -626,7 +677,7 @@ h1, main > section > .section-inner > h2 {
       <span class="logo-spin" aria-hidden="true"></span>
 
             <span class="logo-text">
-              <img class="logo-wordmark" src="assets/hero/Nurovelle_schrift_gold.png" alt="Nurovelle — Building Intelligent Systems" width="1098" height="250" />
+              <img class="logo-wordmark" src="assets/hero/Wordmark_final.png" alt="Nurovelle — Building Intelligent Systems" width="2048" height="682" />
               <span class="logo-tagline">Building Intelligent Systems</span>
             </span>
           </a>
@@ -689,6 +740,17 @@ h1, main > section > .section-inner > h2 {
   </div>
 </header>
 <main id="inhalt">
+<!-- CRO: Sticky Guarantee Bar -->
+<div style="background: #121212; border-bottom: 2px solid #c5a059; padding: 10px 0; position: sticky; top: 0; z-index: 100; font-family: 'Inter', sans-serif;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: center; padding: 0 20px; font-size: 14px;">
+    <span style="color: #c5a059; font-weight: bold; font-family: 'Exo 2', sans-serif;">🛡️ Garantie:</span>
+    <span style="color: #fff;"><strong>799 € einmalig</strong> · <strong>69 €/Monat kündbar</strong> (nach 12 Mt.)</span>
+    <span style="color: #c5a059;">✓ Software gehört Ihnen</span>
+    <span style="color: #c5a059;">✓ 30 Tage Geld-zurück auf Einrichtung</span>
+    <span style="color: #c5a059;">✓ DSGVO-konform · Server DE · Keine US-Cloud</span>
+    <span style="color: #c5a059;">✓ E-Mail Support &lt;24h</span>
+  </div>
+</div>
 <!-- ============================ HERO ============================ -->
 <section class="section section--landing"><div class="section-inner detail-hero"><div><div class="kicker">Handwerkspaket</div><h1>Eine Anmeldung statt vier Programme – kein Zettelchaos.</h1><p class="sub">Für Handwerksbetriebe auf der Baustelle: Regieberichte, Material, Abnahmen, Prüffristen.</p><p class="lead">Vier Handgriffe, die im Baustellenalltag jeden Tag anfallen – in einem Programm, das Ihnen gehört. Eine Anmeldung, eine Oberfläche, eine Datenbank. Keine vier Programme, kein Zettelchaos.</p><div class="actions"><a class="btn" href="#preis">Handwerkspaket anfragen</a></div></div><div class="visual-card visual-card--empty" aria-hidden="true"><!-- Platzhalter fuer die Workflow-Grafik dieser Seite. Zum Einsetzen den Kommentar durch die Grafik ersetzen: <picture><source srcset="assets/detail_pages_grafics/DATEI.webp" type="image/webp" /><img src="assets/detail_pages_grafics/DATEI.png" alt="BESCHREIBUNG" /></picture>. DATEI und BESCHREIBUNG ersetzen: Dateiname ohne Endung und ein Alternativtext, der das Motiv beschreibt. --></div></div></section>
 <!-- ===== cards ===== -->
@@ -784,7 +846,7 @@ h1, main > section > .section-inner > h2 {
 </ul>
 </article>
 <p class="text text--after">Haben Sie bereits ein Paket von uns, läuft ein weiteres auf derselben Installation mit: dann 349 € einmalig und 39 € je Monat statt der Preise oben.</p>
-<div class="actions"><a class="btn" href="index.html#kontakt">Handwerkspaket anfragen</a><a class="btn" href="https://calendly.com/d4sd1ng/30min" target="_blank" rel="noopener">Erstgespräch vereinbaren</a></div>
+<div class="actions"><a class="btn" href="index.html#kontakt">Handwerksunverbindlich starten</a><a class="btn" href="https://calendly.com/d4sd1ng/30min" target="_blank" rel="noopener">Erstgespräch vereinbaren</a></div>
 </div></section>
 <!-- ===== faq ===== -->
 <section class="section" id="faq"><div class="section-inner">

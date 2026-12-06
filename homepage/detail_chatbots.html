@@ -33,8 +33,8 @@ h1,h2,h3{font-family:"Exo 2",Inter,Arial,sans-serif}
 .skip-link{position:absolute;left:-9999px}.skip-link:focus{left:12px;top:12px;z-index:999;background:#000;color:#fff;padding:8px 12px}
 .site-header{height:var(--header-height);position:fixed;inset:0 0 auto 0;z-index:100;border-bottom:.8px solid #E0AA3E;background:#050505}
 .header-inner{height:100%;padding:0 var(--page-gutter);display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;column-gap:18px}
-.logo-link{display:inline-flex;align-items:center;gap:19px;height:var(--logo-box);justify-self:start}.logo-spin{display:block;position:relative;top:-4px;width:var(--logo-w);height:var(--logo-h);background:url("assets/hero/nurovelle_logo_gold.png") center/contain no-repeat;filter:drop-shadow(0 0 5px rgba(250,227,133,.18));animation:none;transform:none}
-.logo-text{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:2.4px}.logo-wordmark{height:var(--logo-h);width:auto;max-width:none}.logo-tagline{font:700 7.2px/1.1 "Inter",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;color:var(--color-text-light)}
+.logo-link{display:inline-flex;align-items:center;gap:19px;height:var(--logo-box);justify-self:start}.logo-spin{display:block;position:relative;top: 0;width: calc(var(--brand-height) * 1000 / 1297);height: var(--brand-height);background:url("assets/hero/nurovelle_logo_transparent_final.webp") center/contain no-repeat;filter:drop-shadow(0 0 5px rgba(250,227,133,.18));animation:none;transform:none}
+.logo-text{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:2.4px;height: var(--brand-height); }.logo-wordmark{height: auto;width: var(--brand-word-width);max-width:none;object-fit: cover; object-position: center 55%;  flex: 1; min-height: 0; }.logo-tagline{font:700 var(--brand-tagline-size, 7.2px)/1.1 "Inter",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;color:var(--color-text-light);flex-shrink: 0; }
 .nv-breadcrumb{display:inline-flex;justify-self:center;white-space:nowrap;filter:drop-shadow(0 9.6px 14.4px #00000047)}.nv-breadcrumb__group{position:relative}.nv-breadcrumb__group+.nv-breadcrumb__group{margin-left:-6.4px}.nv-breadcrumb__group:first-child .nv-breadcrumb__trigger{padding-left:11px}
 .nv-breadcrumb__trigger{--p:11px;--bg:linear-gradient(180deg,#112a20eb,#080b09f5);position:relative;display:flex;align-items:center;min-height:37px;padding:0 17.6px;color:var(--color-text-light);background:none;font-size:13px;line-height:1;cursor:pointer;list-style:none;z-index:1}.nv-breadcrumb__trigger::-webkit-details-marker{display:none}.nv-breadcrumb__trigger::before,.nv-breadcrumb__trigger::after{content:"";position:absolute;pointer-events:none;clip-path:polygon(0 0,calc(100% - var(--p)) 0,100% 50%,calc(100% - var(--p)) 100%,0 100%,var(--p) 50%)}.nv-breadcrumb__trigger::before{inset:0;background:linear-gradient(135deg,#fae3855c,#0000007a 58%,#fae38524);z-index:-2}.nv-breadcrumb__trigger::after{inset:.8px;background:var(--bg);z-index:-1}.nv-breadcrumb__group:first-child .nv-breadcrumb__trigger::before,.nv-breadcrumb__group:first-child .nv-breadcrumb__trigger::after{clip-path:polygon(0 0,calc(100% - var(--p)) 0,100% 50%,calc(100% - var(--p)) 100%,0 100%)}.nv-breadcrumb__group[open] .nv-breadcrumb__trigger,.nv-breadcrumb__group:hover .nv-breadcrumb__trigger{--bg:linear-gradient(180deg,#163a35f2,#0a1913fa);color:#fae385}.nv-breadcrumb__menu{position:absolute;top:calc(100% + 4.8px);left:9.6px;z-index:50;display:none;min-width:176px;padding:6.4px;border:.8px solid transparent;border-radius:8px;background-image:linear-gradient(#050706,#050706),var(--gold-3);background-origin:border-box;background-clip:padding-box,border-box;box-shadow:0 14.4px 30.4px #000000b8}.nv-breadcrumb__group[open] .nv-breadcrumb__menu,.nv-breadcrumb__group:hover .nv-breadcrumb__menu{display:grid}.nv-breadcrumb__menu a{padding:7.2px 9.6px;border-radius:4.8px;color:var(--color-text-light);font-size:12px}.nv-breadcrumb__menu a:hover{color:#fae385;background:#bc881b1a}
 .golden-button,.btn{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;border:.8px solid var(--nv-gold-border);border-radius:.3em;color:var(--nv-gold-text-dark);background-image:var(--nv-gold-gradient);background-size:100% 100%;box-shadow:0 2.4px 4.8px var(--shadow-soft),0 2.4px 4.8px var(--shadow-soft-2),inset 0 -1.6px 4px .8px var(--nv-gold-inner-dark),inset 0 -.8px .8px 2.4px var(--nv-gold-highlight);font-family:"Inter",Arial,sans-serif;font-weight:800;text-transform:uppercase;white-space:nowrap}.golden-button{height:31.68px;padding:0 8.8px;font-size:9.68px;line-height:30px;gap:6.4px}.btn{height:32px;padding:0 14.4px;font-size:var(--t-cta);letter-spacing:.045em}.nv-calendly-icon{width:16px;height:16px}.header-cta{justify-self:end}
@@ -268,7 +268,7 @@ main>.section:not(#hero):not(#was-ist-das):not(#ausgangslage) .text+.card-bullet
 .detail-hero{gap:30px}#hero .visual-card--hero img{max-width:620px}#hero h1{white-space:normal}#was-ist-das{padding:0 var(--side) 28px}#ausgangslage{padding-top:32px;padding-bottom:32px}
 .label-list{column-count:1}.footer-inner{grid-template-columns:1fr;gap:30px}
 .pair{grid-template-columns:1fr}.pair-arrow{transform:rotate(90deg)}
-.logo-tagline{display:none}}
+}
 @media(max-width:640px){.nv-breadcrumb{display:none}.card-bullets,
 #anwendung 
 .card-bullets{grid-template-columns:1fr}}
@@ -340,6 +340,13 @@ main>.section:not(#hero):not(#was-ist-das):not(#ausgangslage) .text+.card-bullet
   }
 }
 
+
+@media (max-width: 900px) {
+  .logo-link { --brand-height: 34px; --brand-word-width: clamp(110px, calc(100vw - 240px), 150px); }
+}
+@media (max-width: 360px) {
+  .logo-link { --brand-height: 26px; --brand-word-width: 110px; --brand-tagline-size: 6.4px; }
+}
 </style>
 <link href="https://nurovelle.de/homepage/detail_chatbots.html" rel="canonical"/>
 <link href="assets/favicon.png" rel="icon" type="image/png"/>
@@ -354,6 +361,10 @@ main>.section:not(#hero):not(#was-ist-das):not(#ausgangslage) .text+.card-bullet
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="#050505" name="theme-color"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kann der Chatbot eigene Dokumente nutzen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Freigegebene Dokumente, Wissensquellen und interne Inhalte können integriert werden."}}, {"@type": "Question", "name": "Was passiert bei unsicheren Antworten?", "acceptedAnswer": {"@type": "Answer", "text": "Der Chatbot kann Rückfragen stellen, eine Antwort ablehnen oder den Vorgang an eine zuständige Person weiterleiten."}}, {"@type": "Question", "name": "Können Leads erfasst werden?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Kontaktdaten, Anliegen und weitere relevante Informationen können strukturiert aufgenommen werden."}}, {"@type": "Question", "name": "Ist eine Übergabe an Mitarbeitende möglich?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Der Vorgang kann inklusive vollständigem Gesprächskontext weitergeleitet werden."}}, {"@type": "Question", "name": "Kann der Chatbot intern genutzt werden?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Mögliche Einsatzbereiche sind interne Prozesse, IT-Support, Wissensmanagement oder Onboarding."}}, {"@type": "Question", "name": "Können bestehende Systeme angebunden werden?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Voraussetzung sind geeignete Schnittstellen oder andere kontrollierbare Zugriffsmöglichkeiten."}}, {"@type": "Question", "name": "Ist der Chatbot dauerhaft verfügbar?", "acceptedAnswer": {"@type": "Answer", "text": "Grundsätzlich ja. Die tatsächliche Verfügbarkeit hängt von der eingesetzten technischen Infrastruktur ab."}}, {"@type": "Question", "name": "Kann der Chatbot später erweitert werden?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Weitere Inhalte, Funktionen, Datenquellen und Dialogabläufe können ergänzt werden."}}]}</script>
+<link rel="stylesheet" href="analytics-consent.css" />
+<script src="analytics-config.js" defer></script>
+<script src="engagement.js" defer></script>
+<script src="analytics-consent.js" defer></script>
 </head>
 <body class="page-chat">
 <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
@@ -362,7 +373,7 @@ main>.section:not(#hero):not(#was-ist-das):not(#ausgangslage) .text+.card-bullet
 <a aria-label="Nurovelle Startseite" class="logo-link" href="index.html">
 <span aria-hidden="true" class="logo-spin"></span>
 <span class="logo-text">
-<img alt="Nurovelle — Building Intelligent Systems" class="logo-wordmark" height="250" src="assets/hero/Nurovelle_schrift_gold.png" width="1098"/>
+<img alt="Nurovelle — Building Intelligent Systems" class="logo-wordmark" height="682" src="assets/hero/Wordmark_final.png" width="2048"/>
 <span class="logo-tagline">Building Intelligent Systems</span>
 </span>
 </a>

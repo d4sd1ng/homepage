@@ -43,7 +43,7 @@ h1, main > section > .section-inner > h2 {
    ========================================================================== */
 @media (max-width: 900px) {
   /* Kopfzeile */
-  .logo-wordmark { height: calc(var(--logo-h) * 0.72); }
+  .logo-wordmark { height: auto;  width: var(--brand-word-width);  flex: 1; min-height: 0; }
   .nv-breadcrumb { overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
   .nv-breadcrumb::-webkit-scrollbar { display: none; }
   .header-cta .golden-button { min-width: 0; padding: 0 .6em; font-size: 8.8px; letter-spacing: .02em; }

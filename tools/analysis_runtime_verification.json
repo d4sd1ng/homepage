@@ -1,0 +1,74 @@
+{
+  "production_test": {
+    "analysis_id": "9423f873-4f3b-4ead-9e94-e3c79c4aded5",
+    "result_url": "https://nurovelle.de/results/9423f873-4f3b-4ead-9e94-e3c79c4aded5",
+    "lead": {
+      "id": 15,
+      "analysis_id": "9423f873-4f3b-4ead-9e94-e3c79c4aded5",
+      "result_url": "https://nurovelle.de/results/9423f873-4f3b-4ead-9e94-e3c79c4aded5",
+      "newsletter": false
+    },
+    "analysis_starts": 1,
+    "report_api_status": 200,
+    "report_keys": [
+      "analysis_id",
+      "created_at",
+      "estimated_roi_months",
+      "estimated_time_savings_hours",
+      "findings",
+      "id",
+      "pdf_path",
+      "quick_wins",
+      "recommendations",
+      "summary"
+    ],
+    "findings": 13,
+    "recommendations": 14,
+    "page_errors": [],
+    "outbound_integrations": "Notion and newsletter disabled only for the isolated lead test process; production workers unchanged"
+  },
+  "result_page_and_pdf": {
+    "analysis_id": "9423f873-4f3b-4ead-9e94-e3c79c4aded5",
+    "result_url": "https://nurovelle.de/results/9423f873-4f3b-4ead-9e94-e3c79c4aded5",
+    "desktop": true,
+    "mobile": true,
+    "reduced_motion": true,
+    "findings": 13,
+    "recommendations": 14,
+    "pdf": {
+      "analysis_id": "9423f873-4f3b-4ead-9e94-e3c79c4aded5",
+      "pdf_path": "reports/generated/9423f873-4f3b-4ead-9e94-e3c79c4aded5/analysis_report.pdf",
+      "status": "generated"
+    },
+    "api_calls": [
+      {
+        "url": "https://nurovelle.de/api/v1/report/9423f873-4f3b-4ead-9e94-e3c79c4aded5",
+        "method": "GET"
+      },
+      {
+        "url": "https://nurovelle.de/api/v1/report/9423f873-4f3b-4ead-9e94-e3c79c4aded5/pdf",
+        "method": "POST"
+      }
+    ],
+    "page_errors": [],
+    "failed_requests": []
+  },
+  "pdf_inspection": {
+    "pages": 14,
+    "out_of_page_text": [],
+    "test_company_present": true,
+    "raw_debug_keys_present": false
+  },
+  "pdf_artifact": "output/pdf/analysedokument-test-2026-12-03.pdf",
+  "pdf_sha256": "a201b9ad975c06a78acc80e8590ff495794903e981b0b3ea4e04e0d2eedff154",
+  "read_only_contract_tests": [
+    "new test report and existing June report return complete canonical sections",
+    "stored summaries and report counts unchanged by GET reconstruction"
+  ],
+  "runtime_changes": [
+    "frontend/.env.local: NEXT_PUBLIC_API_BASE_URL empty for same-origin report calls",
+    "compose/docker-compose.vps.yml: matching empty public API setting",
+    "backend/services/reporting/report_service.py: complete read-only report representation",
+    "backend/services/reporting/pdf_report_service.py: exclude internal ROI debug fields from PDF projection"
+  ]
+}
