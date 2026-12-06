@@ -1,0 +1,5360 @@
+{
+  "status": "geprüft",
+  "base_commit": "ecf46407f265a1a1819c78aa976cedb609daf06b",
+  "method": "HTML from git show at base commit; parsed using BeautifulSoup; PDF text extracted with pdftotext; claims are source observations, not proof of customer outcomes",
+  "pages": [
+    {
+      "path": "homepage/agb.html",
+      "sha256": "c90a68fc9e97bdc97e0d0e45526cd9326a268b0e1097e9795de332051184afee",
+      "title": "Allgemeine Geschäftsbedingungen | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Allgemeine Geschäftsbedingungen"
+        },
+        {
+          "level": 2,
+          "text": "Anbieter / Verantwortlicher"
+        },
+        {
+          "level": 2,
+          "text": "1. Geltungsbereich"
+        },
+        {
+          "level": 2,
+          "text": "2. Kostenlose KI-Potenzialanalyse"
+        },
+        {
+          "level": 2,
+          "text": "3. Vertragsschluss bei späteren Leistungen"
+        },
+        {
+          "level": 2,
+          "text": "4. Mitwirkung"
+        },
+        {
+          "level": 2,
+          "text": "5. Haftung"
+        },
+        {
+          "level": 2,
+          "text": "6. KI-gestützte Inhalte"
+        },
+        {
+          "level": 2,
+          "text": "7. Schlussbestimmungen"
+        },
+        {
+          "level": 2,
+          "text": "Rechtliches"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h1",
+              "text": "Allgemeine Geschäftsbedingungen"
+            }
+          ]
+        },
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Anbieter / Verantwortlicher"
+            },
+            {
+              "level": "h2",
+              "text": "1. Geltungsbereich"
+            },
+            {
+              "level": "h2",
+              "text": "2. Kostenlose KI-Potenzialanalyse"
+            },
+            {
+              "level": "h2",
+              "text": "3. Vertragsschluss bei späteren Leistungen"
+            },
+            {
+              "level": "h2",
+              "text": "4. Mitwirkung"
+            },
+            {
+              "level": "h2",
+              "text": "5. Haftung"
+            },
+            {
+              "level": "h2",
+              "text": "6. KI-gestützte Inhalte"
+            },
+            {
+              "level": "h2",
+              "text": "7. Schlussbestimmungen"
+            },
+            {
+              "level": "h2",
+              "text": "Rechtliches"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/analyse-rechtliche-hinweise.html",
+      "sha256": "e5e0503640d818e5e6511c22d7dccc807d5b233ca15eb4cf2047477ae0698759",
+      "title": "Rechtliche Hinweise zur Analyse | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Rechtliche Hinweise zur Analyse"
+        },
+        {
+          "level": 2,
+          "text": "Anbieter / Verantwortlicher"
+        },
+        {
+          "level": 2,
+          "text": "1. Zweck der Analyse"
+        },
+        {
+          "level": 2,
+          "text": "2. Kostenlos und unverbindlich"
+        },
+        {
+          "level": 2,
+          "text": "3. Grenzen der Einschätzung"
+        },
+        {
+          "level": 2,
+          "text": "4. Keine Sonderberatung"
+        },
+        {
+          "level": 2,
+          "text": "5. Umgang mit Daten"
+        },
+        {
+          "level": 2,
+          "text": "Rechtliches"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h1",
+              "text": "Rechtliche Hinweise zur Analyse"
+            }
+          ]
+        },
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Anbieter / Verantwortlicher"
+            },
+            {
+              "level": "h2",
+              "text": "1. Zweck der Analyse"
+            },
+            {
+              "level": "h2",
+              "text": "2. Kostenlos und unverbindlich"
+            },
+            {
+              "level": "h2",
+              "text": "3. Grenzen der Einschätzung"
+            },
+            {
+              "level": "h2",
+              "text": "4. Keine Sonderberatung"
+            },
+            {
+              "level": "h2",
+              "text": "5. Umgang mit Daten"
+            },
+            {
+              "level": "h2",
+              "text": "Rechtliches"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/analyse.html",
+      "sha256": "5e419b2e77cdc0135b28f2905550c215398925ef59fc752041868346fe40afc6",
+      "title": "Nurovelle | KI-Potenzialanalyse",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Wo lohnt sich KI in Ihrem Unternehmen wirklich?"
+        },
+        {
+          "level": 2,
+          "text": "Was ist eine KI-Potenzialanalyse?"
+        },
+        {
+          "level": 3,
+          "text": "Was betrachtet wird"
+        },
+        {
+          "level": 3,
+          "text": "Klare Entscheidungsgrundlage"
+        },
+        {
+          "level": 2,
+          "text": "Warum ist die Analyse entscheidend?"
+        },
+        {
+          "level": 2,
+          "text": "Unsere Leistungen innerhalb der Potenzialanalyse"
+        },
+        {
+          "level": 2,
+          "text": "Typische Einsatzbereiche und was damit möglich wird"
+        },
+        {
+          "level": 2,
+          "text": "Ihr Nutzen aus der Potenzialanalyse"
+        },
+        {
+          "level": 2,
+          "text": "Kostenlose Potenzialanalyse starten."
+        },
+        {
+          "level": 3,
+          "text": "Was Sie danach erhalten"
+        },
+        {
+          "level": 3,
+          "text": "Potenzialanalyse starten"
+        },
+        {
+          "level": 2,
+          "text": "FAQ"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": "nurovelle-analysis-form",
+          "action": "analyse.html",
+          "method": "get",
+          "fields": [
+            {
+              "name": "vorname",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "nachname",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            },
+            {
+              "name": "unternehmen",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "branche",
+              "type": "select",
+              "required": true
+            },
+            {
+              "name": "mitarbeiteranzahl",
+              "type": "select",
+              "required": false
+            },
+            {
+              "name": "zeitaufwand",
+              "type": "select",
+              "required": true
+            },
+            {
+              "name": "datenlage",
+              "type": "select",
+              "required": true
+            },
+            {
+              "name": "herausforderung",
+              "type": "textarea",
+              "required": true
+            },
+            {
+              "name": "website_confirmation",
+              "type": "text",
+              "required": false
+            },
+            {
+              "name": "privacy_consent",
+              "type": "checkbox",
+              "required": true
+            },
+            {
+              "name": "newsletter",
+              "type": "checkbox",
+              "required": false
+            }
+          ],
+          "groups": [
+            "Ihre Kontaktdaten",
+            "Ihr Unternehmen",
+            "Der zu prüfende Prozess",
+            "Einwilligungen"
+          ]
+        },
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": "hero",
+          "headings": [
+            {
+              "level": "h1",
+              "text": "Wo lohnt sich KI in Ihrem Unternehmen wirklich?"
+            }
+          ]
+        },
+        {
+          "id": "was-ist-das",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was ist eine KI-Potenzialanalyse?"
+            },
+            {
+              "level": "h3",
+              "text": "Was betrachtet wird"
+            },
+            {
+              "level": "h3",
+              "text": "Klare Entscheidungsgrundlage"
+            }
+          ]
+        },
+        {
+          "id": "warum",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Warum ist die Analyse entscheidend?"
+            }
+          ]
+        },
+        {
+          "id": "leistungen",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Unsere Leistungen innerhalb der Potenzialanalyse"
+            }
+          ]
+        },
+        {
+          "id": "einsatzbereiche",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Typische Einsatzbereiche und was damit möglich wird"
+            }
+          ]
+        },
+        {
+          "id": "nutzen",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ihr Nutzen aus der Potenzialanalyse"
+            }
+          ]
+        },
+        {
+          "id": "analyse-formular",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Kostenlose Potenzialanalyse starten."
+            },
+            {
+              "level": "h3",
+              "text": "Was Sie danach erhalten"
+            },
+            {
+              "level": "h3",
+              "text": "Potenzialanalyse starten"
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "FAQ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/cookie-hinweis.html",
+      "sha256": "72e13f9ca2f1355b5224c9d02b9c8c3e415463cf4673208553776fdb29a87b1a",
+      "title": "Cookie-Hinweis | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Cookie-Hinweis"
+        },
+        {
+          "level": 2,
+          "text": "Anbieter / Verantwortlicher"
+        },
+        {
+          "level": 2,
+          "text": "1. Überblick"
+        },
+        {
+          "level": 2,
+          "text": "2. Technisch erforderliche Cookies"
+        },
+        {
+          "level": 2,
+          "text": "3. Analyse- und Marketing-Cookies"
+        },
+        {
+          "level": 2,
+          "text": "4. Einwilligung und Widerruf"
+        },
+        {
+          "level": 2,
+          "text": "5. Browser-Einstellungen"
+        },
+        {
+          "level": 2,
+          "text": "Rechtliches"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h1",
+              "text": "Cookie-Hinweis"
+            }
+          ]
+        },
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Anbieter / Verantwortlicher"
+            },
+            {
+              "level": "h2",
+              "text": "1. Überblick"
+            },
+            {
+              "level": "h2",
+              "text": "2. Technisch erforderliche Cookies"
+            },
+            {
+              "level": "h2",
+              "text": "3. Analyse- und Marketing-Cookies"
+            },
+            {
+              "level": "h2",
+              "text": "4. Einwilligung und Widerruf"
+            },
+            {
+              "level": "h2",
+              "text": "5. Browser-Einstellungen"
+            },
+            {
+              "level": "h2",
+              "text": "Rechtliches"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/datenschutz.html",
+      "sha256": "5d21b52976e6d77cde502e3a2f9844e82d6e8e2399e4a58ac8253ffdab2130f0",
+      "title": "Datenschutzerklärung | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Datenschutzerklärung"
+        },
+        {
+          "level": 2,
+          "text": "Anbieter / Verantwortlicher"
+        },
+        {
+          "level": 2,
+          "text": "1. Verantwortlicher"
+        },
+        {
+          "level": 2,
+          "text": "2. Grundsatz der Datenverarbeitung"
+        },
+        {
+          "level": 2,
+          "text": "3. KI-Potenzialanalyse"
+        },
+        {
+          "level": 2,
+          "text": "4. Kontaktformular und E-Mail"
+        },
+        {
+          "level": 2,
+          "text": "5. Hosting und technische Protokolldaten"
+        },
+        {
+          "level": 2,
+          "text": "6. Schriften und Programmbibliotheken"
+        },
+        {
+          "level": 2,
+          "text": "7. Cookies und ähnliche Technologien"
+        },
+        {
+          "level": 2,
+          "text": "8. Betroffenenrechte"
+        },
+        {
+          "level": 2,
+          "text": "9. Stand"
+        },
+        {
+          "level": 2,
+          "text": "Rechtliches"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h1",
+              "text": "Datenschutzerklärung"
+            }
+          ]
+        },
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Anbieter / Verantwortlicher"
+            },
+            {
+              "level": "h2",
+              "text": "1. Verantwortlicher"
+            },
+            {
+              "level": "h2",
+              "text": "2. Grundsatz der Datenverarbeitung"
+            },
+            {
+              "level": "h2",
+              "text": "3. KI-Potenzialanalyse"
+            },
+            {
+              "level": "h2",
+              "text": "4. Kontaktformular und E-Mail"
+            },
+            {
+              "level": "h2",
+              "text": "5. Hosting und technische Protokolldaten"
+            },
+            {
+              "level": "h2",
+              "text": "6. Schriften und Programmbibliotheken"
+            },
+            {
+              "level": "h2",
+              "text": "7. Cookies und ähnliche Technologien"
+            },
+            {
+              "level": "h2",
+              "text": "8. Betroffenenrechte"
+            },
+            {
+              "level": "h2",
+              "text": "9. Stand"
+            },
+            {
+              "level": "h2",
+              "text": "Rechtliches"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/detail_automationen.html",
+      "sha256": "5f67c35007e591135f9f05e6a884581a16c4187dbaaf475c63c397fb3a53f09a",
+      "title": "KI-Automationen für den Mittelstand | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "25 intelligente Helfer für Ihren Arbeitsalltag"
+        },
+        {
+          "level": 2,
+          "text": "Springen Sie direkt zu Ihrem Bereich"
+        },
+        {
+          "level": 2,
+          "text": "Warum Automatisierung heute unverzichtbar ist"
+        },
+        {
+          "level": 2,
+          "text": "Probleme und ihre Folgen"
+        },
+        {
+          "level": 3,
+          "text": "Konkrete Probleme und Engpässe"
+        },
+        {
+          "level": 3,
+          "text": "Folgen für Zeit, Qualität, Kosten und Abläufe"
+        },
+        {
+          "level": 2,
+          "text": "Unser Lösungsansatz"
+        },
+        {
+          "level": 2,
+          "text": "Ihr digitales Verwaltungsteam"
+        },
+        {
+          "level": 2,
+          "text": "Prozesse auf dem Bau intelligent gesteuert"
+        },
+        {
+          "level": 2,
+          "text": "Mitarbeiterprozesse digital und effizient"
+        },
+        {
+          "level": 2,
+          "text": "Mehr Zeit für das Wesentliche"
+        },
+        {
+          "level": 2,
+          "text": "Sichtbarkeit und Kundennähe"
+        },
+        {
+          "level": 2,
+          "text": "Was unsere KI-Automationen für Sie bewegen"
+        },
+        {
+          "level": 2,
+          "text": "Bereit für Ihre KI-Automationen?"
+        },
+        {
+          "level": 2,
+          "text": "Häufige Fragen"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h1",
+              "text": "25 intelligente Helfer für Ihren Arbeitsalltag"
+            }
+          ]
+        },
+        {
+          "id": "bereiche",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Springen Sie direkt zu Ihrem Bereich"
+            }
+          ]
+        },
+        {
+          "id": "ausgangslage",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Warum Automatisierung heute unverzichtbar ist"
+            }
+          ]
+        },
+        {
+          "id": "engpaesse",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Probleme und ihre Folgen"
+            },
+            {
+              "level": "h3",
+              "text": "Konkrete Probleme und Engpässe"
+            },
+            {
+              "level": "h3",
+              "text": "Folgen für Zeit, Qualität, Kosten und Abläufe"
+            }
+          ]
+        },
+        {
+          "id": "loesungsansatz",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Unser Lösungsansatz"
+            }
+          ]
+        },
+        {
+          "id": "gruppe-buero",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ihr digitales Verwaltungsteam"
+            }
+          ]
+        },
+        {
+          "id": "gruppe-baustelle",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Prozesse auf dem Bau intelligent gesteuert"
+            }
+          ]
+        },
+        {
+          "id": "gruppe-personal",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Mitarbeiterprozesse digital und effizient"
+            }
+          ]
+        },
+        {
+          "id": "gruppe-betreuung",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Mehr Zeit für das Wesentliche"
+            }
+          ]
+        },
+        {
+          "id": "gruppe-marketing",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Sichtbarkeit und Kundennähe"
+            }
+          ]
+        },
+        {
+          "id": "nutzen",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was unsere KI-Automationen für Sie bewegen"
+            }
+          ]
+        },
+        {
+          "id": "kontakt",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Bereit für Ihre KI-Automationen?"
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Häufige Fragen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/detail_chatbots.html",
+      "sha256": "418978dfeac18994b1193a4c232d9b73a76241a707b5b7115486d0d413ba6c66",
+      "title": "KI-Chatbots für Service und Kundenanfragen | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Anfragen sofort beantworten. rund um die Uhr."
+        },
+        {
+          "level": 3,
+          "text": "Was sind KI-Chatbots?"
+        },
+        {
+          "level": 3,
+          "text": "Klare Entscheidungsgrundlage"
+        },
+        {
+          "level": 2,
+          "text": "Ausgangslage"
+        },
+        {
+          "level": 2,
+          "text": "Leistungsumfang"
+        },
+        {
+          "level": 3,
+          "text": "Konzeption"
+        },
+        {
+          "level": 3,
+          "text": "Umsetzung"
+        },
+        {
+          "level": 2,
+          "text": "Module des Dialogs"
+        },
+        {
+          "level": 2,
+          "text": "Anwendung"
+        },
+        {
+          "level": 2,
+          "text": "Was damit möglich wird"
+        },
+        {
+          "level": 2,
+          "text": "Ihr konkreter Nutzen"
+        },
+        {
+          "level": 3,
+          "text": "Direkte Auskunft"
+        },
+        {
+          "level": 3,
+          "text": "Weniger Routinearbeit"
+        },
+        {
+          "level": 3,
+          "text": "Gezielte Übergaben"
+        },
+        {
+          "level": 2,
+          "text": "Häufige Fragen"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": "hero",
+          "headings": [
+            {
+              "level": "h1",
+              "text": "Anfragen sofort beantworten. rund um die Uhr."
+            }
+          ]
+        },
+        {
+          "id": "was-ist-das",
+          "headings": [
+            {
+              "level": "h3",
+              "text": "Was sind KI-Chatbots?"
+            },
+            {
+              "level": "h3",
+              "text": "Klare Entscheidungsgrundlage"
+            }
+          ]
+        },
+        {
+          "id": "ausgangslage",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ausgangslage"
+            }
+          ]
+        },
+        {
+          "id": "leistungsumfang",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Leistungsumfang"
+            },
+            {
+              "level": "h3",
+              "text": "Konzeption"
+            },
+            {
+              "level": "h3",
+              "text": "Umsetzung"
+            }
+          ]
+        },
+        {
+          "id": "module",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Module des Dialogs"
+            }
+          ]
+        },
+        {
+          "id": "anwendung",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Anwendung"
+            }
+          ]
+        },
+        {
+          "id": "moeglich",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was damit möglich wird"
+            }
+          ]
+        },
+        {
+          "id": "nutzen",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ihr konkreter Nutzen"
+            },
+            {
+              "level": "h3",
+              "text": "Direkte Auskunft"
+            },
+            {
+              "level": "h3",
+              "text": "Weniger Routinearbeit"
+            },
+            {
+              "level": "h3",
+              "text": "Gezielte Übergaben"
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Häufige Fragen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/detail_datenabgleich.html",
+      "sha256": "1f2d395ae9db1b5607ddf70319ba15a772519fe3795df4bd97165eb090084adf",
+      "title": "Dokumenten- und Datenabgleich automatisieren | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Daten zuverlässig verarbeiten"
+        },
+        {
+          "level": 3,
+          "text": "Was sind Abgleichsysteme?"
+        },
+        {
+          "level": 3,
+          "text": "Klare Entscheidungsgrundlage"
+        },
+        {
+          "level": 2,
+          "text": "Ausgangslage"
+        },
+        {
+          "level": 2,
+          "text": "Leistungsumfang"
+        },
+        {
+          "level": 3,
+          "text": "Konzeption"
+        },
+        {
+          "level": 3,
+          "text": "Umsetzung"
+        },
+        {
+          "level": 2,
+          "text": "Module des Systems"
+        },
+        {
+          "level": 2,
+          "text": "Anwendung"
+        },
+        {
+          "level": 2,
+          "text": "Was damit möglich wird"
+        },
+        {
+          "level": 2,
+          "text": "Ihr konkreter Nutzen"
+        },
+        {
+          "level": 3,
+          "text": "Weniger Aufwand"
+        },
+        {
+          "level": 3,
+          "text": "Bessere Datenqualität"
+        },
+        {
+          "level": 3,
+          "text": "Mehr Nachvollziehbarkeit"
+        },
+        {
+          "level": 2,
+          "text": "Belegverarbeitung in einer Steuerkanzlei"
+        },
+        {
+          "level": 3,
+          "text": "Ausgangslage"
+        },
+        {
+          "level": 3,
+          "text": "Umsetzung"
+        },
+        {
+          "level": 3,
+          "text": "Ergebnis"
+        },
+        {
+          "level": 2,
+          "text": "Datenqualität erhöhen"
+        },
+        {
+          "level": 2,
+          "text": "Häufige Fragen"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": "hero",
+          "headings": [
+            {
+              "level": "h1",
+              "text": "Daten zuverlässig verarbeiten"
+            }
+          ]
+        },
+        {
+          "id": "was-ist-das",
+          "headings": [
+            {
+              "level": "h3",
+              "text": "Was sind Abgleichsysteme?"
+            },
+            {
+              "level": "h3",
+              "text": "Klare Entscheidungsgrundlage"
+            }
+          ]
+        },
+        {
+          "id": "ausgangslage",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ausgangslage"
+            }
+          ]
+        },
+        {
+          "id": "leistungsumfang",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Leistungsumfang"
+            },
+            {
+              "level": "h3",
+              "text": "Konzeption"
+            },
+            {
+              "level": "h3",
+              "text": "Umsetzung"
+            }
+          ]
+        },
+        {
+          "id": "module",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Module des Systems"
+            }
+          ]
+        },
+        {
+          "id": "anwendung",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Anwendung"
+            }
+          ]
+        },
+        {
+          "id": "moeglich",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was damit möglich wird"
+            }
+          ]
+        },
+        {
+          "id": "nutzen",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ihr konkreter Nutzen"
+            },
+            {
+              "level": "h3",
+              "text": "Weniger Aufwand"
+            },
+            {
+              "level": "h3",
+              "text": "Bessere Datenqualität"
+            },
+            {
+              "level": "h3",
+              "text": "Mehr Nachvollziehbarkeit"
+            }
+          ]
+        },
+        {
+          "id": "fallbeispiel",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Belegverarbeitung in einer Steuerkanzlei"
+            },
+            {
+              "level": "h3",
+              "text": "Ausgangslage"
+            },
+            {
+              "level": "h3",
+              "text": "Umsetzung"
+            },
+            {
+              "level": "h3",
+              "text": "Ergebnis"
+            }
+          ]
+        },
+        {
+          "id": "kontakt",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Datenqualität erhöhen"
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Häufige Fragen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/detail_ki-agenten.html",
+      "sha256": "0b0b5b9f2e37a5d08024c6715383cc64adb8de7e2190099ebf0696c298d86b75",
+      "title": "KI-Agenten für automatisierte Abläufe | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Aufgaben abgeben, Kontrolle behalten."
+        },
+        {
+          "level": 2,
+          "text": "Was sind KI-Agenten?"
+        },
+        {
+          "level": 2,
+          "text": "Klare Entscheidungsgrundlage"
+        },
+        {
+          "level": 2,
+          "text": "Ausgangslage"
+        },
+        {
+          "level": 2,
+          "text": "Leistungsumfang"
+        },
+        {
+          "level": 3,
+          "text": "Einsatzrahmen"
+        },
+        {
+          "level": 2,
+          "text": "Konzeption"
+        },
+        {
+          "level": 2,
+          "text": "Umsetzung"
+        },
+        {
+          "level": 2,
+          "text": "Module des Agenten"
+        },
+        {
+          "level": 2,
+          "text": "Anwendung"
+        },
+        {
+          "level": 2,
+          "text": "Was damit möglich wird"
+        },
+        {
+          "level": 2,
+          "text": "Ihr konkreter Nutzen"
+        },
+        {
+          "level": 2,
+          "text": "Agentenpotenzial prüfen"
+        },
+        {
+          "level": 2,
+          "text": "Häufige Fragen"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h1",
+              "text": "Aufgaben abgeben, Kontrolle behalten."
+            }
+          ]
+        },
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was sind KI-Agenten?"
+            },
+            {
+              "level": "h2",
+              "text": "Klare Entscheidungsgrundlage"
+            }
+          ]
+        },
+        {
+          "id": "ausgangslage",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ausgangslage"
+            }
+          ]
+        },
+        {
+          "id": "leistungsumfang",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Leistungsumfang"
+            },
+            {
+              "level": "h3",
+              "text": "Einsatzrahmen"
+            },
+            {
+              "level": "h2",
+              "text": "Konzeption"
+            },
+            {
+              "level": "h2",
+              "text": "Umsetzung"
+            }
+          ]
+        },
+        {
+          "id": "module",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Module des Agenten"
+            }
+          ]
+        },
+        {
+          "id": "anwendung",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Anwendung"
+            }
+          ]
+        },
+        {
+          "id": "moeglich",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was damit möglich wird"
+            }
+          ]
+        },
+        {
+          "id": "nutzen",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ihr konkreter Nutzen"
+            }
+          ]
+        },
+        {
+          "id": "kontakt",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Agentenpotenzial prüfen"
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Häufige Fragen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/detail_ki-sicherheit.html",
+      "sha256": "ea334094a5361eb7ae13d87cbd3c5a58da5cd544dcf522df3f2442b7969594e5",
+      "title": "KI-Sicherheit und Governance für Unternehmen | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Risiken reduzieren und KI sicher skalieren"
+        },
+        {
+          "level": 2,
+          "text": "Was ist KI-Governance?"
+        },
+        {
+          "level": 2,
+          "text": "Klare Entscheidungsgrundlage"
+        },
+        {
+          "level": 2,
+          "text": "Ausgangslage"
+        },
+        {
+          "level": 2,
+          "text": "Leistungsumfang"
+        },
+        {
+          "level": 2,
+          "text": "Konzeption"
+        },
+        {
+          "level": 2,
+          "text": "Umsetzung"
+        },
+        {
+          "level": 2,
+          "text": "Module der Governance"
+        },
+        {
+          "level": 2,
+          "text": "Anwendung"
+        },
+        {
+          "level": 2,
+          "text": "Was damit möglich wird"
+        },
+        {
+          "level": 2,
+          "text": "Ihr konkreter Nutzen"
+        },
+        {
+          "level": 2,
+          "text": "KI-Nutzung absichern"
+        },
+        {
+          "level": 2,
+          "text": "Häufige Fragen"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h1",
+              "text": "Risiken reduzieren und KI sicher skalieren"
+            }
+          ]
+        },
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was ist KI-Governance?"
+            },
+            {
+              "level": "h2",
+              "text": "Klare Entscheidungsgrundlage"
+            }
+          ]
+        },
+        {
+          "id": "ausgangslage",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ausgangslage"
+            }
+          ]
+        },
+        {
+          "id": "leistungsumfang",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Leistungsumfang"
+            },
+            {
+              "level": "h2",
+              "text": "Konzeption"
+            },
+            {
+              "level": "h2",
+              "text": "Umsetzung"
+            }
+          ]
+        },
+        {
+          "id": "module",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Module der Governance"
+            }
+          ]
+        },
+        {
+          "id": "anwendung",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Anwendung"
+            }
+          ]
+        },
+        {
+          "id": "moeglich",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was damit möglich wird"
+            }
+          ]
+        },
+        {
+          "id": "nutzen",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ihr konkreter Nutzen"
+            }
+          ]
+        },
+        {
+          "id": "kontakt",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "KI-Nutzung absichern"
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Häufige Fragen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/detail_ki-software.html",
+      "sha256": "244f39f22c686ca436657985208377535627bf76527f9de6f3dd680d4f29d22c",
+      "title": "Individuelle KI-Software und Integration | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "KI passend integrieren"
+        },
+        {
+          "level": 2,
+          "text": "Was ist individuelle KI-Software?"
+        },
+        {
+          "level": 2,
+          "text": "Klare Entscheidungsgrundlage"
+        },
+        {
+          "level": 2,
+          "text": "Ausgangslage"
+        },
+        {
+          "level": 2,
+          "text": "Leistungsumfang"
+        },
+        {
+          "level": 3,
+          "text": "Integrationsfelder"
+        },
+        {
+          "level": 2,
+          "text": "Konzeption"
+        },
+        {
+          "level": 2,
+          "text": "Umsetzung"
+        },
+        {
+          "level": 2,
+          "text": "Module der Umsetzung"
+        },
+        {
+          "level": 3,
+          "text": "Weitere Bestandteile"
+        },
+        {
+          "level": 3,
+          "text": "Benutzeroberflächen"
+        },
+        {
+          "level": 3,
+          "text": "API-Integration"
+        },
+        {
+          "level": 3,
+          "text": "MCP-Integration"
+        },
+        {
+          "level": 2,
+          "text": "Anwendung"
+        },
+        {
+          "level": 2,
+          "text": "Was damit möglich wird"
+        },
+        {
+          "level": 2,
+          "text": "Ihr konkreter Nutzen"
+        },
+        {
+          "level": 2,
+          "text": "Lösung entwickeln"
+        },
+        {
+          "level": 2,
+          "text": "Häufige Fragen"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h1",
+              "text": "KI passend integrieren"
+            }
+          ]
+        },
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was ist individuelle KI-Software?"
+            },
+            {
+              "level": "h2",
+              "text": "Klare Entscheidungsgrundlage"
+            }
+          ]
+        },
+        {
+          "id": "ausgangslage",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ausgangslage"
+            }
+          ]
+        },
+        {
+          "id": "leistungsumfang",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Leistungsumfang"
+            },
+            {
+              "level": "h3",
+              "text": "Integrationsfelder"
+            },
+            {
+              "level": "h2",
+              "text": "Konzeption"
+            },
+            {
+              "level": "h2",
+              "text": "Umsetzung"
+            }
+          ]
+        },
+        {
+          "id": "module",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Module der Umsetzung"
+            },
+            {
+              "level": "h3",
+              "text": "Weitere Bestandteile"
+            },
+            {
+              "level": "h3",
+              "text": "Benutzeroberflächen"
+            },
+            {
+              "level": "h3",
+              "text": "API-Integration"
+            },
+            {
+              "level": "h3",
+              "text": "MCP-Integration"
+            }
+          ]
+        },
+        {
+          "id": "anwendung",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Anwendung"
+            }
+          ]
+        },
+        {
+          "id": "moeglich",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was damit möglich wird"
+            }
+          ]
+        },
+        {
+          "id": "nutzen",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ihr konkreter Nutzen"
+            }
+          ]
+        },
+        {
+          "id": "kontakt",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Lösung entwickeln"
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Häufige Fragen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/detail_prompt-engineering.html",
+      "sha256": "fc3f4906fe432d697fedb8f6f2cbaa219c9d82e1e4530589c4231c713822880d",
+      "title": "Prompt Engineering für Unternehmen | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Klare Anweisungen für verlässliche KI-Ergebnisse."
+        },
+        {
+          "level": 2,
+          "text": "Was ist Prompt Engineering?"
+        },
+        {
+          "level": 2,
+          "text": "Klare Entscheidungsgrundlage"
+        },
+        {
+          "level": 2,
+          "text": "Ausgangslage"
+        },
+        {
+          "level": 2,
+          "text": "Leistungsumfang"
+        },
+        {
+          "level": 2,
+          "text": "Konzeption"
+        },
+        {
+          "level": 2,
+          "text": "Umsetzung"
+        },
+        {
+          "level": 2,
+          "text": "Module des Systems"
+        },
+        {
+          "level": 2,
+          "text": "Anwendung"
+        },
+        {
+          "level": 2,
+          "text": "Was damit möglich wird"
+        },
+        {
+          "level": 2,
+          "text": "Ihr konkreter Nutzen"
+        },
+        {
+          "level": 2,
+          "text": "Produktbeschreibungen in einem Online-Shop für Gartenbedarf"
+        },
+        {
+          "level": 3,
+          "text": "Ausgangslage"
+        },
+        {
+          "level": 3,
+          "text": "Umsetzung"
+        },
+        {
+          "level": 3,
+          "text": "Ergebnis"
+        },
+        {
+          "level": 2,
+          "text": "Prompt-Potenzial prüfen"
+        },
+        {
+          "level": 2,
+          "text": "Häufige Fragen"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h1",
+              "text": "Klare Anweisungen für verlässliche KI-Ergebnisse."
+            }
+          ]
+        },
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was ist Prompt Engineering?"
+            },
+            {
+              "level": "h2",
+              "text": "Klare Entscheidungsgrundlage"
+            }
+          ]
+        },
+        {
+          "id": "ausgangslage",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ausgangslage"
+            }
+          ]
+        },
+        {
+          "id": "leistungsumfang",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Leistungsumfang"
+            },
+            {
+              "level": "h2",
+              "text": "Konzeption"
+            },
+            {
+              "level": "h2",
+              "text": "Umsetzung"
+            }
+          ]
+        },
+        {
+          "id": "module",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Module des Systems"
+            }
+          ]
+        },
+        {
+          "id": "anwendung",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Anwendung"
+            }
+          ]
+        },
+        {
+          "id": "moeglich",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was damit möglich wird"
+            }
+          ]
+        },
+        {
+          "id": "nutzen",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ihr konkreter Nutzen"
+            }
+          ]
+        },
+        {
+          "id": "fallbeispiel",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Produktbeschreibungen in einem Online-Shop für Gartenbedarf"
+            },
+            {
+              "level": "h3",
+              "text": "Ausgangslage"
+            },
+            {
+              "level": "h3",
+              "text": "Umsetzung"
+            },
+            {
+              "level": "h3",
+              "text": "Ergebnis"
+            }
+          ]
+        },
+        {
+          "id": "kontakt",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Prompt-Potenzial prüfen"
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Häufige Fragen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/detail_prozessautomatisierung.html",
+      "sha256": "cd6c66ad2552fee394eacfd864dea1679dec7359e729bbb49f7394000bc258fb",
+      "title": "Prozessautomatisierung für den Mittelstand | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Prozesse automatisieren"
+        },
+        {
+          "level": 2,
+          "text": "Was ist Prozessautomatisierung?"
+        },
+        {
+          "level": 2,
+          "text": "Klare Entscheidungsgrundlage"
+        },
+        {
+          "level": 2,
+          "text": "Ausgangslage"
+        },
+        {
+          "level": 2,
+          "text": "Leistungsumfang"
+        },
+        {
+          "level": 2,
+          "text": "Konzeption"
+        },
+        {
+          "level": 2,
+          "text": "Umsetzung"
+        },
+        {
+          "level": 2,
+          "text": "Module des Workflows"
+        },
+        {
+          "level": 2,
+          "text": "Anwendung"
+        },
+        {
+          "level": 2,
+          "text": "Was damit möglich wird"
+        },
+        {
+          "level": 2,
+          "text": "Ihr konkreter Nutzen"
+        },
+        {
+          "level": 2,
+          "text": "Angebotserstellung in einem Elektroinstallationsbetrieb"
+        },
+        {
+          "level": 3,
+          "text": "Ausgangslage"
+        },
+        {
+          "level": 3,
+          "text": "Umsetzung"
+        },
+        {
+          "level": 3,
+          "text": "Ergebnis"
+        },
+        {
+          "level": 2,
+          "text": "Prozesse prüfen"
+        },
+        {
+          "level": 2,
+          "text": "Häufige Fragen"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h1",
+              "text": "Prozesse automatisieren"
+            }
+          ]
+        },
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was ist Prozessautomatisierung?"
+            },
+            {
+              "level": "h2",
+              "text": "Klare Entscheidungsgrundlage"
+            }
+          ]
+        },
+        {
+          "id": "ausgangslage",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ausgangslage"
+            }
+          ]
+        },
+        {
+          "id": "leistungsumfang",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Leistungsumfang"
+            },
+            {
+              "level": "h2",
+              "text": "Konzeption"
+            },
+            {
+              "level": "h2",
+              "text": "Umsetzung"
+            }
+          ]
+        },
+        {
+          "id": "module",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Module des Workflows"
+            }
+          ]
+        },
+        {
+          "id": "anwendung",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Anwendung"
+            }
+          ]
+        },
+        {
+          "id": "moeglich",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was damit möglich wird"
+            }
+          ]
+        },
+        {
+          "id": "nutzen",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ihr konkreter Nutzen"
+            }
+          ]
+        },
+        {
+          "id": "fallbeispiel",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Angebotserstellung in einem Elektroinstallationsbetrieb"
+            },
+            {
+              "level": "h3",
+              "text": "Ausgangslage"
+            },
+            {
+              "level": "h3",
+              "text": "Umsetzung"
+            },
+            {
+              "level": "h3",
+              "text": "Ergebnis"
+            }
+          ]
+        },
+        {
+          "id": "kontakt",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Prozesse prüfen"
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Häufige Fragen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/detail_roadmap.html",
+      "sha256": "d7b6cdeb8eba8fc955b665eb94343ff11c4b536a2d9da93ab6dc906f81c4726d",
+      "title": "KI-Beratung und KI-Roadmap für KMU | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Von der Idee zum belastbaren Plan."
+        },
+        {
+          "level": 2,
+          "text": "Was ist eine KI-Roadmap?"
+        },
+        {
+          "level": 2,
+          "text": "Klare Entscheidungsgrundlage"
+        },
+        {
+          "level": 2,
+          "text": "Ausgangslage"
+        },
+        {
+          "level": 2,
+          "text": "Leistungsumfang"
+        },
+        {
+          "level": 2,
+          "text": "Strategie"
+        },
+        {
+          "level": 2,
+          "text": "Planung"
+        },
+        {
+          "level": 2,
+          "text": "Module der Roadmap"
+        },
+        {
+          "level": 2,
+          "text": "Anwendung"
+        },
+        {
+          "level": 2,
+          "text": "Was damit möglich wird"
+        },
+        {
+          "level": 2,
+          "text": "Ihr konkreter Nutzen"
+        },
+        {
+          "level": 2,
+          "text": "Roadmap entwickeln"
+        },
+        {
+          "level": 2,
+          "text": "Häufige Fragen"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h1",
+              "text": "Von der Idee zum belastbaren Plan."
+            }
+          ]
+        },
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was ist eine KI-Roadmap?"
+            },
+            {
+              "level": "h2",
+              "text": "Klare Entscheidungsgrundlage"
+            }
+          ]
+        },
+        {
+          "id": "ausgangslage",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ausgangslage"
+            }
+          ]
+        },
+        {
+          "id": "leistungsumfang",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Leistungsumfang"
+            },
+            {
+              "level": "h2",
+              "text": "Strategie"
+            },
+            {
+              "level": "h2",
+              "text": "Planung"
+            }
+          ]
+        },
+        {
+          "id": "module",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Module der Roadmap"
+            }
+          ]
+        },
+        {
+          "id": "anwendung",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Anwendung"
+            }
+          ]
+        },
+        {
+          "id": "moeglich",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was damit möglich wird"
+            }
+          ]
+        },
+        {
+          "id": "nutzen",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ihr konkreter Nutzen"
+            }
+          ]
+        },
+        {
+          "id": "kontakt",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Roadmap entwickeln"
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Häufige Fragen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/detail_seo.html",
+      "sha256": "6db69f751c3bfc890875e58dac9d66d9fd77852024ababd7cc7d53da3582743f",
+      "title": "SEO und digitale Sichtbarkeit für KMU | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Sichtbarkeit aufbauen"
+        },
+        {
+          "level": 2,
+          "text": "Was ist SEO?"
+        },
+        {
+          "level": 2,
+          "text": "Klare Entscheidungsgrundlage"
+        },
+        {
+          "level": 2,
+          "text": "Ausgangslage"
+        },
+        {
+          "level": 2,
+          "text": "Leistungsumfang"
+        },
+        {
+          "level": 2,
+          "text": "Analyse"
+        },
+        {
+          "level": 2,
+          "text": "Umsetzung"
+        },
+        {
+          "level": 2,
+          "text": "Module der Optimierung"
+        },
+        {
+          "level": 3,
+          "text": "Keyword-Strategie"
+        },
+        {
+          "level": 3,
+          "text": "Suchintention"
+        },
+        {
+          "level": 3,
+          "text": "Seitenarchitektur"
+        },
+        {
+          "level": 3,
+          "text": "Content-Struktur"
+        },
+        {
+          "level": 3,
+          "text": "OnPage-Optimierung"
+        },
+        {
+          "level": 3,
+          "text": "Technische SEO"
+        },
+        {
+          "level": 3,
+          "text": "Interne Verlinkung"
+        },
+        {
+          "level": 3,
+          "text": "Lokale Sichtbarkeit"
+        },
+        {
+          "level": 3,
+          "text": "SEO für KI-Suche"
+        },
+        {
+          "level": 3,
+          "text": "Monitoring"
+        },
+        {
+          "level": 2,
+          "text": "Anwendung"
+        },
+        {
+          "level": 2,
+          "text": "Was damit möglich wird"
+        },
+        {
+          "level": 2,
+          "text": "Ihr konkreter Nutzen"
+        },
+        {
+          "level": 2,
+          "text": "Sichtbarkeit verbessern"
+        },
+        {
+          "level": 2,
+          "text": "Häufige Fragen"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [
+        "<iframe id=\"nv-seo-inline-frame\" src=\"https://seo.nurovelle.de/toolbox/embed?inline=1\" title=\"Nurovelle SEO Toolbox\"></iframe>"
+      ],
+      "sections": [
+        {
+          "id": "hero",
+          "headings": [
+            {
+              "level": "h1",
+              "text": "Sichtbarkeit aufbauen"
+            }
+          ]
+        },
+        {
+          "id": "was-ist-seo",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was ist SEO?"
+            },
+            {
+              "level": "h2",
+              "text": "Klare Entscheidungsgrundlage"
+            }
+          ]
+        },
+        {
+          "id": "ausgangslage",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ausgangslage"
+            }
+          ]
+        },
+        {
+          "id": "leistungsumfang",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Leistungsumfang"
+            },
+            {
+              "level": "h2",
+              "text": "Analyse"
+            },
+            {
+              "level": "h2",
+              "text": "Umsetzung"
+            }
+          ]
+        },
+        {
+          "id": "module",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Module der Optimierung"
+            },
+            {
+              "level": "h3",
+              "text": "Keyword-Strategie"
+            },
+            {
+              "level": "h3",
+              "text": "Suchintention"
+            },
+            {
+              "level": "h3",
+              "text": "Seitenarchitektur"
+            },
+            {
+              "level": "h3",
+              "text": "Content-Struktur"
+            },
+            {
+              "level": "h3",
+              "text": "OnPage-Optimierung"
+            },
+            {
+              "level": "h3",
+              "text": "Technische SEO"
+            },
+            {
+              "level": "h3",
+              "text": "Interne Verlinkung"
+            },
+            {
+              "level": "h3",
+              "text": "Lokale Sichtbarkeit"
+            },
+            {
+              "level": "h3",
+              "text": "SEO für KI-Suche"
+            },
+            {
+              "level": "h3",
+              "text": "Monitoring"
+            }
+          ]
+        },
+        {
+          "id": "anwendung",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Anwendung"
+            }
+          ]
+        },
+        {
+          "id": "moeglich",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was damit möglich wird"
+            }
+          ]
+        },
+        {
+          "id": "nutzen",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ihr konkreter Nutzen"
+            }
+          ]
+        },
+        {
+          "id": "kontakt",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Sichtbarkeit verbessern"
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Häufige Fragen"
+            }
+          ]
+        },
+        {
+          "id": null,
+          "headings": []
+        }
+      ]
+    },
+    {
+      "path": "homepage/detail_sprachassistenten.html",
+      "sha256": "7fe8f32688f692f0d4baa99b6fff0f5fa026a35cef678b9e1869f80931801568",
+      "title": "KI-Sprachassistenten für Telefon und Termine | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Anrufe automatisch entgegennehmen und weiterleiten."
+        },
+        {
+          "level": 2,
+          "text": "Was sind KI-Sprachassistenten?"
+        },
+        {
+          "level": 2,
+          "text": "Klare Entscheidungsgrundlage"
+        },
+        {
+          "level": 2,
+          "text": "Ausgangslage"
+        },
+        {
+          "level": 2,
+          "text": "Leistungsumfang"
+        },
+        {
+          "level": 2,
+          "text": "Konzeption"
+        },
+        {
+          "level": 2,
+          "text": "Umsetzung"
+        },
+        {
+          "level": 2,
+          "text": "Module des Dialogs"
+        },
+        {
+          "level": 2,
+          "text": "Anwendung"
+        },
+        {
+          "level": 2,
+          "text": "Was damit möglich wird"
+        },
+        {
+          "level": 2,
+          "text": "Ihr konkreter Nutzen"
+        },
+        {
+          "level": 2,
+          "text": "Sprachpotenzial prüfen"
+        },
+        {
+          "level": 2,
+          "text": "Häufige Fragen"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h1",
+              "text": "Anrufe automatisch entgegennehmen und weiterleiten."
+            }
+          ]
+        },
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was sind KI-Sprachassistenten?"
+            },
+            {
+              "level": "h2",
+              "text": "Klare Entscheidungsgrundlage"
+            }
+          ]
+        },
+        {
+          "id": "ausgangslage",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ausgangslage"
+            }
+          ]
+        },
+        {
+          "id": "leistungsumfang",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Leistungsumfang"
+            },
+            {
+              "level": "h2",
+              "text": "Konzeption"
+            },
+            {
+              "level": "h2",
+              "text": "Umsetzung"
+            }
+          ]
+        },
+        {
+          "id": "module",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Module des Dialogs"
+            }
+          ]
+        },
+        {
+          "id": "anwendung",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Anwendung"
+            }
+          ]
+        },
+        {
+          "id": "moeglich",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was damit möglich wird"
+            }
+          ]
+        },
+        {
+          "id": "nutzen",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ihr konkreter Nutzen"
+            }
+          ]
+        },
+        {
+          "id": "kontakt",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Sprachpotenzial prüfen"
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Häufige Fragen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/detail_warum-nurovelle.html",
+      "sha256": "910362fb3c3b31aded35654afd4a141f3d23b5d22515b3769e11676205df7ca1",
+      "title": "Warum Nurovelle: KI-Systeme aus einer Hand",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Technik mit Systemverständnis"
+        },
+        {
+          "level": 2,
+          "text": "Was Nurovelle verbindet"
+        },
+        {
+          "level": 2,
+          "text": "Die passende Lösung"
+        },
+        {
+          "level": 2,
+          "text": "Ihr konkreter Nutzen"
+        },
+        {
+          "level": 2,
+          "text": "Strukturiertes Vorgehen"
+        },
+        {
+          "level": 2,
+          "text": "Wann Nurovelle unterstützt"
+        },
+        {
+          "level": 2,
+          "text": "Grundsätze der Umsetzung"
+        },
+        {
+          "level": 2,
+          "text": "Projektpotenzial prüfen"
+        },
+        {
+          "level": 2,
+          "text": "Häufige Fragen"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h1",
+              "text": "Technik mit Systemverständnis"
+            }
+          ]
+        },
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was Nurovelle verbindet"
+            },
+            {
+              "level": "h2",
+              "text": "Die passende Lösung"
+            }
+          ]
+        },
+        {
+          "id": "nutzen",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ihr konkreter Nutzen"
+            }
+          ]
+        },
+        {
+          "id": "projektablauf",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Strukturiertes Vorgehen"
+            }
+          ]
+        },
+        {
+          "id": "moeglichkeiten",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Wann Nurovelle unterstützt"
+            }
+          ]
+        },
+        {
+          "id": "leistungsumfang",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Grundsätze der Umsetzung"
+            }
+          ]
+        },
+        {
+          "id": "kontakt",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Projektpotenzial prüfen"
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Häufige Fragen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/detail_workflows.html",
+      "sha256": "45e046b2ed227c3e9e2d45ae2c612b32e29ea719ed2559eb907c2080cb83e1d3",
+      "title": "Workflows und Prozessautomatisierung | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Abläufe automatisieren"
+        },
+        {
+          "level": 2,
+          "text": "Was sind automatisierte Workflows?"
+        },
+        {
+          "level": 2,
+          "text": "Klare Entscheidungsgrundlage"
+        },
+        {
+          "level": 2,
+          "text": "Ausgangslage"
+        },
+        {
+          "level": 2,
+          "text": "Leistungsumfang"
+        },
+        {
+          "level": 2,
+          "text": "Konzeption"
+        },
+        {
+          "level": 2,
+          "text": "Umsetzung"
+        },
+        {
+          "level": 2,
+          "text": "Module des Workflows"
+        },
+        {
+          "level": 3,
+          "text": "Weitere Bestandteile"
+        },
+        {
+          "level": 2,
+          "text": "Anwendung"
+        },
+        {
+          "level": 2,
+          "text": "Prompt Engineering im Workflow"
+        },
+        {
+          "level": 2,
+          "text": "Was damit möglich wird"
+        },
+        {
+          "level": 2,
+          "text": "Ihr konkreter Nutzen"
+        },
+        {
+          "level": 2,
+          "text": "Prozesse automatisieren"
+        },
+        {
+          "level": 2,
+          "text": "Häufige Fragen"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h1",
+              "text": "Abläufe automatisieren"
+            }
+          ]
+        },
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was sind automatisierte Workflows?"
+            },
+            {
+              "level": "h2",
+              "text": "Klare Entscheidungsgrundlage"
+            }
+          ]
+        },
+        {
+          "id": "ausgangslage",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ausgangslage"
+            }
+          ]
+        },
+        {
+          "id": "leistungsumfang",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Leistungsumfang"
+            },
+            {
+              "level": "h2",
+              "text": "Konzeption"
+            },
+            {
+              "level": "h2",
+              "text": "Umsetzung"
+            }
+          ]
+        },
+        {
+          "id": "module",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Module des Workflows"
+            },
+            {
+              "level": "h3",
+              "text": "Weitere Bestandteile"
+            }
+          ]
+        },
+        {
+          "id": "anwendung",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Anwendung"
+            }
+          ]
+        },
+        {
+          "id": "prompts",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Prompt Engineering im Workflow"
+            }
+          ]
+        },
+        {
+          "id": "moeglich",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was damit möglich wird"
+            }
+          ]
+        },
+        {
+          "id": "nutzen",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ihr konkreter Nutzen"
+            }
+          ]
+        },
+        {
+          "id": "kontakt",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Prozesse automatisieren"
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Häufige Fragen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/impressum.html",
+      "sha256": "97ecef975f422ce8e98f4bb9fc57e7f11cd690a8522f1f0b366235c424b9ae18",
+      "title": "Impressum | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Impressum"
+        },
+        {
+          "level": 2,
+          "text": "Anbieter / Verantwortlicher"
+        },
+        {
+          "level": 2,
+          "text": "Kontakt"
+        },
+        {
+          "level": 2,
+          "text": "Verantwortlich für Inhalte"
+        },
+        {
+          "level": 2,
+          "text": "Haftung für Inhalte und Links"
+        },
+        {
+          "level": 2,
+          "text": "Rechtliches"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h1",
+              "text": "Impressum"
+            }
+          ]
+        },
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Anbieter / Verantwortlicher"
+            },
+            {
+              "level": "h2",
+              "text": "Kontakt"
+            },
+            {
+              "level": "h2",
+              "text": "Verantwortlich für Inhalte"
+            },
+            {
+              "level": "h2",
+              "text": "Haftung für Inhalte und Links"
+            },
+            {
+              "level": "h2",
+              "text": "Rechtliches"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/index.html",
+      "sha256": "badc1c626e54200bf5357603889c324021c0982387c998ca52f1e5f8631473fb",
+      "title": "KI-Systeme für den Mittelstand | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "KI-Agenten für echte Geschäftsprozesse."
+        },
+        {
+          "level": 2,
+          "text": "Nurovelle automatisiert wiederkehrende Aufgaben, macht Wissen nutzbar und verbindet bestehende Systeme mit individueller KI-Software."
+        },
+        {
+          "level": 2,
+          "text": "Warum Nurovelle"
+        },
+        {
+          "level": 2,
+          "text": "Ihr erstes KI-Projekt"
+        },
+        {
+          "level": 3,
+          "text": "Prozess klären"
+        },
+        {
+          "level": 3,
+          "text": "Daten prüfen"
+        },
+        {
+          "level": 3,
+          "text": "Umsetzung planen"
+        },
+        {
+          "level": 2,
+          "text": "Sie haben bereits eine konkrete KI-Idee?"
+        },
+        {
+          "level": 3,
+          "text": "Datenbasierte Entscheidungshilfe"
+        },
+        {
+          "level": 3,
+          "text": "Prozessautomatisierung"
+        },
+        {
+          "level": 3,
+          "text": "Unternehmenswissen schnell finden"
+        },
+        {
+          "level": 2,
+          "text": "Automationspakete."
+        },
+        {
+          "level": 3,
+          "text": "Betreuungspaket"
+        },
+        {
+          "level": 3,
+          "text": "Handwerkspaket"
+        },
+        {
+          "level": 3,
+          "text": "Büropaket"
+        },
+        {
+          "level": 2,
+          "text": "KI-Leistungen von Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "◎ Einsatzbereiche"
+        },
+        {
+          "level": 3,
+          "text": "Potenzialanalyse"
+        },
+        {
+          "level": 4,
+          "text": "Klare Potenzialübersicht"
+        },
+        {
+          "level": 3,
+          "text": "◎ Einsatzbereiche"
+        },
+        {
+          "level": 3,
+          "text": "KI-Roadmap"
+        },
+        {
+          "level": 4,
+          "text": "Realistische Roadmap"
+        },
+        {
+          "level": 3,
+          "text": "◎ Einsatzbereiche"
+        },
+        {
+          "level": 3,
+          "text": "KI-Agenten"
+        },
+        {
+          "level": 4,
+          "text": "Kontrollierter KI-Agent"
+        },
+        {
+          "level": 3,
+          "text": "◎ Einsatzbereiche"
+        },
+        {
+          "level": 3,
+          "text": "Chatbots"
+        },
+        {
+          "level": 4,
+          "text": "Konsistente Dialogführung"
+        },
+        {
+          "level": 3,
+          "text": "◎ Einsatzbereiche"
+        },
+        {
+          "level": 3,
+          "text": "Sprachassistenten"
+        },
+        {
+          "level": 4,
+          "text": "Automatisierte Gesprächsannahme"
+        },
+        {
+          "level": 3,
+          "text": "◎ Einsatzbereiche"
+        },
+        {
+          "level": 3,
+          "text": "KI-Automationen"
+        },
+        {
+          "level": 4,
+          "text": "Entlastung ohne langes Projekt"
+        },
+        {
+          "level": 3,
+          "text": "◎ Einsatzbereiche"
+        },
+        {
+          "level": 3,
+          "text": "KI-Governance"
+        },
+        {
+          "level": 4,
+          "text": "Verbindlicher Governance-Rahmen"
+        },
+        {
+          "level": 3,
+          "text": "◎ Einsatzbereiche"
+        },
+        {
+          "level": 3,
+          "text": "KI-Workflows"
+        },
+        {
+          "level": 4,
+          "text": "Stabiler automatisierter Workflow"
+        },
+        {
+          "level": 3,
+          "text": "◎ Einsatzbereiche"
+        },
+        {
+          "level": 3,
+          "text": "Daten-Abgleich"
+        },
+        {
+          "level": 4,
+          "text": "Strukturierte und geprüfte Daten"
+        },
+        {
+          "level": 3,
+          "text": "◎ Einsatzbereiche"
+        },
+        {
+          "level": 3,
+          "text": "KI-Software"
+        },
+        {
+          "level": 4,
+          "text": "Integrierte KI-Lösung"
+        },
+        {
+          "level": 3,
+          "text": "◎ Einsatzbereiche"
+        },
+        {
+          "level": 3,
+          "text": "SEO-Systeme"
+        },
+        {
+          "level": 4,
+          "text": "Priorisierte SEO-Grundlage"
+        },
+        {
+          "level": 2,
+          "text": "Kostenlose KI-Potenzialanalyse."
+        },
+        {
+          "level": 3,
+          "text": "Richtwert berechnen"
+        },
+        {
+          "level": 3,
+          "text": "Automatisierungspotenzial"
+        },
+        {
+          "level": 3,
+          "text": "Kostenlose Potenzialanalyse"
+        },
+        {
+          "level": 3,
+          "text": "Tiefgehende Potenzialanalyse"
+        },
+        {
+          "level": 3,
+          "text": "Kostenlose Potenzialanalyse"
+        },
+        {
+          "level": 2,
+          "text": "Vom Geschäftsprozess zur KI-Lösung"
+        },
+        {
+          "level": 3,
+          "text": "Aufgabe erfassen"
+        },
+        {
+          "level": 3,
+          "text": "KI-Potenzial bewerten"
+        },
+        {
+          "level": 3,
+          "text": "Daten prüfen"
+        },
+        {
+          "level": 3,
+          "text": "Prozess modellieren"
+        },
+        {
+          "level": 3,
+          "text": "Lösung auswählen"
+        },
+        {
+          "level": 3,
+          "text": "Umsetzung strukturieren"
+        },
+        {
+          "level": 2,
+          "text": "Lassen Sie uns über Ihren nächsten Schritt sprechen"
+        },
+        {
+          "level": 3,
+          "text": "Tino Schneider"
+        },
+        {
+          "level": 3,
+          "text": "Unverbindliches Erstgespräch"
+        },
+        {
+          "level": 2,
+          "text": "Downloads für Ihre KI-Projekte"
+        },
+        {
+          "level": 3,
+          "text": "Case Study KI-Automatisierung"
+        },
+        {
+          "level": 3,
+          "text": "ROI-Guide für KI-Automatisierung"
+        },
+        {
+          "level": 3,
+          "text": "Prompt Guide"
+        },
+        {
+          "level": 3,
+          "text": "Checkliste KI-Potenziale"
+        },
+        {
+          "level": 3,
+          "text": "Checkliste KI-Potenziale"
+        },
+        {
+          "level": 2,
+          "text": "Fragen zu KI-Projekten und Zusammenarbeit"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        },
+        {
+          "level": 3,
+          "text": "Fast zu früh!"
+        },
+        {
+          "level": 3,
+          "text": "Was hat dich fast vom Kauf abgehalten?"
+        }
+      ],
+      "forms": [
+        {
+          "id": "nvAnaForm",
+          "action": "analyse.html#analyse-formular",
+          "method": "get",
+          "fields": [
+            {
+              "name": "vorname",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "nachname",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            },
+            {
+              "name": "unternehmen",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "branche",
+              "type": "select",
+              "required": true
+            },
+            {
+              "name": "mitarbeiteranzahl",
+              "type": "select",
+              "required": false
+            },
+            {
+              "name": "herausforderung",
+              "type": "textarea",
+              "required": true
+            },
+            {
+              "name": "zeitaufwand",
+              "type": "select",
+              "required": true
+            },
+            {
+              "name": "datenlage",
+              "type": "select",
+              "required": true
+            },
+            {
+              "name": "potenzial_prozent",
+              "type": "hidden",
+              "required": false
+            },
+            {
+              "name": "potenzial_stunden_jahr",
+              "type": "hidden",
+              "required": false
+            },
+            {
+              "name": "potenzial_einsparung_eur",
+              "type": "hidden",
+              "required": false
+            },
+            {
+              "name": "anteil_automatisierbar",
+              "type": "hidden",
+              "required": false
+            },
+            {
+              "name": "stundensatz",
+              "type": "hidden",
+              "required": false
+            },
+            {
+              "name": "website_confirmation",
+              "type": "text",
+              "required": false
+            },
+            {
+              "name": "privacy_consent",
+              "type": "checkbox",
+              "required": true
+            },
+            {
+              "name": "newsletter",
+              "type": "checkbox",
+              "required": false
+            }
+          ],
+          "groups": []
+        },
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": "hero",
+          "headings": [
+            {
+              "level": "h1",
+              "text": "KI-Agenten für echte Geschäftsprozesse."
+            },
+            {
+              "level": "h2",
+              "text": "Nurovelle automatisiert wiederkehrende Aufgaben, macht Wissen nutzbar und verbindet bestehende Systeme mit individueller KI-Software."
+            }
+          ]
+        },
+        {
+          "id": "warum-nurovelle",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Warum Nurovelle"
+            }
+          ]
+        },
+        {
+          "id": "ki-projekt-start",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ihr erstes KI-Projekt"
+            },
+            {
+              "level": "h3",
+              "text": "Prozess klären"
+            },
+            {
+              "level": "h3",
+              "text": "Daten prüfen"
+            },
+            {
+              "level": "h3",
+              "text": "Umsetzung planen"
+            }
+          ]
+        },
+        {
+          "id": "projektidee",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Sie haben bereits eine konkrete KI-Idee?"
+            },
+            {
+              "level": "h3",
+              "text": "Datenbasierte Entscheidungshilfe"
+            },
+            {
+              "level": "h3",
+              "text": "Prozessautomatisierung"
+            },
+            {
+              "level": "h3",
+              "text": "Unternehmenswissen schnell finden"
+            }
+          ]
+        },
+        {
+          "id": "pakete",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Automationspakete."
+            },
+            {
+              "level": "h3",
+              "text": "Betreuungspaket"
+            },
+            {
+              "level": "h3",
+              "text": "Handwerkspaket"
+            },
+            {
+              "level": "h3",
+              "text": "Büropaket"
+            }
+          ]
+        },
+        {
+          "id": "leistungen",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "KI-Leistungen von Nurovelle"
+            },
+            {
+              "level": "h3",
+              "text": "◎ Einsatzbereiche"
+            },
+            {
+              "level": "h3",
+              "text": "Potenzialanalyse"
+            },
+            {
+              "level": "h3",
+              "text": "◎ Einsatzbereiche"
+            },
+            {
+              "level": "h3",
+              "text": "KI-Roadmap"
+            },
+            {
+              "level": "h3",
+              "text": "◎ Einsatzbereiche"
+            },
+            {
+              "level": "h3",
+              "text": "KI-Agenten"
+            },
+            {
+              "level": "h3",
+              "text": "◎ Einsatzbereiche"
+            },
+            {
+              "level": "h3",
+              "text": "Chatbots"
+            },
+            {
+              "level": "h3",
+              "text": "◎ Einsatzbereiche"
+            },
+            {
+              "level": "h3",
+              "text": "Sprachassistenten"
+            },
+            {
+              "level": "h3",
+              "text": "◎ Einsatzbereiche"
+            },
+            {
+              "level": "h3",
+              "text": "KI-Automationen"
+            },
+            {
+              "level": "h3",
+              "text": "◎ Einsatzbereiche"
+            },
+            {
+              "level": "h3",
+              "text": "KI-Governance"
+            },
+            {
+              "level": "h3",
+              "text": "◎ Einsatzbereiche"
+            },
+            {
+              "level": "h3",
+              "text": "KI-Workflows"
+            },
+            {
+              "level": "h3",
+              "text": "◎ Einsatzbereiche"
+            },
+            {
+              "level": "h3",
+              "text": "Daten-Abgleich"
+            },
+            {
+              "level": "h3",
+              "text": "◎ Einsatzbereiche"
+            },
+            {
+              "level": "h3",
+              "text": "KI-Software"
+            },
+            {
+              "level": "h3",
+              "text": "◎ Einsatzbereiche"
+            },
+            {
+              "level": "h3",
+              "text": "SEO-Systeme"
+            }
+          ]
+        },
+        {
+          "id": "potenzialanalyse",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Kostenlose KI-Potenzialanalyse."
+            },
+            {
+              "level": "h3",
+              "text": "Richtwert berechnen"
+            },
+            {
+              "level": "h3",
+              "text": "Automatisierungspotenzial"
+            },
+            {
+              "level": "h3",
+              "text": "Kostenlose Potenzialanalyse"
+            },
+            {
+              "level": "h3",
+              "text": "Tiefgehende Potenzialanalyse"
+            },
+            {
+              "level": "h3",
+              "text": "Kostenlose Potenzialanalyse"
+            }
+          ]
+        },
+        {
+          "id": "prozess-zur-loesung",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Vom Geschäftsprozess zur KI-Lösung"
+            },
+            {
+              "level": "h3",
+              "text": "Aufgabe erfassen"
+            },
+            {
+              "level": "h3",
+              "text": "KI-Potenzial bewerten"
+            },
+            {
+              "level": "h3",
+              "text": "Daten prüfen"
+            },
+            {
+              "level": "h3",
+              "text": "Prozess modellieren"
+            },
+            {
+              "level": "h3",
+              "text": "Lösung auswählen"
+            },
+            {
+              "level": "h3",
+              "text": "Umsetzung strukturieren"
+            }
+          ]
+        },
+        {
+          "id": "kontakt",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Lassen Sie uns über Ihren nächsten Schritt sprechen"
+            },
+            {
+              "level": "h3",
+              "text": "Tino Schneider"
+            },
+            {
+              "level": "h3",
+              "text": "Unverbindliches Erstgespräch"
+            }
+          ]
+        },
+        {
+          "id": "downloads",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Downloads für Ihre KI-Projekte"
+            },
+            {
+              "level": "h3",
+              "text": "Case Study KI-Automatisierung"
+            },
+            {
+              "level": "h3",
+              "text": "ROI-Guide für KI-Automatisierung"
+            },
+            {
+              "level": "h3",
+              "text": "Prompt Guide"
+            },
+            {
+              "level": "h3",
+              "text": "Checkliste KI-Potenziale"
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Fragen zu KI-Projekten und Zusammenarbeit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/paket-betreuung.html",
+      "sha256": "e46de4204c6cdee3b478107449d54527520cb7f6e15886741a37b9fb5778ea15",
+      "title": "KI-Paket für Betreuungsdienste | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Eine Anmeldung statt vier Programme – kein Datensalat."
+        },
+        {
+          "level": 2,
+          "text": "Was ist das Betreuungspaket?"
+        },
+        {
+          "level": 2,
+          "text": "Ihnen gehört das Werkzeug"
+        },
+        {
+          "level": 2,
+          "text": "Ausgangslage"
+        },
+        {
+          "level": 2,
+          "text": "Leistungsumfang"
+        },
+        {
+          "level": 2,
+          "text": "In der Einrichtung"
+        },
+        {
+          "level": 2,
+          "text": "Im Servicevertrag"
+        },
+        {
+          "level": 2,
+          "text": "Module des Betreuungspakets"
+        },
+        {
+          "level": 2,
+          "text": "Anwendung"
+        },
+        {
+          "level": 2,
+          "text": "Was damit möglich wird"
+        },
+        {
+          "level": 2,
+          "text": "Ihr konkreter Nutzen"
+        },
+        {
+          "level": 2,
+          "text": "Wo die Daten liegen"
+        },
+        {
+          "level": 2,
+          "text": "Preis und Vertrag"
+        },
+        {
+          "level": 2,
+          "text": "Nicht enthalten, weil es direkt auf Ihren Namen läuft"
+        },
+        {
+          "level": 2,
+          "text": "Häufige Fragen"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h1",
+              "text": "Eine Anmeldung statt vier Programme – kein Datensalat."
+            }
+          ]
+        },
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was ist das Betreuungspaket?"
+            },
+            {
+              "level": "h2",
+              "text": "Ihnen gehört das Werkzeug"
+            }
+          ]
+        },
+        {
+          "id": "ausgangslage",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ausgangslage"
+            }
+          ]
+        },
+        {
+          "id": "leistungsumfang",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Leistungsumfang"
+            },
+            {
+              "level": "h2",
+              "text": "In der Einrichtung"
+            },
+            {
+              "level": "h2",
+              "text": "Im Servicevertrag"
+            }
+          ]
+        },
+        {
+          "id": "module",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Module des Betreuungspakets"
+            }
+          ]
+        },
+        {
+          "id": "anwendung",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Anwendung"
+            }
+          ]
+        },
+        {
+          "id": "moeglich",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was damit möglich wird"
+            }
+          ]
+        },
+        {
+          "id": "nutzen",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ihr konkreter Nutzen"
+            }
+          ]
+        },
+        {
+          "id": "datenschutz",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Wo die Daten liegen"
+            }
+          ]
+        },
+        {
+          "id": "preis",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Preis und Vertrag"
+            },
+            {
+              "level": "h2",
+              "text": "Nicht enthalten, weil es direkt auf Ihren Namen läuft"
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Häufige Fragen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/paket-buero.html",
+      "sha256": "84793c3401739b295f493e26218b753a5cd52792b514106a248157c96f46e849",
+      "title": "KI-Paket für Büro und Verwaltung | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Eine Anmeldung statt vier Programme – kein Datensalat."
+        },
+        {
+          "level": 2,
+          "text": "Was ist das Büropaket?"
+        },
+        {
+          "level": 2,
+          "text": "Ihnen gehört das Werkzeug"
+        },
+        {
+          "level": 2,
+          "text": "Ausgangslage"
+        },
+        {
+          "level": 2,
+          "text": "Leistungsumfang"
+        },
+        {
+          "level": 2,
+          "text": "In der Einrichtung"
+        },
+        {
+          "level": 2,
+          "text": "Im Servicevertrag"
+        },
+        {
+          "level": 2,
+          "text": "Module des Büropakets"
+        },
+        {
+          "level": 2,
+          "text": "Anwendung"
+        },
+        {
+          "level": 2,
+          "text": "Was damit möglich wird"
+        },
+        {
+          "level": 2,
+          "text": "Ihr konkreter Nutzen"
+        },
+        {
+          "level": 2,
+          "text": "Wo die Daten liegen"
+        },
+        {
+          "level": 2,
+          "text": "Preis und Vertrag"
+        },
+        {
+          "level": 2,
+          "text": "Nicht enthalten, weil es direkt auf Ihren Namen läuft"
+        },
+        {
+          "level": 2,
+          "text": "Häufige Fragen"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h1",
+              "text": "Eine Anmeldung statt vier Programme – kein Datensalat."
+            }
+          ]
+        },
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was ist das Büropaket?"
+            },
+            {
+              "level": "h2",
+              "text": "Ihnen gehört das Werkzeug"
+            }
+          ]
+        },
+        {
+          "id": "ausgangslage",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ausgangslage"
+            }
+          ]
+        },
+        {
+          "id": "leistungsumfang",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Leistungsumfang"
+            },
+            {
+              "level": "h2",
+              "text": "In der Einrichtung"
+            },
+            {
+              "level": "h2",
+              "text": "Im Servicevertrag"
+            }
+          ]
+        },
+        {
+          "id": "module",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Module des Büropakets"
+            }
+          ]
+        },
+        {
+          "id": "anwendung",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Anwendung"
+            }
+          ]
+        },
+        {
+          "id": "moeglich",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was damit möglich wird"
+            }
+          ]
+        },
+        {
+          "id": "nutzen",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ihr konkreter Nutzen"
+            }
+          ]
+        },
+        {
+          "id": "datenschutz",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Wo die Daten liegen"
+            }
+          ]
+        },
+        {
+          "id": "preis",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Preis und Vertrag"
+            },
+            {
+              "level": "h2",
+              "text": "Nicht enthalten, weil es direkt auf Ihren Namen läuft"
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Häufige Fragen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/paket-handwerk.html",
+      "sha256": "e1097153138d911a387a0f04244245800091ba7d19abdb1a299fffdfe60e3ec9",
+      "title": "KI-Paket für Handwerksbetriebe | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Eine Anmeldung statt vier Programme – kein Zettelchaos."
+        },
+        {
+          "level": 2,
+          "text": "Was ist das Handwerkspaket?"
+        },
+        {
+          "level": 2,
+          "text": "Ihnen gehört das Werkzeug"
+        },
+        {
+          "level": 2,
+          "text": "Ausgangslage"
+        },
+        {
+          "level": 2,
+          "text": "Leistungsumfang"
+        },
+        {
+          "level": 2,
+          "text": "In der Einrichtung"
+        },
+        {
+          "level": 2,
+          "text": "Im Servicevertrag"
+        },
+        {
+          "level": 2,
+          "text": "Module des Handwerkspakets"
+        },
+        {
+          "level": 2,
+          "text": "Anwendung"
+        },
+        {
+          "level": 2,
+          "text": "Was damit möglich wird"
+        },
+        {
+          "level": 2,
+          "text": "Ihr konkreter Nutzen"
+        },
+        {
+          "level": 2,
+          "text": "Wo die Daten liegen"
+        },
+        {
+          "level": 2,
+          "text": "Preis und Vertrag"
+        },
+        {
+          "level": 2,
+          "text": "Nicht enthalten, weil es direkt auf Ihren Namen läuft"
+        },
+        {
+          "level": 2,
+          "text": "Häufige Fragen"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h1",
+              "text": "Eine Anmeldung statt vier Programme – kein Zettelchaos."
+            }
+          ]
+        },
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was ist das Handwerkspaket?"
+            },
+            {
+              "level": "h2",
+              "text": "Ihnen gehört das Werkzeug"
+            }
+          ]
+        },
+        {
+          "id": "ausgangslage",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ausgangslage"
+            }
+          ]
+        },
+        {
+          "id": "leistungsumfang",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Leistungsumfang"
+            },
+            {
+              "level": "h2",
+              "text": "In der Einrichtung"
+            },
+            {
+              "level": "h2",
+              "text": "Im Servicevertrag"
+            }
+          ]
+        },
+        {
+          "id": "module",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Module des Handwerkspakets"
+            }
+          ]
+        },
+        {
+          "id": "anwendung",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Anwendung"
+            }
+          ]
+        },
+        {
+          "id": "moeglich",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was damit möglich wird"
+            }
+          ]
+        },
+        {
+          "id": "nutzen",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ihr konkreter Nutzen"
+            }
+          ]
+        },
+        {
+          "id": "datenschutz",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Wo die Daten liegen"
+            }
+          ]
+        },
+        {
+          "id": "preis",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Preis und Vertrag"
+            },
+            {
+              "level": "h2",
+              "text": "Nicht enthalten, weil es direkt auf Ihren Namen läuft"
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Häufige Fragen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/potenzialanalyse-deep.html",
+      "sha256": "e2a577a19c61f87aac61b3f2e527cdb5d7791aed2e0ca73378782310baad52a4",
+      "title": "Tiefgehende Potenzialanalyse – 555 € Einführungspreis | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Ihre vollständige Roadmap für mehrere Geschäftsprozesse."
+        },
+        {
+          "level": 2,
+          "text": "Was ist die Tiefgehende Potenzialanalyse?"
+        },
+        {
+          "level": 2,
+          "text": "Klare Entscheidungsgrundlage"
+        },
+        {
+          "level": 2,
+          "text": "Ausgangslage"
+        },
+        {
+          "level": 2,
+          "text": "Leistungsumfang"
+        },
+        {
+          "level": 2,
+          "text": "Erfassung"
+        },
+        {
+          "level": 2,
+          "text": "Ausarbeitung"
+        },
+        {
+          "level": 2,
+          "text": "Module der Tiefgehende Potenzialanalyse"
+        },
+        {
+          "level": 2,
+          "text": "Anwendung"
+        },
+        {
+          "level": 2,
+          "text": "Was damit möglich wird"
+        },
+        {
+          "level": 2,
+          "text": "Ihr konkreter Nutzen"
+        },
+        {
+          "level": 2,
+          "text": "Was kostet die Tiefgehende Potenzialanalyse?"
+        },
+        {
+          "level": 2,
+          "text": "Nächster Schritt"
+        },
+        {
+          "level": 2,
+          "text": "Häufige Fragen"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h1",
+              "text": "Ihre vollständige Roadmap für mehrere Geschäftsprozesse."
+            }
+          ]
+        },
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was ist die Tiefgehende Potenzialanalyse?"
+            },
+            {
+              "level": "h2",
+              "text": "Klare Entscheidungsgrundlage"
+            }
+          ]
+        },
+        {
+          "id": "ausgangslage",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ausgangslage"
+            }
+          ]
+        },
+        {
+          "id": "leistungsumfang",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Leistungsumfang"
+            },
+            {
+              "level": "h2",
+              "text": "Erfassung"
+            },
+            {
+              "level": "h2",
+              "text": "Ausarbeitung"
+            }
+          ]
+        },
+        {
+          "id": "module",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Module der Tiefgehende Potenzialanalyse"
+            }
+          ]
+        },
+        {
+          "id": "anwendung",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Anwendung"
+            }
+          ]
+        },
+        {
+          "id": "moeglich",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was damit möglich wird"
+            }
+          ]
+        },
+        {
+          "id": "nutzen",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Ihr konkreter Nutzen"
+            }
+          ]
+        },
+        {
+          "id": "preis",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Was kostet die Tiefgehende Potenzialanalyse?"
+            }
+          ]
+        },
+        {
+          "id": "kontakt",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Nächster Schritt"
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Häufige Fragen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "homepage/praxisleitfaden.html",
+      "sha256": "1944eb37aafec5c2543400e42f7125c88db3c17b279926fd7109da0f62d42ca4",
+      "title": "Praxisleitfaden KI-Automatisierung | Nurovelle",
+      "headings": [
+        {
+          "level": 1,
+          "text": "KI-Automatisierung besser einschätzen."
+        },
+        {
+          "level": 2,
+          "text": "Inhalte"
+        },
+        {
+          "level": 2,
+          "text": "Nächster Schritt"
+        },
+        {
+          "level": 3,
+          "text": "Nurovelle"
+        },
+        {
+          "level": 3,
+          "text": "Nützliche Links"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Kontakt"
+        }
+      ],
+      "forms": [
+        {
+          "id": null,
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "audio": [],
+      "sections": [
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h1",
+              "text": "KI-Automatisierung besser einschätzen."
+            }
+          ]
+        },
+        {
+          "id": null,
+          "headings": [
+            {
+              "level": "h2",
+              "text": "Inhalte"
+            },
+            {
+              "level": "h2",
+              "text": "Nächster Schritt"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "case_study": {
+    "path": "homepage/assets/downloads/CASE_STUDY_KI_AUTOMATISIERUNG_NUROVELLE_FINAL.pdf",
+    "sha256": "5ce1d2bfdcbeeb1e67d327446fbbdba584bd497a35cceeab446b57f4d8ba6624",
+    "pages": 13,
+    "scenario_disclaimer_pages": [
+      1,
+      10
+    ]
+  },
+  "toolbox": {
+    "repository": "d4sd1ng/nurovelle-toolbox",
+    "local_commit": "1be7e04e136e4a25a9b1d950f888338a1a06a260",
+    "public_availability_verified": false
+  },
+  "production_files_changed": []
+}

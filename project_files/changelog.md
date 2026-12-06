@@ -3544,3 +3544,12 @@ Status: geprüft
 - Deployment-Prüfung stellte fest, dass in der produktiven Homepage die vier bereits versionierten Statistik-/Einwilligungsdateien fehlten und die SEO-Seite deren Einbindungen nicht enthielt. Analytics-Container und Datenbank liefen weiterhin gesund. Vor einem SEO-Dateiaustausch gestoppt; anschließend die vorhandenen, ursprünglich freigegebenen `analytics-config.js`, `engagement.js`, `analytics-consent.js` und `analytics-consent.css` unverändert wiederhergestellt und wie im lokalen SEO-Stand eingebunden. Keine Analytics-Konfiguration oder Datenbank geändert.
 - Vorherige Dateien unter `/opt/nurovelle-analytics/frontend-backups/20261206T191913Z-approved-seo-page` gesichert. Zehn ausgelieferte Dateien per Hash gegen den Deployment-Kandidaten geprüft; nur Frontendcontainer für neue statische Dateien neu gestartet. Während der Vorprüfung gab es einen zusätzlichen Frontend-Neustart nach dem verhinderten Dateiaustausch; Backend, Datenbank und Newsletter-Worker blieben unverändert.
 - Live-Browserprüfung bei 1440/1920/390 px: HTTP 200, zehn initial geschlossene graue Themen, Enter-/Leertastenbedienung und Einzelöffnung, beide Fotos geladen, FAQ-Umschaltung, SEO-Check-Anker und bestehende Toolbox-Höhenkommunikation mit simuliertem iframe (640 px); kein Seitenüberlauf, keine JavaScript-Seitenfehler und keine fehlenden Frontend-Dateien. Nach Ablehnung keine Requests an `/analytics/api/send`. Keine echte SEO-Analyse, Lead-Anfrage oder Umfrageantwort abgesendet. Ausführliche lokale Vorprüfungen einschließlich 320/900 px stehen in den vorigen Einträgen.
+
+
+## 2026-12-06 – AP-007 Ist-Soll-Abgleich zur Freigabe
+
+Status: geprüft
+
+- Neu: `project_files/audit/AP-007-ist-soll.md` und `AP-007-evidence.json`: Abgleich aller 19 Unterpunkte mit dem konsolidierten Stand, konkrete Vorschläge je Seite, Demo-/Assetinventar, Quellenkonflikt zwischen Fallbeispielen und modellhafter PDF sowie tatsächliche Paket-CTA-/Vertragsbefunde.
+- Nicht geändert: Website-Dateien, sichtbare Texte, Branding, Layout, Assets, Preise, Formulare, Consent, Analytics und Backend-/PDF-Logik. Keine produktiven Testdaten erzeugt.
+- Geprüft: HTML-Quellbestand bei `ecf46407`, 13-seitige Case Study und lesender Toolbox-Abgleich. Umsetzungsfreigabe offen; kein Seitenumbau oder Deployment durch diesen Dokumentationsschritt.
