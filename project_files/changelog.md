@@ -1,3 +1,14 @@
+## 2026-12-06 – AP-000.1: Projektfremden PCB-Workflow entfernen
+
+Status: in Arbeit
+
+Im separaten Arbeitsbranch `ap-000/remove-grow-workflow` wurde ausschließlich
+`.github/workflows/grow-controller-pcb.yml` entfernt. Der Workflow ist im
+verifizierten Git-Bundle und zusätzlich als Einzeldatei gesichert.
+`project_files/AP-000.1-cleanup.md` dokumentiert Ausgangsstand, Sicherungen,
+Grow-Controller-Verweise und noch ausstehende Prüfungen.
+Website-Dateien und bestehende übrige Workflows unverändert. Kein Merge nach main.
+
 ## 2026-11-16 - Beschreibungssaetze in der Ausgangslage, FAQ-Frage gekuerzt
 
 Status: offen, wartet auf Abnahme
