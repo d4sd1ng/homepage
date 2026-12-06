@@ -3015,3 +3015,45 @@ Status: geprüft
 - Nach ausdrücklicher Deployment-Freigabe Vergleichstabelle aus PR #124 in die bestehende Live-Paketsektion übernommen; vorhandenen goldenen Feedback-CTA darunter in den Inhaltsfluss verschoben. Hero-CTAs ab 901 px nebeneinander; bestehende Haupt-/Neben-CTA-Gewichtung aus PR #126 gezielt auf `.hero-actions` angewendet. Übrige Live-CTAs und sämtliche Inline-Scripts erhalten.
 - `homepage/index.html`, `homepage/survey.css`: lokale CTA-Korrekturen abgeschlossen. Live-Dateien vorher unter `/opt/nurovelle-analytics/frontend-backups/20261205T183932Z-approved-comparison-cta` gesichert und atomar aktualisiert; keine Container-Neustarts.
 - Öffentliches HTML HTTP 200; Browserprüfungen bei 1440/1920/390 px: Vergleich sichtbar, Feedback darunter und funktionsfähig, Desktop-Hero-CTAs auf gleicher Höhe, keine JavaScript-Seitenfehler. Statistik vor Interaktion abgelehnt; keine Umfrageantworten abgesendet. Vier bestehende Formular-Regressionstests bestanden.
+
+## 2026-12-05 - SEO-Detailseite im vorhandenen Detailseiten-System gegliedert
+
+Status: geprüft
+
+- `homepage/detail_seo.html`: leeren Hero-Bildbereich durch die vorhandenen, unveränderten `assets/detail_pages_grafics/seo_detail_page.webp`/`.png` ersetzt; Abschnittsraster an die Analyseseite angeglichen. Definition in bestehender Grün-/Gold-Card-Optik, Ausgangslage und Anwendung als zweispaltige Text-/Listenbereiche, Leistungsumfang in zwei gleich breiten Cards, zehn vorhandene Schritte mit gerahmten Modul-Icons, zehn vollständig sichtbare Themenblöcke mit Text links und Listen rechts, Nutzen und Abschluss-CTA klar gegliedert. Auf Mobil einspaltig. Zehn vorhandene Sektionsübergänge mit je einem Divider; veralteten Hero-Eckenlinien-Piloten gemäß aktuellem Styleguide entfernt.
+- `homepage/detail-seo.css`: neue ausschließlich auf `.page-seo` begrenzte Inhaltsstyles statt der bisherigen seiteneigenen Layoutregeln; 1560-px-Außenraster und maximal 1300-px-Inhaltsbreite, bestehende Farben/Schriften/CTA-Materialien, Modulrahmen 54 px mit 41-px-Icon und 83-px-Texteinzug. Keine globalen Stylesheets geändert.
+- Geprüft: normalisierter sichtbarer Hauptinhalt vollständig identisch (1303 Wörter), sämtliche vorhandenen IDs, Linkziele und Scripts erhalten; zehn Schritte, zehn Themen, acht FAQ und zehn Divider. Browser bei 1440/1920/900/390/320 px, Reduced Motion, korrektes Zwei-/Einspaltenraster, Hero-Seitenverhältnis erhalten, kein horizontaler Seitenüberlauf, keine JavaScript-Seitenfehler und keine fehlgeschlagenen lokalen Asset-Requests. FAQ-Öffnen/Schließen und SEO-Check-Anker geprüft. Bestehende origin-/source-validierte Toolbox-Höhenkommunikation mit simuliertem iframe bei 640 px geprüft; echtes Embed zusätzlich ausschließlich lesend HTTP 200. Keine SEO-Analyse oder Formularanfrage abgesendet.
+- Nicht geändert: bestehende Seitentexte, Meta-/Canonical-/strukturierte Daten, Header/Logo, Footer, Newsletterformular, Analytics-/Consent-Module, Toolbox-URL, vorhandene Scripts/API-Verbindungen und andere Seiten. Keine Bilder bearbeitet oder generiert. SEO-Seite noch nicht committed, gepusht oder deployt; lokale Desktop-/Mobilvorschauen unter `/tmp/nurovelle-pr-review/seo-*`.
+
+## 2026-12-06 - SEO-Bild-/Textsektionen am Analyse-Muster ausgerichtet
+
+Status: geprüft
+
+- Nach Nutzerkorrektur `homepage/detail_seo.html`: Ausgangslage als `.media-split--text-left` mit Text links und vorhandenem `assets/Fotos/seo_1.jpg` rechts; Nutzen als `.media-split--visual-left` mit vorhandenem `assets/Fotos/seo_2.jpg` links und vollständigem Text samt einspaltiger Nutzenliste rechts. Vorhandene Bilddateien unverändert verwendet. Hero-Grafik und übrige Originalinhalte erhalten.
+- `homepage/detail-seo.css`: vorhandene `.media-split`, `.media-copy` und `.section-photo`-Struktur der Analyseseite übernommen; 1300-px-Inhaltsraster, 544-px-Bildspalte und 56-px-Abstand auf breiten Desktopansichten, flexible Spalten bei schmalerem Desktop. Mobil Bilder oberhalb des Textes. Bestehende grüne `assets/Bulletpoint.png` in der Nutzenliste wie auf der Analyseseite verwendet.
+- Lokale und produktive Roadmap ausschließlich lesend als Referenz geprüft; Bildanordnung aus der vorhandenen Analyseseite übernommen. Keine Änderung an Analyse oder Roadmap.
+- Browserprüfung bei 1440/1920/900/390/320 px: Fotos nach Lazy-Loading erfolgreich geladen, Desktop-Seitenpositionen und 544-px-Breite geprüft, mobil Bilder vor dem Text, Nutzenliste einspaltig, kein horizontaler Seitenüberlauf, keine JavaScript-Seitenfehler oder fehlenden lokalen Assets. Sämtliche 1303 Originalwörter, vorhandenen IDs und Scripts unverändert. Kein Commit, Push oder Deployment der SEO-Seite.
+
+## 2026-12-06 - Ausführliche SEO-Themen aufklappbar
+
+Status: geprüft
+
+- Nach ausdrücklicher Nutzerfreigabe zehn ausführliche Themenblöcke in `homepage/detail_seo.html` als native `details.seo-topic` mit `summary` und unveränderten H3-Überschriften umgesetzt. Inhalte liegen vollständig im HTML in `.seo-topic__body`; keine Texte entfernt oder nachgeladen. Über den gemeinsamen Namen `seo-topics` ist jeweils ein Thema geöffnet. Die bestehenden acht FAQ bleiben separat und unverändert.
+- `homepage/detail-seo.css`: geschlossenes Themenraster in zwei Desktopspalten und einer Mobilspalte, Aufklappflächen mit den vorhandenen Gold-/FAQ-Materialien, Fokusrahmen, Plus-/Minus-Zuständen und dunkler Inhaltspanel-Fläche. Bild-/Textsektionen bleiben im Analyse-Muster erhalten. Keine JavaScript-Änderung.
+- Geprüft bei 1440/1920/900/390/320 px mit Reduced Motion: initial zehn geschlossene Themen, Öffnen per Enter, Schließen per Leertaste, automatische Einzelöffnung, sichtbarer vollständiger Inhalt, unveränderte FAQ-Umschaltung, kein horizontaler Seitenüberlauf, keine JavaScript-Seitenfehler oder fehlenden lokalen Assets. Alle 1303 Originalwörter, vorhandenen IDs, Scripts und zehn H3-Thementitel erhalten. Desktop-/Mobilvorschauen unter `/tmp/nurovelle-pr-review/seo-accordion-*`. Lokal, noch nicht committed, gepusht oder deployt.
+
+## 2026-12-06 - SEO-Aufklappflächen in Gunmetal-Grau
+
+Status: geprüft
+
+- `homepage/detail-seo.css`: ausschließlich die zehn SEO-Themenköpfe von vollflächigem Gold auf das vorhandene Gunmetal `#252B2C` umgestellt. Helle Beschriftung, kein goldener Textschatten oder Material-Innenglanz; dünner bestehender Goldrahmen, Plus-/Minus-Symbol und Tastaturfokus bleiben dezente Akzente. Hover behält die graue Fläche.
+- Inhalte, Maße, Details-/Tastaturbedienung, Bilder, FAQ, Scripts und sonstige CTAs unverändert. Desktop 1440 px und Mobil 390 px erneut im Browser geprüft; Öffnen/Schließen, Einzelöffnung, FAQ und keine JavaScript-Seitenfehler oder fehlenden lokalen Assets. Aktualisierte Screenshots unter `/tmp/nurovelle-pr-review/seo-accordion-grau-*`. Noch nicht gepusht oder deployt.
+
+## 2026-12-06 - Freigegebene SEO-Detailseite live veröffentlicht
+
+Status: geprüft
+
+- Nach ausdrücklicher Deployment-Freigabe Hauptinhalt und seiteneigene Layoutregeln der Live-SEO-Seite gezielt aktualisiert; bestehende Live-Metadaten, Header/Footer und vorhandene Scripts erhalten. Ausgerollt: `detail_seo.html`, `detail-seo.css`, vorhandene SEO-Hero-PNG/WebP-Dateien und `assets/Fotos/seo_1.jpg`/`seo_2.jpg`. Neue WebP-Referenz und CSS im Repository aufgenommen.
+- Deployment-Prüfung stellte fest, dass in der produktiven Homepage die vier bereits versionierten Statistik-/Einwilligungsdateien fehlten und die SEO-Seite deren Einbindungen nicht enthielt. Analytics-Container und Datenbank liefen weiterhin gesund. Vor einem SEO-Dateiaustausch gestoppt; anschließend die vorhandenen, ursprünglich freigegebenen `analytics-config.js`, `engagement.js`, `analytics-consent.js` und `analytics-consent.css` unverändert wiederhergestellt und wie im lokalen SEO-Stand eingebunden. Keine Analytics-Konfiguration oder Datenbank geändert.
+- Vorherige Dateien unter `/opt/nurovelle-analytics/frontend-backups/20261206T191913Z-approved-seo-page` gesichert. Zehn ausgelieferte Dateien per Hash gegen den Deployment-Kandidaten geprüft; nur Frontendcontainer für neue statische Dateien neu gestartet. Während der Vorprüfung gab es einen zusätzlichen Frontend-Neustart nach dem verhinderten Dateiaustausch; Backend, Datenbank und Newsletter-Worker blieben unverändert.
+- Live-Browserprüfung bei 1440/1920/390 px: HTTP 200, zehn initial geschlossene graue Themen, Enter-/Leertastenbedienung und Einzelöffnung, beide Fotos geladen, FAQ-Umschaltung, SEO-Check-Anker und bestehende Toolbox-Höhenkommunikation mit simuliertem iframe (640 px); kein Seitenüberlauf, keine JavaScript-Seitenfehler und keine fehlenden Frontend-Dateien. Nach Ablehnung keine Requests an `/analytics/api/send`. Keine echte SEO-Analyse, Lead-Anfrage oder Umfrageantwort abgesendet. Ausführliche lokale Vorprüfungen einschließlich 320/900 px stehen in den vorigen Einträgen.
