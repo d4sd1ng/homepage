@@ -255,18 +255,18 @@ main h3 { font: var(--w-zwischentitel) var(--t-zwischentitel)/1.2 "Exo 2",Inter,
 .analysis-layout { display: grid; grid-template-columns: 500px minmax(0,1fr); align-items: center; gap: 90px; margin-top: 52px; width: 100%; }
 .form-panel { width: 100%; min-width: 0; border: 1.25px solid transparent; border-radius: 10px; background-image: linear-gradient(#080B09,#080B09), var(--gold-3); background-origin: border-box; background-clip: padding-box, border-box; padding: 13px; }
 .form-panel h3 { font-size: 24px; line-height: 1.05; margin-bottom: 16px; text-transform: uppercase; background: var(--gold-1); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
-.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; width: 100%; }
+#nurovelle-analysis-form .form-section { min-width: 0; margin: 0 0 20px; padding: 0; border: 0; }
+#nurovelle-analysis-form .form-section legend { margin-bottom: 12px; padding: 0; font-family: "Inter",Arial,sans-serif; font-weight: 600; }
+.form-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; width: 100%; }
 .form-grid > * { min-width: 0; width: 100%; }
-.form-grid input, .form-grid select, .form-grid textarea { height: 40px; border: 1px solid rgba(240,160,90,.82); border-radius: 5px; background: rgba(235,235,226,.96); color: #111; font-family: "Inter",Arial,sans-serif; font-size: 13px; font-weight: 500; padding: 0 10px; outline: none; }
+#nurovelle-analysis-form .form-field--textarea { grid-column: 1/-1; }
+#nurovelle-analysis-form .form-field__label { display: block; margin-bottom: 6px; font-family: "Inter",Arial,sans-serif; font-size: 14px; line-height: 1.5; }
+.form-grid input, .form-grid select, .form-grid textarea { display: block; box-sizing: border-box; width: 100%; min-width: 0; height: 48px; border: 1px solid rgba(240,160,90,.82); border-radius: 5px; background: rgba(235,235,226,.96); color: #111; font-family: "Inter",Arial,sans-serif; font-size: 16px; font-weight: 500; padding: 0 10px; outline: none; }
 .form-grid input:focus, .form-grid select:focus, .form-grid textarea:focus { box-shadow: 0 0 0 2px rgba(212,175,55,.34); }
-.form-grid textarea { grid-column: 1/-1; height: 68px; padding-top: 9px; resize: none; }
-.form-grid .hero-cta { grid-column: 1/-1; margin-top: 4px; width: 100%; border: 0; background: none; padding: 0; cursor: pointer; }
-.form-grid .hero-cta .golden-button { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-width: 0; height: 44px; font-size: 13px; line-height: 1.2; }
-.consent-row { grid-column: 1/-1; display: flex; align-items: flex-start; gap: 10px; border: 1px solid rgba(212,175,55,.36); border-radius: 5px; background: #000; padding: 11px 12px; font-size: 12px; line-height: 1.45; color: #aeb7b2; }
-.consent-row input { width: auto; height: auto; flex: 0 0 auto; margin-top: 2px; accent-color: #d4af37; }
-.form-grid input, .form-grid select, .form-grid textarea { height: 40px; border: 1px solid rgba(240,160,90,.82); border-radius: 5px; background: rgba(235,235,226,.96); color: #111; font-family: "Inter",Arial,sans-serif; font-size: 13px; font-weight: 500; padding: 0 10px; outline: none; }
-.form-grid input:focus, .form-grid select:focus, .form-grid textarea:focus { box-shadow: 0 0 0 2px rgba(212,175,55,.34); }
-.form-grid textarea { grid-column: 1/-1; height: 68px; padding-top: 9px; resize: none; }
+.form-grid textarea { grid-column: 1/-1; height: 160px; min-height: 160px; padding: 12px 10px; line-height: 1.5; resize: vertical; }
+#nurovelle-analysis-form .form-field__hint, #nurovelle-analysis-form .form-field__error { display: block; margin-top: 6px; font-size: 12px; line-height: 1.5; }
+#nurovelle-analysis-form .form-field__error:empty { display: none; }
+#nurovelle-analysis-form .consent-row .required-mark { display: inline; }
 .form-grid .hero-cta { grid-column: 1/-1; margin-top: 4px; width: 100%; border: 0; background: none; padding: 0; cursor: pointer; }
 .form-grid .hero-cta .golden-button { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-width: 0; height: 44px; font-size: 13px; line-height: 1.2; }
 .consent-row { grid-column: 1/-1; display: flex; align-items: flex-start; gap: 10px; border: 1px solid rgba(212,175,55,.36); border-radius: 5px; background: #000; padding: 11px 12px; font-size: 12px; line-height: 1.45; color: #aeb7b2; }
@@ -347,6 +347,7 @@ h1, main h2 {\n  -webkit-text-stroke: .6px rgba(255,248,207,.40);\n  background-
   /* Hero und Raster *//* Hero und Raster */
   .detail-hero { grid-template-columns: minmax(0,1fr); gap: 28px; }
   .analysis-layout { grid-template-columns: minmax(0,1fr); gap: 32px; margin-top: 40px; }
+  .form-grid { grid-template-columns: minmax(0,1fr); }
   .pair-grid, .faq-grid { grid-template-columns: minmax(0,1fr); }
   .pair-grid { gap: 16px; }
   .pair { grid-template-columns: minmax(0,1fr); gap: 6px; }
@@ -749,6 +750,10 @@ h1, main h2 {\n  -webkit-text-stroke: .6px rgba(255,248,207,.40);\n  background-
 </style>
 
 
+<link rel="stylesheet" href="analytics-consent.css" />
+<script src="analytics-config.js" defer></script>
+<script src="engagement.js" defer></script>
+<script src="analytics-consent.js" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -881,51 +886,147 @@ h1, main h2 {\n  -webkit-text-stroke: .6px rgba(255,248,207,.40);\n  background-
 <div class="section-divider" aria-hidden="true"></div>
 
 <!-- ============================ 7. ABSCHLUSS-CTA / FORMULAR ============================ -->
-<section class="section" id="analyse-formular"><div class="section-inner"><div class="kicker">Potenzialanalyse starten</div><h2>Kostenlose Potenzialanalyse starten.</h2><p class="sub">Kurze Angaben reichen für die erste Einordnung. Das Formular bleibt bewusst kompakt.</p><div class="analysis-layout"><div class="result-strip" id="nurovelle-analysis-result"><div><h3 id="nurovelle-analysis-result-title">Was Sie danach erhalten</h3><p id="nurovelle-analysis-result-copy">Eine klare erste Einschätzung, ob und wo sich KI-Automatisierung lohnt. Fokus: Aufwand, Nutzen, Priorität und ein sinnvoller nächster Schritt.</p><a class="analysis-result-link" id="nurovelle-analysis-result-link" href="#" hidden>Ergebnis öffnen</a></div><ul class="result-points" id="nurovelle-analysis-result-points"><li>Prozess-Einschätzung</li><li>Automatisierungs-Potenzial</li><li>Priorisierte Empfehlung</li><li>Nächster Schritt</li></ul></div><form class="form-panel" action="analyse.html" method="get" id="nurovelle-analysis-form">
-<h3>Potenzialanalyse starten</h3>
-<div class="form-grid">
-<input autocomplete="given-name" name="vorname" placeholder="Vorname" required="" type="text"/>
-<input autocomplete="family-name" name="nachname" placeholder="Nachname" required="" type="text"/>
-<input autocomplete="email" name="email" placeholder="E-Mail-Adresse" required="" type="email"/>
-<input autocomplete="organization" name="unternehmen" placeholder="Unternehmen" required="" type="text"/>
-<select name="branche" required="">
-<option value="">Branche auswählen</option>
-<option>Energie &amp; Versorgung</option>
-<option>Finanzen &amp; Versicherung</option>
-<option>Industrie &amp; Produktion</option>
-<option>Verwaltung, Vertrieb, Einkauf &amp; Marketing</option>
-<option>Gesundheitswesen &amp; Pflege</option>
-<option>Immobilien &amp; Facility Management</option>
-<option>Bildung &amp; Forschung</option>
-<option>Dienstleistungen &amp; KMU</option>
-<option>Sonstiges</option>
-</select>
-<select name="mitarbeiteranzahl">
-<option value="">Unternehmensgröße optional</option>
-<option>Einzelunternehmer / Freelancer</option>
-<option>2–10 Mitarbeiter</option>
-<option>11–50 Mitarbeiter</option>
-<option>51–250 Mitarbeiter</option>
-<option>250+ Mitarbeiter</option>
-</select>
-<select name="zeitaufwand" required=""><option value="">Aktuellen Zeitaufwand auswählen</option><option>unter 5 Stunden pro Woche</option><option>5–10 Stunden pro Woche</option><option>10–25 Stunden pro Woche</option><option>25+ Stunden pro Woche</option></select>
-<select name="datenlage" required=""><option value="">Datenlage auswählen</option><option>E-Mails / Dokumente</option><option>Tabellen / CSV</option><option>CRM / ERP / Fachsystem</option><option>mehrere Quellen</option><option>noch unklar</option></select>
-<textarea name="herausforderung" placeholder="Beschreiben Sie den Prozess, den Sie prüfen möchten: Aufgabe, Zeitaufwand, Datenquellen und aktuelles Problem." required=""></textarea>
-<div class="hp-field" aria-hidden="true">
-<label>Bitte dieses Feld leer lassen <input autocomplete="off" name="website_confirmation" tabindex="-1" type="text"/></label>
-</div>
-<label class="consent-row">
-<input name="privacy_consent" type="checkbox" value="yes" required/>
-<span><strong>Datenschutzerklärung akzeptieren (Pflichtfeld).</strong> Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen und bin mit der Verarbeitung meiner Angaben zur Durchführung der Potenzialanalyse einverstanden.</span>
-</label>
-<label class="consent-row">
-<input name="newsletter" type="checkbox" value="yes"/>
-<span><strong>Newsletter und Follow-up-Hinweise erhalten.</strong> Ich möchte passende Hinweise zur Potenzialanalyse per E-Mail erhalten.</span>
-</label>
+<section class="section" id="analyse-formular"><div class="section-inner"><div class="kicker">Potenzialanalyse starten</div><h2>Kostenlose Potenzialanalyse starten.</h2><p class="sub">Kurze Angaben reichen für die erste Einordnung. Das Formular bleibt bewusst kompakt.</p><div class="analysis-layout"><div class="result-strip" id="nurovelle-analysis-result"><div><h3 id="nurovelle-analysis-result-title">Was Sie danach erhalten</h3><p id="nurovelle-analysis-result-copy">Eine klare erste Einschätzung, ob und wo sich KI-Automatisierung lohnt. Fokus: Aufwand, Nutzen, Priorität und ein sinnvoller nächster Schritt.</p><a class="analysis-result-link" id="nurovelle-analysis-result-link" href="#" hidden>Ergebnis öffnen</a></div><ul class="result-points" id="nurovelle-analysis-result-points"><li>Prozess-Einschätzung</li><li>Automatisierungs-Potenzial</li><li>Priorisierte Empfehlung</li><li>Nächster Schritt</li></ul></div><form class="form-panel" action="analyse.html" method="get" id="nurovelle-analysis-form" novalidate>
+  <h3>Potenzialanalyse starten</h3>
+  <p class="form-hint">Alle Pflichtfelder sind mit <span class="required-mark" aria-hidden="true">*</span> markiert.</p>
 
-</div>
-<div class="analysis-status" id="nurovelle-analysis-status" aria-live="polite"></div>
-<p class="form-note">Ihre Angaben werden ausschließlich zur Durchführung und Auswertung der Potenzialanalyse verwendet. Personenbezogene Angaben werden nach Abschluss gelöscht; interne Auswertungen erfolgen nur anonymisiert. Details stehen in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+  <!-- SECTION 1: PERSON -->
+  <fieldset class="form-section">
+    <legend>Ihre Kontaktdaten</legend>
+    <div class="form-grid">
+      <div class="form-field">
+        <label class="form-field__label" for="vorname">Vorname <span class="required-mark" aria-hidden="true">*</span></label>
+        <input class="form-field__input" type="text" id="vorname" name="vorname" autocomplete="given-name" required aria-required="true" aria-describedby="vorname-error">
+        <span class="form-field__error" id="vorname-error" aria-live="polite"></span>
+      </div>
+      <div class="form-field">
+        <label class="form-field__label" for="nachname">Nachname <span class="required-mark" aria-hidden="true">*</span></label>
+        <input class="form-field__input" type="text" id="nachname" name="nachname" autocomplete="family-name" required aria-required="true" aria-describedby="nachname-error">
+        <span class="form-field__error" id="nachname-error" aria-live="polite"></span>
+      </div>
+      <div class="form-field">
+        <label class="form-field__label" for="email">E-Mail-Adresse <span class="required-mark" aria-hidden="true">*</span></label>
+        <input class="form-field__input" type="email" id="email" name="email" autocomplete="email" required aria-required="true" aria-describedby="email-error" placeholder="name@firma.de">
+        <span class="form-field__error" id="email-error" aria-live="polite"></span>
+      </div>
+      <div class="form-field">
+        <label class="form-field__label" for="unternehmen">Unternehmen / Organisation <span class="required-mark" aria-hidden="true">*</span></label>
+        <input class="form-field__input" type="text" id="unternehmen" name="unternehmen" autocomplete="organization" required aria-required="true" aria-describedby="unternehmen-error">
+        <span class="form-field__error" id="unternehmen-error" aria-live="polite"></span>
+      </div>
+    </div>
+  </fieldset>
+
+  <!-- SECTION 2: UNTERNEHMEN -->
+  <fieldset class="form-section">
+    <legend>Ihr Unternehmen</legend>
+    <div class="form-grid">
+      <div class="form-field form-field--select">
+        <label class="form-field__label" for="branche">Ihre Branche <span class="required-mark" aria-hidden="true">*</span></label>
+        <select class="form-field__input" id="branche" name="branche" required aria-required="true" aria-describedby="branche-error">
+          <option value="">Bitte wählen</option>
+          <option>Energie &amp; Versorgung</option>
+          <option>Finanzen &amp; Versicherung</option>
+          <option>Industrie &amp; Produktion</option>
+          <option>Verwaltung, Vertrieb, Einkauf &amp; Marketing</option>
+          <option>Gesundheitswesen &amp; Pflege</option>
+          <option>Immobilien &amp; Facility Management</option>
+          <option>Bildung &amp; Forschung</option>
+          <option>Dienstleistungen &amp; KMU</option>
+          <option>Sonstiges</option>
+        </select>
+        <span class="form-field__error" id="branche-error" aria-live="polite"></span>
+      </div>
+      <div class="form-field form-field--select">
+        <label class="form-field__label" for="mitarbeiteranzahl">Unternehmensgröße (optional)</label>
+        <select class="form-field__input" id="mitarbeiteranzahl" name="mitarbeiteranzahl" aria-describedby="mitarbeiteranzahl-error">
+          <option value="">Bitte wählen</option>
+          <option>Einzelunternehmer / Freelancer</option>
+          <option>2–10 Mitarbeiter</option>
+          <option>11–50 Mitarbeiter</option>
+          <option>51–250 Mitarbeiter</option>
+          <option>250+ Mitarbeiter</option>
+        </select>
+        <span class="form-field__error" id="mitarbeiteranzahl-error" aria-live="polite"></span>
+      </div>
+    </div>
+  </fieldset>
+
+  <!-- SECTION 3: PROZESS -->
+  <fieldset class="form-section">
+    <legend>Der zu prüfende Prozess</legend>
+    <div class="form-grid">
+      <div class="form-field form-field--select">
+        <label class="form-field__label" for="zeitaufwand">Wöchentlicher Zeitaufwand <span class="required-mark" aria-hidden="true">*</span></label>
+        <select class="form-field__input" id="zeitaufwand" name="zeitaufwand" required aria-required="true" aria-describedby="zeitaufwand-error">
+          <option value="">Bitte wählen</option>
+          <option>unter 5 Stunden pro Woche</option>
+          <option>5–10 Stunden pro Woche</option>
+          <option>10–25 Stunden pro Woche</option>
+          <option>25+ Stunden pro Woche</option>
+        </select>
+        <span class="form-field__error" id="zeitaufwand-error" aria-live="polite"></span>
+      </div>
+      <div class="form-field form-field--select">
+        <label class="form-field__label" for="datenlage">Wo liegen die Daten? <span class="required-mark" aria-hidden="true">*</span></label>
+        <select class="form-field__input" id="datenlage" name="datenlage" required aria-required="true" aria-describedby="datenlage-error">
+          <option value="">Bitte wählen</option>
+          <option>E-Mails / Dokumente</option>
+          <option>Tabellen / CSV</option>
+          <option>CRM / ERP / Fachsystem</option>
+          <option>Mehrere Quellen</option>
+          <option>Noch unklar</option>
+        </select>
+        <span class="form-field__error" id="datenlage-error" aria-live="polite"></span>
+      </div>
+      <div class="form-field form-field--textarea">
+        <label class="form-field__label" for="herausforderung">Prozess beschreiben <span class="required-mark" aria-hidden="true">*</span></label>
+        <textarea class="form-field__input" id="herausforderung" name="herausforderung" required aria-required="true" aria-describedby="herausforderung-error her-forderung-hint" rows="4" placeholder="Was soll automatisiert werden? Aufgabe, Zeitaufwand, Datenquellen, aktuelles Problem."></textarea>
+        <span class="form-field__hint" id="herausforderung-hint"><span class="char-count" id="herausforderung-count">0</span>/2000 Zeichen — mind. 20 Zeichen</span>
+        <span class="form-field__error" id="herausforderung-error" aria-live="polite"></span>
+      </div>
+    </div>
+  </fieldset>
+
+  <!-- HONEYPOT -->
+  <div class="hp-field" aria-hidden="true">
+    <label>Bitte dieses Feld leer lassen <input autocomplete="off" name="website_confirmation" tabindex="-1" type="text"/></label>
+  </div>
+
+  <!-- CONSENTS -->
+  <div class="consent-group">
+    <fieldset class="form-section form-section--consent">
+      <legend>Einwilligungen</legend>
+      <div class="consent-row">
+        <input class="consent-row__input" type="checkbox" id="privacy_consent" name="privacy_consent" value="yes" required aria-required="true" aria-describedby="privacy_consent-error">
+        <label class="consent-row__label" for="privacy_consent">
+          <strong>Datenschutzerklärung akzeptieren <span class="required-mark" aria-hidden="true">*</span></strong>
+          <span class="consent-row__detail">Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen und bin mit der Verarbeitung meiner Angaben zur Durchführung der Potenzialanalyse einverstanden.</span>
+        </label>
+      </div>
+      <span class="form-field__error" id="privacy_consent-error" aria-live="polite"></span>
+      <div class="consent-row">
+        <input class="consent-row__input" type="checkbox" id="newsletter" name="newsletter" value="yes" aria-describedby="newsletter-hint">
+        <label class="consent-row__label" for="newsletter">
+          <strong>Newsletter &amp; Follow-up-Hinweise erhalten</strong>
+          <span class="consent-row__detail">Ich möchte passende Hinweise zur Potenzialanalyse per E-Mail erhalten.</span>
+        </label>
+      </div>
+      <span class="form-field__hint" id="newsletter-hint">Optional — jederzeit abbestellbar.</span>
+    </fieldset>
+  </div>
+
+  <!-- SUBMIT -->
+  <div class="form-grid">
+    <button class="hero-cta" type="submit" id="analyse-submit">
+      <span class="golden-button">
+        <span class="golden-text">Kostenlose Analyse starten</span>
+      </span>
+    </button>
+  </div>
+
+  <div class="analysis-status" id="nurovelle-analysis-status" aria-live="polite"></div>
+  <p class="form-note">Ihre Angaben werden ausschließlich zur Durchführung und Auswertung der Potenzialanalyse verwendet. Personenbezogene Angaben werden nach Abschluss gelöscht; interne Auswertungen erfolgen nur anonymisiert. Details stehen in der <a href="datenschutz.html">Datenschutzhinweise</a>.</p>
 </form></div></div></section>
 
 <div class="section-divider" aria-hidden="true"></div>
@@ -1134,7 +1235,8 @@ const NUROVELLE_RESULT_BASE = window.NUROVELLE_RESULT_BASE || 'https://nurovelle
 const NUROVELLE_API_TIMEOUT_MS = Number(window.NUROVELLE_API_TIMEOUT_MS || 20000);
 
 const analysisForm = document.querySelector('#nurovelle-analysis-form');
-const analysisSubmit = document.querySelector('#nurovelle-analysis-submit');
+const analysisSubmit = analysisForm?.querySelector('[type="submit"]');
+let analysisInFlight = false;
 const analysisStatus = document.querySelector('#nurovelle-analysis-status');
 const analysisResult = document.querySelector('#nurovelle-analysis-result');
 const analysisResultTitle = document.querySelector('#nurovelle-analysis-result-title');
@@ -1312,7 +1414,24 @@ function getFormState(form) {
 
 function prefillFromQuery(form) {
   const params = new URLSearchParams(window.location.search);
-  if (!params.size) return false;
+  let transferred = false;
+  try {
+    const raw = sessionStorage.getItem('nurovelle-analyse-uebergabe');
+    if (raw) {
+      const values = JSON.parse(raw);
+      if (!values || typeof values !== 'object' || Array.isArray(values)) {
+        throw new Error('Invalid form transfer');
+      }
+      for (const [key, value] of Object.entries(values)) {
+        if (typeof value === 'string') params.set(key, value);
+      }
+      sessionStorage.removeItem('nurovelle-analyse-uebergabe');
+      transferred = true;
+    }
+  } catch (error) {
+    setAnalysisStatus('Die gespeicherten Formularangaben konnten nicht übernommen werden. Bitte prüfen Sie Ihre Angaben.');
+  }
+  if (!params.size) return { prefilled: false, transferred: false };
   for (const [key, value] of params.entries()) {
     const field = form.elements.namedItem(key);
     if (!field) continue;
@@ -1321,8 +1440,10 @@ function prefillFromQuery(form) {
     } else if ('value' in field) {
       field.value = value;
     }
+    field.dispatchEvent(new Event('input', { bubbles: true }));
+    field.dispatchEvent(new Event('change', { bubbles: true }));
   }
-  return true;
+  return { prefilled: true, transferred };
 }
 
 function hasRequiredFormData(form) {
@@ -1350,17 +1471,19 @@ async function postLeadWithRetry(payload, maxAttempts = 3) {
 }
 
 async function startAnalysis(form) {
-  if (!form.reportValidity()) return;
+  if (analysisInFlight || !form.reportValidity()) return;
 
   if (String(new FormData(form).get('website_confirmation') || '').trim()) {
     setAnalysisStatus('Anfrage konnte nicht verarbeitet werden.');
     return;
   }
 
+  window.NurovelleEngagement?.attempt(form);
   const formState = getFormState(form);
   const industry = branchToIndustry[formState.branche] || 'service';
   const resultBase = NUROVELLE_RESULT_BASE.endsWith('/') ? NUROVELLE_RESULT_BASE : `${NUROVELLE_RESULT_BASE}/`;
 
+  analysisInFlight = true;
   if (analysisSubmit) analysisSubmit.disabled = true;
   setAnalysisStatus('Analyse wird gestartet...');
 
@@ -1423,6 +1546,10 @@ async function startAnalysis(form) {
     setAnalysisStatus('Lead wird gespeichert...');
     try {
       await postLeadWithRetry({
+        analysis_id: analysisId,
+        result_url: resultUrl,
+        industry,
+        source: 'nurovelle_homepage_analysis',
         name: `${formState.vorname} ${formState.nachname}`.trim(),
         email: formState.email,
         phone: formState.telefon,
@@ -1446,6 +1573,7 @@ async function startAnalysis(form) {
       leadMessage = `Lead nicht bestätigt: ${leadError?.message || 'unbekannter Fehler'}`;
     }
 
+    window.NurovelleEngagement?.formOutcome(form, leadSaved ? 'success' : 'error');
     setResultState({
       title: 'Analyse gestartet und Report erzeugt.',
       copy: `${formState.unternehmen}: Die Potenzialanalyse wurde im Backend verarbeitet. ${leadMessage}.`,
@@ -1459,6 +1587,7 @@ async function startAnalysis(form) {
     });
     setAnalysisStatus('Analyse abgeschlossen.');
   } catch (error) {
+    window.NurovelleEngagement?.formOutcome(form, 'error');
     setResultState({
       title: 'Analyse konnte nicht abgeschlossen werden.',
       copy: error?.message || 'Der Analyse-Flow konnte nicht abgeschlossen werden.',
@@ -1472,22 +1601,32 @@ async function startAnalysis(form) {
     });
     setAnalysisStatus('Analyse-Flow fehlgeschlagen.');
   } finally {
+    analysisInFlight = false;
     if (analysisSubmit) analysisSubmit.disabled = false;
   }
 }
 
 if (analysisForm) {
-  const wasPrefilled = prefillFromQuery(analysisForm);
+  const prefill = prefillFromQuery(analysisForm);
   analysisForm.addEventListener('submit', (event) => {
     event.preventDefault();
     startAnalysis(analysisForm);
   });
 
-  if (wasPrefilled && hasRequiredFormData(analysisForm)) {
-    const signature = window.location.search;
-    if (sessionStorage.getItem('nurovelle-analysis-autostart') !== signature) {
-      sessionStorage.setItem('nurovelle-analysis-autostart', signature);
+  if (prefill.prefilled && hasRequiredFormData(analysisForm)) {
+    if (prefill.transferred) {
       window.setTimeout(() => startAnalysis(analysisForm), 250);
+    } else {
+      const signature = window.location.search;
+      let shouldStart = false;
+      try {
+        shouldStart = sessionStorage.getItem('nurovelle-analysis-autostart') !== signature;
+        if (shouldStart) sessionStorage.setItem('nurovelle-analysis-autostart', signature);
+      } catch (error) {
+        shouldStart = false;
+        setAnalysisStatus('Bitte starten Sie die Analyse über die Schaltfläche.');
+      }
+      if (shouldStart) window.setTimeout(() => startAnalysis(analysisForm), 250);
     }
   }
 }
@@ -1654,5 +1793,6 @@ void main(){
     requestAnimationFrame(animar);
   })();
 </script>
+  <script src="form-validation.js" defer></script>
 </body>
 </html>

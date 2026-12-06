@@ -1,0 +1,74 @@
+{
+  "local_browser": {
+    "passed": [
+      "no requests before consent",
+      "decline persists",
+      "returning visitor keeps identity",
+      "confirmed lead only counts as success",
+      "failed lead never counts as success",
+      "cross-tab revocation",
+      "expired consent stops requests",
+      "mobile bounds and opaque panel",
+      "reduced motion",
+      "no query/form/header-referrer leaks",
+      "no JavaScript page errors"
+    ],
+    "requests": 25,
+    "events": {
+      "pageview": 5,
+      "visit": 4,
+      "section_view": 6,
+      "form_start": 1,
+      "form_submit": 2,
+      "scroll_depth": 5,
+      "form_success": 1,
+      "form_error": 1
+    },
+    "mobileBounds": {
+      "x": 16,
+      "y": 394.421875,
+      "width": 358,
+      "height": 433.578125
+    }
+  },
+  "live_browser": {
+    "passed": [
+      "actual live HTML consent",
+      "no live analytics calls before consent",
+      "production homepage handoff",
+      "no false homepage abandonment",
+      "production success hook through requestSubmit with simulated API",
+      "production form abandonment",
+      "live mobile/reduced motion dialog",
+      "sanitized payload and HTTP referrer",
+      "no JS errors",
+      "dashboard login renders"
+    ],
+    "events": {
+      "pageview": 4,
+      "visit": 1,
+      "form_start": 3,
+      "scroll_depth": 13,
+      "section_view": 15,
+      "form_submit": 2,
+      "form_handoff": 1,
+      "page_engagement": 1,
+      "form_success": 1,
+      "form_abandon": 1
+    },
+    "mobileBounds": {
+      "x": 16,
+      "y": 343.921875,
+      "width": 358,
+      "height": 484.078125
+    }
+  },
+  "unit_tests_passed": 6,
+  "inline_scripts_syntax_checked": 47,
+  "artifacts": {
+    "analytics-config.js": "af103dbba2491fdb55af34013b44ec3f1ae6362f4522086729ef388c332b5406",
+    "analytics-consent.js": "77df3eac35bc081ea75d5e23653b8e43453808ff8f81b5e59d54725c00f36e9c",
+    "analytics-consent.css": "8e2fdd79a66590bb9036657fcaae7c657259e334f12b6d573230588bdbc3e53d",
+    "engagement.js": "75c63b0fd7c8c2443953bdc1430524dccc8a03cc0e7f36a9bf25b248c92992e0"
+  }
+}

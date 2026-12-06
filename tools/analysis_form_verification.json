@@ -1,0 +1,15 @@
+{
+  "passed": [
+    "homepage transfer prefilled and auto-started",
+    "transfer consumed exactly once",
+    "visible functional submit button",
+    "required fields block empty submit",
+    "direct submit works",
+    "second transfer in same tab works",
+    "mobile button visible",
+    "no JavaScript page errors"
+  ],
+  "analysis_starts": 3,
+  "simulated_leads": 3,
+  "backend": "fully simulated; no production analysis or lead created"
+}

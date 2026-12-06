@@ -1,3 +1,14 @@
+## AP-000 – Stand 2026-12-06
+
+- [x] AP-000.1: Grow-Controller-Bestände gesichert, 100 fehlende Dateien wiederhergestellt, vier fremde Hardware-Branches archiviert/entfernt, Workflow über PR #128 aus main entfernt — geprüft.
+- [x] AP-000.2: Vier historische Branches nach verbindlicher Entscheidung archiviert/entfernt; tools/detail_pages vollständig separat gesichert — geprüft.
+- [x] AP-000.3: Integrationsbranch auf bereinigtem main; nativer Three-Way-Merge, sechs Konfliktdateien einzeln aufgelöst; aktuelle Live-Inhalte bewahrt — geprüft.
+- [x] Formular-/Engagementregression, Desktop/Mobile, Consent/Widerruf, lesende Backend-API und isolierte echte PDF-Erzeugung prüfen — geprüft; Grenzen siehe AP-000.3-integration.md.
+- [ ] Finalen Integrations-PR nach main vom Nutzer abnehmen lassen — offen; kein Deployment der Konsolidierung.
+- [ ] Dokumentierte bestehende sehr schmale Analyse-Darstellung und historische CSS-Altbefunde bleiben getrennte Aufgaben; keine neue Designentscheidung im AP-000.
+
+Zuständige Berichte: AP-000.1-cleanup.md, AP-000.2-cleanup.md, AP-000.3-integration.md.
+
 # Nurovelle Homepage – Todo
 
 Stand: 2026-11-15  

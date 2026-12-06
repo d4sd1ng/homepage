@@ -28,7 +28,7 @@
   --color-bg-black: #080B09;
   --header-height: 67px;
   --page-gutter: clamp(14.4px, 2.4vw, 25.6px);
-  --side: clamp(24px, 3.36vw, 45px);
+  --side: clamp(19.2px, 4.8vw, 96px);
 
   --color-text-light: #F5F7F4;
   --color-text-muted: #B9C3BD;
@@ -56,7 +56,7 @@
 
   --gold2: #f0a05a;
   --muted: rgba(255,255,255,.78);
-  --content-max: 1248px;
+  --content-max: 1560px;
 }
 .site-header {
   height: var(--header-height);
@@ -68,106 +68,10 @@
   backdrop-filter: blur(6.4px);
 }
 .footer { background-color: #080B09; margin-left: 0px; width: calc(100% - 0px); padding: 43px calc(var(--side) * 2); border-top: 0.8px solid var(--nv-gold-divider-strong); color: var(--color-text-light); background: #121212; }
-.section { position: relative; padding: 70.4px var(--side); background: #080B09; }
-.section--landing { padding-block: max(19px, calc(16.66vh - 134.4px)); }
-.sub { max-width: 656px; font: var(--w-subtitle) var(--t-subtitle)/1.4 "Inter",Arial,sans-serif; color: #D7DDD9; margin-bottom: 21.6px; }
-.panel p,.panel li:not(.pair-chip) { font: var(--w-fliesstext) var(--t-fliesstext)/1.7 "Inter",Arial,sans-serif; color: #b9c3bd; }
-.text + .panel, .sub + .panel { margin-top: 21px; }
-.text + .content-grid, .label-list + .content-grid { margin-top: 70.4px; }
-.num-list + h3, .label-list + h3, .card-bullets + h3 { margin-top: 51px; }
-.text + h3 { margin-top: 38.4px; }
-h3 + h3 { margin-top: 24px; }
-.panel h2 + .card-bullets { margin-top: 0; }
-.page-seo .panel h2 { margin-bottom: 11px; }
-.card-bullets { list-style: none; margin: 17px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2,max-content); justify-content: start; gap: 8px 38.4px; }
-.summary h2,.summary p { color: #080B09; text-shadow: none; }
-.summary .sub { color: #080B09; }
-.num-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 21px 38.4px; list-style: none; margin: 77.6px 0 0; padding: 0; }
-.num-list li { display: flex; align-items: flex-start; gap: 14.4px; font: var(--w-fliesstext) var(--t-fliesstext)/1.7 "Inter",Arial,sans-serif; color: #b9c3bd; }
-.module-img { flex: 0 0 auto; width: 57.6px; height: 57.6px; object-fit: contain; }
-.pair-chips-row { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 16px 45px; list-style: none; margin: 0 0 16px; padding: 0; }
-#moeglichkeiten .panel { padding: 30.4px; background-image: linear-gradient(#112A20,#112A20), var(--gold-3); }
-.pair-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); grid-auto-rows: 1fr; gap: 16px 45px; }
-#moeglich .text--after { margin-top: 27px; }
-.chip-list { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 16px 45px; list-style: none; margin: 14.4px 0 0; padding: 0; }
-.page-seo main h2 { margin-bottom: 32px; }
-.page-seo .label-list,
-.page-seo .num-list { margin-top: 20px; }
-.page-seo .chip-list--stacked { margin-bottom: 32px; }
-.page-seo #kontakt .sub { margin-bottom: 32px; }
-.nv-seo-inline { width: 100%; max-width: 800px; margin: 0 auto; overflow: hidden; border: 1px solid transparent; border-radius: 8px; background-image: linear-gradient(#080B09,#080B09), var(--gold-3); background-origin: border-box; background-clip: padding-box, border-box; scroll-margin-top: calc(var(--header-height) + 16px); }
-.nv-seo-inline iframe { display: block; width: 100%; height: 420px; border: 0; }
-@media (max-width: 900px) { .card-bullets { grid-template-columns: minmax(0,1fr); } }
-
-/* ==========================================================================
-   DETAIL-HERO-RANDFORMEN — freigegebener Pilot aus analyse.html
-   ========================================================================== */
-@media (min-width:901px){
-  .hero-viewport,
-  main > .section:first-child{
-    position:relative;
-    isolation:isolate;
-  }
-
-  .hero-viewport::before,
-  main > .section:first-child::before{
-    content:"";
-    position:absolute;
-    top:18px;
-    right:clamp(20px,3vw,46px);
-    width:clamp(150px,11vw,210px);
-    height:clamp(165px,20vh,220px);
-    background:
-      linear-gradient(90deg,#8b641a 0%,#dfbd69 46%,#fff6bd 72%,#b98424 100%) right 0 top 0/100% 2px no-repeat,
-      linear-gradient(180deg,#fff6bd 0%,#dfbd69 48%,#926f34 100%) right 0 top 0/2px 100% no-repeat,
-      linear-gradient(90deg,#8b641a 0%,#dfbd69 46%,#fff6bd 72%,#b98424 100%) right 14px top 14px/88% 2px no-repeat,
-      linear-gradient(180deg,#fff6bd 0%,#dfbd69 48%,#926f34 100%) right 14px top 14px/2px 88% no-repeat,
-      linear-gradient(90deg,#8b641a 0%,#dfbd69 46%,#fff6bd 72%,#b98424 100%) right 28px top 28px/76% 2px no-repeat,
-      linear-gradient(180deg,#fff6bd 0%,#dfbd69 48%,#926f34 100%) right 28px top 28px/2px 76% no-repeat,
-      linear-gradient(90deg,#8b641a 0%,#dfbd69 46%,#fff6bd 72%,#b98424 100%) right 42px top 42px/64% 2px no-repeat,
-      linear-gradient(180deg,#fff6bd 0%,#dfbd69 48%,#926f34 100%) right 42px top 42px/2px 64% no-repeat,
-      linear-gradient(90deg,#8b641a 0%,#dfbd69 46%,#fff6bd 72%,#b98424 100%) right 56px top 56px/52% 2px no-repeat,
-      linear-gradient(180deg,#fff6bd 0%,#dfbd69 48%,#926f34 100%) right 56px top 56px/2px 52% no-repeat;
-    opacity:.84;
-    filter:drop-shadow(0 0 5px rgba(212,175,55,.16));
-    pointer-events:none;
-    z-index:1;
-  }
-
-  .hero-viewport::after,
-  main > .section:first-child::after{
-    content:"";
-    position:absolute;
-    left:96px;
-    bottom:-68px;
-    width:7px;
-    height:285px;
-    background:linear-gradient(180deg,#fff6bd 0%,#dfbd69 38%,#8b641a 100%);
-    transform:rotate(-18deg);
-    transform-origin:bottom center;
-    box-shadow:
-      -9px 0 0 rgba(13,40,24,.92),
-      -15px 0 0 rgba(37,43,44,.88);
-    opacity:.82;
-    filter:drop-shadow(0 0 5px rgba(212,175,55,.12));
-    pointer-events:none;
-    z-index:1;
-  }
-
-  .hero-viewport #hero,
-  main > .section:first-child{
-    z-index:auto;
-  }
-
-  .hero-viewport #hero > .section-inner,
-  main > .section:first-child > .section-inner{
-    position:relative;
-    z-index:2;
-  }
-}
-
+/* SEO content styles are defined in detail-seo.css. */
 </style>
 <link rel="stylesheet" href="nurovelle-mobil.css" />
+<link rel="stylesheet" href="detail-seo.css" />
 
 <link rel="canonical" href="https://nurovelle.de/homepage/detail_seo.html" />
 <link rel="icon" type="image/png" href="assets/favicon.png" />
@@ -182,6 +86,10 @@ h3 + h3 { margin-top: 24px; }
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="theme-color" content="#050505" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie schnell entstehen SEO-Ergebnisse?", "acceptedAnswer": {"@type": "Answer", "text": "Das hängt von Wettbewerb, Ausgangslage, Website-Qualität und Umfang der Maßnahmen ab. Eine feste Wirkungsdauer lässt sich nicht seriös garantieren."}}, {"@type": "Question", "name": "Müssen alle Texte neu geschrieben werden?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Bestehende Inhalte können geprüft, neu strukturiert und gezielt erweitert werden."}}, {"@type": "Question", "name": "Werden auch technische Fehler behoben?", "acceptedAnswer": {"@type": "Answer", "text": "Technische Probleme werden identifiziert und priorisiert. Die konkrete Umsetzung hängt vom vereinbarten Leistungsumfang und der vorhandenen Website-Technik ab."}}, {"@type": "Question", "name": "Ist SEO auch für lokale Unternehmen sinnvoll?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Lokale Suchanfragen, Standortbezüge und regionale Leistungsseiten können gezielt optimiert werden."}}, {"@type": "Question", "name": "Werden konkrete Keywords festgelegt?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Relevante Suchbegriffe werden recherchiert, bewertet und passenden Seiten zugeordnet."}}, {"@type": "Question", "name": "Können bestehende Rankings verbessert werden?", "acceptedAnswer": {"@type": "Answer", "text": "Bestehende Rankings werden geprüft. Daraus können Maßnahmen für Inhalte, Technik und interne Verlinkung abgeleitet werden."}}, {"@type": "Question", "name": "Ist eine laufende Betreuung notwendig?", "acceptedAnswer": {"@type": "Answer", "text": "Nicht zwingend für jede Website. Eine regelmäßige Auswertung ist jedoch sinnvoll, wenn Inhalte, Wettbewerb oder Suchverhalten sich verändern."}}, {"@type": "Question", "name": "Können SEO und KI-Content kombiniert werden?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. KI kann bei Recherche und Vorbereitung unterstützen. Inhalte müssen trotzdem fachlich geprüft, klar strukturiert und auf den tatsächlichen Suchbedarf ausgerichtet werden."}}]}</script>
+<link rel="stylesheet" href="analytics-consent.css" />
+<script src="analytics-config.js" defer></script>
+<script src="engagement.js" defer></script>
+<script src="analytics-consent.js" defer></script>
 </head>
 <body class="page-seo">
 <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
@@ -191,7 +99,7 @@ h3 + h3 { margin-top: 24px; }
       <span class="logo-spin" aria-hidden="true"></span>
 
             <span class="logo-text">
-              <img class="logo-wordmark" src="assets/hero/Nurovelle_schrift_gold.png" alt="Nurovelle — Building Intelligent Systems" width="1098" height="250" />
+              <img class="logo-wordmark" src="assets/hero/Wordmark_final.png" alt="Nurovelle — Building Intelligent Systems" width="2048" height="682" />
               <span class="logo-tagline">Building Intelligent Systems</span>
             </span>
           </a>
@@ -253,118 +161,80 @@ h3 + h3 { margin-top: 24px; }
   </div>
 </header>
 <main id="inhalt">
-<section class="section section--landing"><div class="section-inner detail-hero"><div><div class="kicker">SEO &amp; digitale Sichtbarkeit</div><h1>Sichtbarkeit aufbauen</h1><p class="sub">Suchmaschinenoptimierung für relevante Inhalte, technische Qualität und qualifizierte Anfragen.</p><p class="lead">SEO verbindet technische Optimierung, klare Seitenstrukturen und suchrelevante Inhalte. Ziel ist eine Website, die von Suchmaschinen verstanden wird und potenzielle Kunden genau bei den passenden Leistungen erreicht.</p><div class="actions"><a id="nv-seo-trigger" class="btn" href="#nv-seo-inline">Kostenloser SEO-Check</a></div></div><div class="visual-card visual-card--empty" aria-hidden="true"><!-- Platzhalter fuer die Workflow-Grafik dieser Seite. Zum Einsetzen den Kommentar durch die Grafik ersetzen: <picture><source srcset="assets/detail_pages_grafics/DATEI.webp" type="image/webp" /><img src="assets/detail_pages_grafics/DATEI.png" alt="BESCHREIBUNG" /></picture>. DATEI und BESCHREIBUNG ersetzen: Dateiname ohne Endung und ein Alternativtext, der das Motiv beschreibt. --></div></div>
-</section>
-<section class="section section--landing"><div class="section-inner content-grid"><article class="panel"><h2>Was ist SEO?</h2><p>Suchmaschinenoptimierung verbessert die technische Erreichbarkeit, thematische Verständlichkeit und Relevanz einer Website für passende Suchanfragen. Dafür werden Seitenstruktur, Inhalte, Suchintention, interne Verlinkung und technische Grundlagen miteinander verbunden.</p></article><article class="panel summary"><h2>Klare Entscheidungsgrundlage</h2><p>Die SEO-Analyse zeigt, welche technischen, strukturellen und inhaltlichen Faktoren die Sichtbarkeit begrenzen. Daraus entsteht eine nachvollziehbare Priorisierung der Maßnahmen, die für bessere Rankings und qualifiziertere Anfragen erforderlich sind.</p></article></div></section>
-<section class="section section--landing" id="ausgangslage"><div class="section-inner">
+<section class="section section--landing" id="hero"><div class="section-inner detail-hero"><div><div class="kicker">SEO &amp; digitale Sichtbarkeit</div><h1>Sichtbarkeit aufbauen</h1><p class="sub">Suchmaschinenoptimierung für relevante Inhalte, technische Qualität und qualifizierte Anfragen.</p><p class="lead">SEO verbindet technische Optimierung, klare Seitenstrukturen und suchrelevante Inhalte. Ziel ist eine Website, die von Suchmaschinen verstanden wird und potenzielle Kunden genau bei den passenden Leistungen erreicht.</p><div class="actions"><a class="btn" href="#nv-seo-inline" id="nv-seo-trigger">Kostenloser SEO-Check</a></div></div><div class="visual-card visual-card--hero"><picture><source srcset="assets/detail_pages_grafics/seo_detail_page.webp" type="image/webp"/><img alt="Module für Suchanalyse, Inhalte und technische Optimierung" fetchpriority="high" height="887" src="assets/detail_pages_grafics/seo_detail_page.png" width="1774"/></picture></div></div>
+</section><div aria-hidden="true" class="section-divider"></div>
+<section class="section" id="was-ist-seo"><div class="section-inner content-grid seo-definition"><article class="panel"><h2>Was ist SEO?</h2><p>Suchmaschinenoptimierung verbessert die technische Erreichbarkeit, thematische Verständlichkeit und Relevanz einer Website für passende Suchanfragen. Dafür werden Seitenstruktur, Inhalte, Suchintention, interne Verlinkung und technische Grundlagen miteinander verbunden.</p></article><article class="panel summary"><h2>Klare Entscheidungsgrundlage</h2><p>Die SEO-Analyse zeigt, welche technischen, strukturellen und inhaltlichen Faktoren die Sichtbarkeit begrenzen. Daraus entsteht eine nachvollziehbare Priorisierung der Maßnahmen, die für bessere Rankings und qualifiziertere Anfragen erforderlich sind.</p></article></div></section><div aria-hidden="true" class="section-divider"></div>
+<section class="section" id="ausgangslage"><div class="section-inner">
 <h2>Ausgangslage</h2>
 <p class="sub">Eine leistungsfähige Website erzeugt keinen Nutzen, wenn relevante Zielgruppen sie nicht finden.</p>
-<p class="text">Viele Websites enthalten wichtige Leistungen und fachlich wertvolle Inhalte, bilden diese jedoch nicht in einer klaren Such- und Seitenstruktur ab. Suchbegriffe sind nicht eindeutig zugeordnet, Leistungsseiten bleiben zu allgemein und technische Fehler erschweren die Erreichbarkeit oder Indexierung. Dadurch bleiben relevante Seiten unsichtbar, erreichen Besucher mit unpassender Suchabsicht oder erzeugen eine starke Abhängigkeit von bezahlter Werbung.</p>
-<ul class="card-bullets"><li>unklare Keyword-Ausrichtung</li><li>schwache Leistungsseiten</li><li>fehlende Seitenstruktur</li><li>technische SEO-Fehler</li><li>geringe interne Verlinkung</li><li>Abhängigkeit von Anzeigen</li></ul>
-</div></section>
+<div class="media-split media-split--text-left seo-content"><div class="media-copy"><p class="text">Viele Websites enthalten wichtige Leistungen und fachlich wertvolle Inhalte, bilden diese jedoch nicht in einer klaren Such- und Seitenstruktur ab. Suchbegriffe sind nicht eindeutig zugeordnet, Leistungsseiten bleiben zu allgemein und technische Fehler erschweren die Erreichbarkeit oder Indexierung. Dadurch bleiben relevante Seiten unsichtbar, erreichen Besucher mit unpassender Suchabsicht oder erzeugen eine starke Abhängigkeit von bezahlter Werbung.</p><ul class="card-bullets"><li>unklare Keyword-Ausrichtung</li><li>schwache Leistungsseiten</li><li>fehlende Seitenstruktur</li><li>technische SEO-Fehler</li><li>geringe interne Verlinkung</li><li>Abhängigkeit von Anzeigen</li></ul></div><figure class="section-photo"><img alt="Auswertung von Website-Kennzahlen und Suchmaschinenoptimierung" decoding="async" height="409" loading="lazy" src="assets/Fotos/seo_1.jpg" width="612"/></figure></div></div></section><div aria-hidden="true" class="section-divider"></div>
 <section class="section" id="leistungsumfang"><div class="section-inner">
 <h2>Leistungsumfang</h2>
 <p class="sub">Von der Bestandsanalyse bis zur umsetzbaren SEO-Struktur.</p>
 <p class="text">Die Optimierung wird auf Geschäftsmodell, Zielgruppen, bestehende Website und vorhandene Inhalte abgestimmt. Technik, Suchbegriffe, Seitenarchitektur, Inhalte und interne Verbindungen werden gemeinsam betrachtet, damit einzelne Maßnahmen nicht isoliert voneinander entstehen.</p>
-<div class="content-grid"><article class="panel"><h2>Analyse</h2><ul class="card-bullets"><li>Website und Seitenstruktur erfassen</li><li>relevante Suchbegriffe untersuchen</li><li>bestehende Rankings einordnen</li><li>technische Fehler prüfen</li><li>Inhalte und Überschneidungen bewerten</li><li>Wettbewerbsumfeld betrachten</li></ul></article><article class="panel"><h2>Umsetzung</h2><ul class="card-bullets"><li>Seitenarchitektur entwickeln</li><li>Keyword-Zuordnung festlegen</li><li>Inhalte strukturieren und optimieren</li><li>Metadaten überarbeiten</li><li>interne Verlinkung aufbauen</li><li>technische Maßnahmen priorisieren</li></ul></article></div>
-</div></section>
+<div class="content-grid seo-content seo-services"><article class="panel"><h2>Analyse</h2><ul class="card-bullets"><li>Website und Seitenstruktur erfassen</li><li>relevante Suchbegriffe untersuchen</li><li>bestehende Rankings einordnen</li><li>technische Fehler prüfen</li><li>Inhalte und Überschneidungen bewerten</li><li>Wettbewerbsumfeld betrachten</li></ul></article><article class="panel"><h2>Umsetzung</h2><ul class="card-bullets"><li>Seitenarchitektur entwickeln</li><li>Keyword-Zuordnung festlegen</li><li>Inhalte strukturieren und optimieren</li><li>Metadaten überarbeiten</li><li>interne Verlinkung aufbauen</li><li>technische Maßnahmen priorisieren</li></ul></article></div>
+</div></section><div aria-hidden="true" class="section-divider"></div>
 <section class="section" id="module"><div class="section-inner">
 <div class="kicker">Module</div>
 <h2>Module der Optimierung</h2>
 <p class="sub">Zehn Schritte von der Analyse bis zur laufenden Weiterentwicklung.</p>
 <p class="text">Der genaue Ablauf richtet sich nach Website-Umfang, technischer Ausgangslage und vorhandenen Inhalten. Die einzelnen Module verbinden strategische Planung, inhaltliche Optimierung und technische Prüfung.</p>
-<ol class="num-list">
-<li><picture><source srcset="assets/Module/ziele.webp" type="image/webp" /><img class="module-img" src="assets/Module/ziele.png" alt="" width="1067" height="759" /></picture><div><b>Zielsetzung</b><span>Leistungen, Zielgruppen, regionale Ausrichtung und gewünschte Anfragen werden festgelegt.</span></div></li>
-<li><picture><source srcset="assets/Module/displsx_lupe_auge.webp" type="image/webp" /><img class="module-img" src="assets/Module/displsx_lupe_auge.png" alt="" width="1067" height="759" loading="lazy" /></picture><div><b>Bestandsaufnahme</b><span>Seiten, Inhalte, Rankings, interne Verbindungen und technische Grundlagen werden erfasst.</span></div></li>
-<li><picture><source srcset="assets/Module/lupe_keyword.webp" type="image/webp" /><img class="module-img" src="assets/Module/lupe_keyword.png" alt="" width="1067" height="759" loading="lazy" /></picture><div><b>Keyword-Recherche</b><span>Zentrale Leistungsbegriffe, problemorientierte Suchanfragen, Long-Tail-Keywords, regionale Begriffe und verwandte Themenfelder werden untersucht.</span></div></li>
-<li><picture><source srcset="assets/Module/trichrter.webp" type="image/webp" /><img class="module-img" src="assets/Module/trichrter.png" alt="" width="1067" height="759" loading="lazy" /></picture><div><b>Suchintention</b><span>Suchbegriffe werden nach Informations-, Problem-, Vergleichs-, Leistungs-, Lokal- und Aktionsabsicht eingeordnet.</span></div></li>
-<li><picture><source srcset="assets/Module/ablauf.webp" type="image/webp" /><img class="module-img" src="assets/Module/ablauf.png" alt="" width="1067" height="759" loading="lazy" /></picture><div><b>Seitenplanung</b><span>Suchbegriffe werden passenden Seiten, Seitentypen und Angeboten zugeordnet. Überschneidungen und konkurrierende Inhalte werden identifiziert.</span></div></li>
-<li><picture><source srcset="assets/Module/valedierung.webp" type="image/webp" /><img class="module-img" src="assets/Module/valedierung.png" alt="" width="1067" height="759" loading="lazy" /></picture><div><b>Content-Struktur</b><span>Hauptthemen, Unterthemen, Überschriften, Leistungsbeschreibungen, Nutzenargumente, Fragen und nächste Schritte werden entwickelt.</span></div></li>
-<li><picture><source srcset="assets/Module/eingabe.webp" type="image/webp" /><img class="module-img" src="assets/Module/eingabe.png" alt="" width="1067" height="759" loading="lazy" /></picture><div><b>OnPage-Optimierung</b><span>Seitentitel, Meta-Beschreibungen, Überschriften, Texte, URLs, Bildbeschreibungen, CTAs und interne Links werden angepasst.</span></div></li>
-<li><picture><source srcset="assets/Module/klembrett.webp" type="image/webp" /><img class="module-img" src="assets/Module/klembrett.png" alt="" width="1067" height="759" loading="lazy" /></picture><div><b>Technische Prüfung</b><span>Crawling, Indexierung, Weiterleitungen, Canonical-Tags, Sitemap, robots.txt, Performance, mobile Darstellung und strukturierte Daten werden kontrolliert.</span></div></li>
-<li><picture><source srcset="assets/Module/weltkugel.webp" type="image/webp" /><img class="module-img" src="assets/Module/weltkugel.png" alt="" width="1067" height="759" loading="lazy" /></picture><div><b>Veröffentlichung</b><span>Optimierte Seiten werden geprüft, technisch bereitgestellt und für Suchmaschinen zugänglich gemacht.</span></div></li>
-<li><picture><source srcset="assets/Module/hand_diagramm.webp" type="image/webp" /><img class="module-img" src="assets/Module/hand_diagramm.png" alt="" width="1067" height="759" loading="lazy" /></picture><div><b>Auswertung</b><span>Rankings, Impressionen, Klicks, Einstiegsseiten, Anfragen, Conversions und technische Fehler werden beobachtet und weiterentwickelt.</span></div></li>
+<ol class="num-list seo-step-list seo-content">
+<li><picture class="module-icon-frame"><source srcset="assets/Module/ziele.webp" type="image/webp"/><img alt="" class="module-img" height="759" src="assets/Module/ziele.png" width="1067"/></picture><div><b>Zielsetzung</b><span>Leistungen, Zielgruppen, regionale Ausrichtung und gewünschte Anfragen werden festgelegt.</span></div></li>
+<li><picture class="module-icon-frame"><source srcset="assets/Module/displsx_lupe_auge.webp" type="image/webp"/><img alt="" class="module-img" height="759" loading="lazy" src="assets/Module/displsx_lupe_auge.png" width="1067"/></picture><div><b>Bestandsaufnahme</b><span>Seiten, Inhalte, Rankings, interne Verbindungen und technische Grundlagen werden erfasst.</span></div></li>
+<li><picture class="module-icon-frame"><source srcset="assets/Module/lupe_keyword.webp" type="image/webp"/><img alt="" class="module-img" height="759" loading="lazy" src="assets/Module/lupe_keyword.png" width="1067"/></picture><div><b>Keyword-Recherche</b><span>Zentrale Leistungsbegriffe, problemorientierte Suchanfragen, Long-Tail-Keywords, regionale Begriffe und verwandte Themenfelder werden untersucht.</span></div></li>
+<li><picture class="module-icon-frame"><source srcset="assets/Module/trichrter.webp" type="image/webp"/><img alt="" class="module-img" height="759" loading="lazy" src="assets/Module/trichrter.png" width="1067"/></picture><div><b>Suchintention</b><span>Suchbegriffe werden nach Informations-, Problem-, Vergleichs-, Leistungs-, Lokal- und Aktionsabsicht eingeordnet.</span></div></li>
+<li><picture class="module-icon-frame"><source srcset="assets/Module/ablauf.webp" type="image/webp"/><img alt="" class="module-img" height="759" loading="lazy" src="assets/Module/ablauf.png" width="1067"/></picture><div><b>Seitenplanung</b><span>Suchbegriffe werden passenden Seiten, Seitentypen und Angeboten zugeordnet. Überschneidungen und konkurrierende Inhalte werden identifiziert.</span></div></li>
+<li><picture class="module-icon-frame"><source srcset="assets/Module/valedierung.webp" type="image/webp"/><img alt="" class="module-img" height="759" loading="lazy" src="assets/Module/valedierung.png" width="1067"/></picture><div><b>Content-Struktur</b><span>Hauptthemen, Unterthemen, Überschriften, Leistungsbeschreibungen, Nutzenargumente, Fragen und nächste Schritte werden entwickelt.</span></div></li>
+<li><picture class="module-icon-frame"><source srcset="assets/Module/eingabe.webp" type="image/webp"/><img alt="" class="module-img" height="759" loading="lazy" src="assets/Module/eingabe.png" width="1067"/></picture><div><b>OnPage-Optimierung</b><span>Seitentitel, Meta-Beschreibungen, Überschriften, Texte, URLs, Bildbeschreibungen, CTAs und interne Links werden angepasst.</span></div></li>
+<li><picture class="module-icon-frame"><source srcset="assets/Module/klembrett.webp" type="image/webp"/><img alt="" class="module-img" height="759" loading="lazy" src="assets/Module/klembrett.png" width="1067"/></picture><div><b>Technische Prüfung</b><span>Crawling, Indexierung, Weiterleitungen, Canonical-Tags, Sitemap, robots.txt, Performance, mobile Darstellung und strukturierte Daten werden kontrolliert.</span></div></li>
+<li><picture class="module-icon-frame"><source srcset="assets/Module/weltkugel.webp" type="image/webp"/><img alt="" class="module-img" height="759" loading="lazy" src="assets/Module/weltkugel.png" width="1067"/></picture><div><b>Veröffentlichung</b><span>Optimierte Seiten werden geprüft, technisch bereitgestellt und für Suchmaschinen zugänglich gemacht.</span></div></li>
+<li><picture class="module-icon-frame"><source srcset="assets/Module/hand_diagramm.webp" type="image/webp"/><img alt="" class="module-img" height="759" loading="lazy" src="assets/Module/hand_diagramm.png" width="1067"/></picture><div><b>Auswertung</b><span>Rankings, Impressionen, Klicks, Einstiegsseiten, Anfragen, Conversions und technische Fehler werden beobachtet und weiterentwickelt.</span></div></li>
 </ol>
-<h3>Keyword-Strategie</h3>
-<p class="text">Keywords werden nicht isoliert gesammelt. Sie werden Themen, Seitentypen und konkreten Angeboten zugeordnet und nach Bedeutung, Wettbewerb und Nutzerabsicht priorisiert.</p>
-<ul class="card-bullets"><li>zentrale Leistungsbegriffe</li><li>problemorientierte Suchanfragen</li><li>Long-Tail-Keywords</li><li>branchenspezifische Begriffe</li><li>regionale Suchanfragen</li><li>Vergleichs- und Entscheidungsbegriffe</li><li>Informationsfragen</li><li>bestehende Rankings</li><li>verwandte Themenfelder</li><li>inhaltliche Überschneidungen</li></ul>
-<h3>Suchintention</h3>
-<p class="text">Jede Seite erhält eine klare Aufgabe innerhalb der Suche. Inhalt, Informationsumfang und CTA werden danach ausgerichtet, ob Nutzer Informationen suchen, ein Problem lösen, Angebote vergleichen oder eine konkrete Leistung anfragen möchten.</p>
-<ul class="label-list">
+<div class="seo-topics seo-content"><details class="seo-topic" name="seo-topics"><summary><h3>Keyword-Strategie</h3></summary><div class="panel seo-topic__body"><p class="text">Keywords werden nicht isoliert gesammelt. Sie werden Themen, Seitentypen und konkreten Angeboten zugeordnet und nach Bedeutung, Wettbewerb und Nutzerabsicht priorisiert.</p><ul class="card-bullets"><li>zentrale Leistungsbegriffe</li><li>problemorientierte Suchanfragen</li><li>Long-Tail-Keywords</li><li>branchenspezifische Begriffe</li><li>regionale Suchanfragen</li><li>Vergleichs- und Entscheidungsbegriffe</li><li>Informationsfragen</li><li>bestehende Rankings</li><li>verwandte Themenfelder</li><li>inhaltliche Überschneidungen</li></ul></div></details><details class="seo-topic" name="seo-topics"><summary><h3>Suchintention</h3></summary><div class="panel seo-topic__body"><p class="text">Jede Seite erhält eine klare Aufgabe innerhalb der Suche. Inhalt, Informationsumfang und CTA werden danach ausgerichtet, ob Nutzer Informationen suchen, ein Problem lösen, Angebote vergleichen oder eine konkrete Leistung anfragen möchten.</p><ul class="label-list">
 <li><strong>Information</strong>Grundlagen und Erklärungen</li>
 <li><strong>Problem</strong>Ursachen und Lösungsansätze</li>
 <li><strong>Vergleich</strong>Möglichkeiten und Unterschiede</li>
 <li><strong>Leistung</strong>konkrete Dienstleistung oder Lösung</li>
 <li><strong>Lokal</strong>Anbieter in einer bestimmten Region</li>
 <li><strong>Aktion</strong>Anfrage, Analyse oder Download</li>
-</ul>
-<h3>Seitenarchitektur</h3>
-<p class="text">Hauptseiten, Detailseiten und vertiefende Inhalte werden logisch miteinander verbunden. Jede Leistung und Suchintention erhält einen eindeutigen Platz innerhalb der Website.</p>
-<ul class="card-bullets"><li>Startseite</li><li>Leistungsübersicht</li><li>Service-Detailseiten</li><li>Branchen- oder Anwendungsseiten</li><li>Ratgeber und Fachartikel</li><li>Download-Seiten</li><li>Analyse- und Anfragebereiche</li><li>FAQ-Seiten</li><li>lokale Leistungsseiten</li><li>Vergleichs- und Entscheidungsinhalte</li></ul>
-<h3>Content-Struktur</h3>
-<p class="text">SEO-Inhalte werden verständlich, fachlich belastbar und klar gegliedert aufgebaut. Entscheidend ist nicht die reine Textlänge, sondern die vollständige und nachvollziehbare Bearbeitung der jeweiligen Suchintention.</p>
-<ul class="card-bullets"><li>Hauptthema und Seitenschwerpunkt</li><li>eindeutige Überschriftenstruktur</li><li>relevante Unterthemen</li><li>konkrete Leistungsbeschreibung</li><li>nachvollziehbarer Nutzen</li><li>typische Fragen und Einwände</li><li>klare nächste Schritte</li><li>Vermeidung von Wiederholungen</li><li>Abgrenzung zu anderen Seiten</li><li>passende interne Verweise</li></ul>
-<h3>OnPage-Optimierung</h3>
-<p class="text">Inhaltliche und technische Signale werden auf ein gemeinsames Thema ausgerichtet. Jede Seite erhält eine eindeutige Ausrichtung und unterstützt Nutzer beim schnellen Verständnis des Angebots.</p>
-<ul class="card-bullets"><li>Seitentitel überarbeiten</li><li>Meta-Beschreibungen erstellen</li><li>H1 und Unterüberschriften strukturieren</li><li>Texte präzisieren</li><li>URLs prüfen</li><li>Bildbeschreibungen ergänzen</li><li>interne Links setzen</li><li>CTAs eindeutig platzieren</li><li>strukturierte Daten prüfen</li><li>doppelte Inhalte reduzieren</li></ul>
-<h3>Technische SEO</h3>
-<p class="text">Technische Fehler werden geprüft, damit Suchmaschinen Seiten zuverlässig erreichen, verarbeiten und indexieren können.</p>
-<ul class="card-bullets"><li>Crawling und Indexierbarkeit</li><li>Weiterleitungen und Fehlerseiten</li><li>Canonical-Tags</li><li>XML-Sitemap</li><li>robots.txt</li><li>Ladezeiten</li><li>mobile Darstellung</li><li>Core Web Vitals</li><li>interne Linkfehler</li><li>doppelte Seiten</li><li>strukturierte Daten</li><li>HTTPS und technische Erreichbarkeit</li></ul>
-<h3>Interne Verlinkung</h3>
-<p class="text">Interne Links zeigen Suchmaschinen, welche Seiten wichtig sind und wie Themen zusammengehören. Gleichzeitig führen sie Nutzer von ersten Informationen zu passenden Leistungen, Downloads und Anfragen.</p>
-<ul class="card-bullets"><li>Übersichtsseiten mit Detailseiten</li><li>Ratgeber mit passenden Leistungen</li><li>Service-Seiten untereinander</li><li>FAQs mit vertiefenden Inhalten</li><li>Downloads mit relevanten Angeboten</li><li>Anwendungsfälle mit Lösungen</li><li>Brancheninhalte mit Leistungen</li><li>Detailseiten mit Potenzialanalyse und Anfrage</li></ul>
-<h3>Lokale Sichtbarkeit</h3>
-<p class="text">Für regional tätige Unternehmen werden lokale Relevanz, Standortinformationen und passende Leistungsbezüge geprüft.</p>
-<ul class="card-bullets"><li>Unternehmensprofil optimieren</li><li>Standortdaten vereinheitlichen</li><li>regionale Leistungsseiten planen</li><li>lokale Suchbegriffe einbinden</li><li>Kontakt- und Adressdaten prüfen</li><li>Kundenbewertungen berücksichtigen</li><li>lokale Inhalte sinnvoll verknüpfen</li><li>regionale Suchergebnisse beobachten</li></ul>
-<h3>SEO für KI-Suche</h3>
-<p class="text">Klare Strukturen unterstützen klassische Suchmaschinen und KI-gestützte Antwortsysteme. Leistungen, Begriffe, Zusammenhänge und Quellen werden eindeutig benannt und technisch erreichbar bereitgestellt.</p>
-<ul class="card-bullets"><li>eindeutige Seitenziele</li><li>verständliche Definitionen</li><li>klare Leistungsbeschreibungen</li><li>konsistente Begriffsnutzung</li><li>strukturierte Abschnitte</li><li>konkrete Fragen und Antworten</li><li>nachvollziehbare interne Verbindungen</li><li>technisch erreichbare Inhalte</li></ul>
-<h3>Monitoring</h3>
-<p class="text">SEO wird nicht als einmaliger Eingriff betrachtet. Rankings, Suchanfragen und Nutzerwege verändern sich und müssen regelmäßig überprüft werden.</p>
-<ul class="card-bullets"><li>Keyword-Positionen</li><li>organische Klicks</li><li>Impressionen</li><li>Klickrate</li><li>indexierte Seiten</li><li>Einstiegsseiten</li><li>interne Suchwege</li><li>Anfragen und Conversions</li><li>technische Fehler</li><li>gewonnene und verlorene Sichtbarkeit</li></ul>
-</div></section>
+</ul></div></details><details class="seo-topic" name="seo-topics"><summary><h3>Seitenarchitektur</h3></summary><div class="panel seo-topic__body"><p class="text">Hauptseiten, Detailseiten und vertiefende Inhalte werden logisch miteinander verbunden. Jede Leistung und Suchintention erhält einen eindeutigen Platz innerhalb der Website.</p><ul class="card-bullets"><li>Startseite</li><li>Leistungsübersicht</li><li>Service-Detailseiten</li><li>Branchen- oder Anwendungsseiten</li><li>Ratgeber und Fachartikel</li><li>Download-Seiten</li><li>Analyse- und Anfragebereiche</li><li>FAQ-Seiten</li><li>lokale Leistungsseiten</li><li>Vergleichs- und Entscheidungsinhalte</li></ul></div></details><details class="seo-topic" name="seo-topics"><summary><h3>Content-Struktur</h3></summary><div class="panel seo-topic__body"><p class="text">SEO-Inhalte werden verständlich, fachlich belastbar und klar gegliedert aufgebaut. Entscheidend ist nicht die reine Textlänge, sondern die vollständige und nachvollziehbare Bearbeitung der jeweiligen Suchintention.</p><ul class="card-bullets"><li>Hauptthema und Seitenschwerpunkt</li><li>eindeutige Überschriftenstruktur</li><li>relevante Unterthemen</li><li>konkrete Leistungsbeschreibung</li><li>nachvollziehbarer Nutzen</li><li>typische Fragen und Einwände</li><li>klare nächste Schritte</li><li>Vermeidung von Wiederholungen</li><li>Abgrenzung zu anderen Seiten</li><li>passende interne Verweise</li></ul></div></details><details class="seo-topic" name="seo-topics"><summary><h3>OnPage-Optimierung</h3></summary><div class="panel seo-topic__body"><p class="text">Inhaltliche und technische Signale werden auf ein gemeinsames Thema ausgerichtet. Jede Seite erhält eine eindeutige Ausrichtung und unterstützt Nutzer beim schnellen Verständnis des Angebots.</p><ul class="card-bullets"><li>Seitentitel überarbeiten</li><li>Meta-Beschreibungen erstellen</li><li>H1 und Unterüberschriften strukturieren</li><li>Texte präzisieren</li><li>URLs prüfen</li><li>Bildbeschreibungen ergänzen</li><li>interne Links setzen</li><li>CTAs eindeutig platzieren</li><li>strukturierte Daten prüfen</li><li>doppelte Inhalte reduzieren</li></ul></div></details><details class="seo-topic" name="seo-topics"><summary><h3>Technische SEO</h3></summary><div class="panel seo-topic__body"><p class="text">Technische Fehler werden geprüft, damit Suchmaschinen Seiten zuverlässig erreichen, verarbeiten und indexieren können.</p><ul class="card-bullets"><li>Crawling und Indexierbarkeit</li><li>Weiterleitungen und Fehlerseiten</li><li>Canonical-Tags</li><li>XML-Sitemap</li><li>robots.txt</li><li>Ladezeiten</li><li>mobile Darstellung</li><li>Core Web Vitals</li><li>interne Linkfehler</li><li>doppelte Seiten</li><li>strukturierte Daten</li><li>HTTPS und technische Erreichbarkeit</li></ul></div></details><details class="seo-topic" name="seo-topics"><summary><h3>Interne Verlinkung</h3></summary><div class="panel seo-topic__body"><p class="text">Interne Links zeigen Suchmaschinen, welche Seiten wichtig sind und wie Themen zusammengehören. Gleichzeitig führen sie Nutzer von ersten Informationen zu passenden Leistungen, Downloads und Anfragen.</p><ul class="card-bullets"><li>Übersichtsseiten mit Detailseiten</li><li>Ratgeber mit passenden Leistungen</li><li>Service-Seiten untereinander</li><li>FAQs mit vertiefenden Inhalten</li><li>Downloads mit relevanten Angeboten</li><li>Anwendungsfälle mit Lösungen</li><li>Brancheninhalte mit Leistungen</li><li>Detailseiten mit Potenzialanalyse und Anfrage</li></ul></div></details><details class="seo-topic" name="seo-topics"><summary><h3>Lokale Sichtbarkeit</h3></summary><div class="panel seo-topic__body"><p class="text">Für regional tätige Unternehmen werden lokale Relevanz, Standortinformationen und passende Leistungsbezüge geprüft.</p><ul class="card-bullets"><li>Unternehmensprofil optimieren</li><li>Standortdaten vereinheitlichen</li><li>regionale Leistungsseiten planen</li><li>lokale Suchbegriffe einbinden</li><li>Kontakt- und Adressdaten prüfen</li><li>Kundenbewertungen berücksichtigen</li><li>lokale Inhalte sinnvoll verknüpfen</li><li>regionale Suchergebnisse beobachten</li></ul></div></details><details class="seo-topic" name="seo-topics"><summary><h3>SEO für KI-Suche</h3></summary><div class="panel seo-topic__body"><p class="text">Klare Strukturen unterstützen klassische Suchmaschinen und KI-gestützte Antwortsysteme. Leistungen, Begriffe, Zusammenhänge und Quellen werden eindeutig benannt und technisch erreichbar bereitgestellt.</p><ul class="card-bullets"><li>eindeutige Seitenziele</li><li>verständliche Definitionen</li><li>klare Leistungsbeschreibungen</li><li>konsistente Begriffsnutzung</li><li>strukturierte Abschnitte</li><li>konkrete Fragen und Antworten</li><li>nachvollziehbare interne Verbindungen</li><li>technisch erreichbare Inhalte</li></ul></div></details><details class="seo-topic" name="seo-topics"><summary><h3>Monitoring</h3></summary><div class="panel seo-topic__body"><p class="text">SEO wird nicht als einmaliger Eingriff betrachtet. Rankings, Suchanfragen und Nutzerwege verändern sich und müssen regelmäßig überprüft werden.</p><ul class="card-bullets"><li>Keyword-Positionen</li><li>organische Klicks</li><li>Impressionen</li><li>Klickrate</li><li>indexierte Seiten</li><li>Einstiegsseiten</li><li>interne Suchwege</li><li>Anfragen und Conversions</li><li>technische Fehler</li><li>gewonnene und verlorene Sichtbarkeit</li></ul></div></details></div></div></section><div aria-hidden="true" class="section-divider"></div>
 <section class="section" id="anwendung"><div class="section-inner">
 <h2>Anwendung</h2>
 <p class="sub">SEO unterstützt Leistungsseiten, Fachinhalte und digitale Leadgewinnung.</p>
-<p class="text">Die Optimierung kann eine vollständige Website oder gezielt einzelne Themen- und Seitengruppen betreffen. Suchbegriffe, Inhalte, technische Grundlagen und interne Verbindungen werden dabei zu einem nachvollziehbaren SEO-System zusammengeführt.</p>
-<ul class="card-bullets"><li>Unternehmenswebsites</li><li>Service-Detailseiten</li><li>lokale Leistungsseiten</li><li>Landingpages</li><li>Download-Seiten</li><li>Ratgeberbereiche</li><li>Wissensdatenbanken</li><li>Produkt- und Lösungsseiten</li><li>Brancheninhalte</li><li>FAQ-Bereiche</li><li>Relaunch-Projekte</li><li>neue Website-Strukturen</li></ul>
-</div></section>
+<div class="seo-editorial seo-content"><div class="seo-copy"><p class="text">Die Optimierung kann eine vollständige Website oder gezielt einzelne Themen- und Seitengruppen betreffen. Suchbegriffe, Inhalte, technische Grundlagen und interne Verbindungen werden dabei zu einem nachvollziehbaren SEO-System zusammengeführt.</p></div><ul class="card-bullets"><li>Unternehmenswebsites</li><li>Service-Detailseiten</li><li>lokale Leistungsseiten</li><li>Landingpages</li><li>Download-Seiten</li><li>Ratgeberbereiche</li><li>Wissensdatenbanken</li><li>Produkt- und Lösungsseiten</li><li>Brancheninhalte</li><li>FAQ-Bereiche</li><li>Relaunch-Projekte</li><li>neue Website-Strukturen</li></ul></div></div></section><div aria-hidden="true" class="section-divider"></div>
 <section class="section" id="moeglich"><div class="section-inner">
 <div class="kicker">Ergebnis</div>
 <h2>Was damit möglich wird</h2>
 <p class="sub">Aus einzelnen Seiten entsteht eine strukturierte und sichtbare Themenlandschaft.</p>
 <article class="panel">
 <div class="pair-grid">
-<div class="pair"><span class="pair-chip"><span class="chip-icon"><img src="assets/cards/service/icons/11.png" alt="" width="100" height="100" loading="lazy" /></span>geringe organische Sichtbarkeit</span><span class="pair-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></span><span class="pair-chip pair-chip--gold"><span class="chip-icon"><img src="assets/cards/service/icons/1.png" alt="" width="100" height="100" loading="lazy" /></span>priorisierte Suchthemen</span></div>
-<div class="pair"><span class="pair-chip"><span class="chip-icon"><img src="assets/cards/service/icons/9.png" alt="" width="100" height="100" loading="lazy" /></span>unklare Keyword-Zuordnung</span><span class="pair-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></span><span class="pair-chip pair-chip--gold"><span class="chip-icon"><img src="assets/cards/service/icons/2.png" alt="" width="100" height="100" loading="lazy" /></span>klare Seitenarchitektur</span></div>
-<div class="pair"><span class="pair-chip"><span class="chip-icon"><img src="assets/cards/service/icons/3.png" alt="" width="100" height="100" loading="lazy" /></span>schwache Leistungsseiten</span><span class="pair-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></span><span class="pair-chip pair-chip--gold"><span class="chip-icon"><img src="assets/cards/service/icons/6.png" alt="" width="100" height="100" loading="lazy" /></span>optimierte Leistungsinhalte</span></div>
-<div class="pair"><span class="pair-chip"><span class="chip-icon"><img src="assets/cards/service/icons/10.png" alt="" width="100" height="100" loading="lazy" /></span>verstreute Inhalte</span><span class="pair-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></span><span class="pair-chip pair-chip--gold"><span class="chip-icon"><img src="assets/cards/service/icons/5.png" alt="" width="100" height="100" loading="lazy" /></span>gezielte interne Verlinkung</span></div>
-<div class="pair"><span class="pair-chip"><span class="chip-icon"><img src="assets/cards/service/icons/4.png" alt="" width="100" height="100" loading="lazy" /></span>technische Fehler</span><span class="pair-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></span><span class="pair-chip pair-chip--gold"><span class="chip-icon"><img src="assets/cards/service/icons/8.png" alt="" width="100" height="100" loading="lazy" /></span>technisch erreichbare Seiten</span></div>
-<div class="pair"><span class="pair-chip"><span class="chip-icon"><img src="assets/cards/service/icons/7.png" alt="" width="100" height="100" loading="lazy" /></span>hohe Anzeigenabhängigkeit</span><span class="pair-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></span><span class="pair-chip pair-chip--gold"><span class="chip-icon"><img src="assets/cards/service/icons/1.png" alt="" width="100" height="100" loading="lazy" /></span>messbare organische Entwicklung</span></div>
+<div class="pair"><span class="pair-chip"><span class="chip-icon"><img alt="" height="100" loading="lazy" src="assets/cards/service/icons/11.png" width="100"/></span>geringe organische Sichtbarkeit</span><span class="pair-arrow"><svg aria-hidden="true" viewbox="0 0 24 24"><use href="#i-chev"></use></svg></span><span class="pair-chip pair-chip--gold"><span class="chip-icon"><img alt="" height="100" loading="lazy" src="assets/cards/service/icons/1.png" width="100"/></span>priorisierte Suchthemen</span></div>
+<div class="pair"><span class="pair-chip"><span class="chip-icon"><img alt="" height="100" loading="lazy" src="assets/cards/service/icons/9.png" width="100"/></span>unklare Keyword-Zuordnung</span><span class="pair-arrow"><svg aria-hidden="true" viewbox="0 0 24 24"><use href="#i-chev"></use></svg></span><span class="pair-chip pair-chip--gold"><span class="chip-icon"><img alt="" height="100" loading="lazy" src="assets/cards/service/icons/2.png" width="100"/></span>klare Seitenarchitektur</span></div>
+<div class="pair"><span class="pair-chip"><span class="chip-icon"><img alt="" height="100" loading="lazy" src="assets/cards/service/icons/3.png" width="100"/></span>schwache Leistungsseiten</span><span class="pair-arrow"><svg aria-hidden="true" viewbox="0 0 24 24"><use href="#i-chev"></use></svg></span><span class="pair-chip pair-chip--gold"><span class="chip-icon"><img alt="" height="100" loading="lazy" src="assets/cards/service/icons/6.png" width="100"/></span>optimierte Leistungsinhalte</span></div>
+<div class="pair"><span class="pair-chip"><span class="chip-icon"><img alt="" height="100" loading="lazy" src="assets/cards/service/icons/10.png" width="100"/></span>verstreute Inhalte</span><span class="pair-arrow"><svg aria-hidden="true" viewbox="0 0 24 24"><use href="#i-chev"></use></svg></span><span class="pair-chip pair-chip--gold"><span class="chip-icon"><img alt="" height="100" loading="lazy" src="assets/cards/service/icons/5.png" width="100"/></span>gezielte interne Verlinkung</span></div>
+<div class="pair"><span class="pair-chip"><span class="chip-icon"><img alt="" height="100" loading="lazy" src="assets/cards/service/icons/4.png" width="100"/></span>technische Fehler</span><span class="pair-arrow"><svg aria-hidden="true" viewbox="0 0 24 24"><use href="#i-chev"></use></svg></span><span class="pair-chip pair-chip--gold"><span class="chip-icon"><img alt="" height="100" loading="lazy" src="assets/cards/service/icons/8.png" width="100"/></span>technisch erreichbare Seiten</span></div>
+<div class="pair"><span class="pair-chip"><span class="chip-icon"><img alt="" height="100" loading="lazy" src="assets/cards/service/icons/7.png" width="100"/></span>hohe Anzeigenabhängigkeit</span><span class="pair-arrow"><svg aria-hidden="true" viewbox="0 0 24 24"><use href="#i-chev"></use></svg></span><span class="pair-chip pair-chip--gold"><span class="chip-icon"><img alt="" height="100" loading="lazy" src="assets/cards/service/icons/1.png" width="100"/></span>messbare organische Entwicklung</span></div>
 </div>
 </article>
-</div></section>
+</div></section><div aria-hidden="true" class="section-divider"></div>
 <section class="section" id="nutzen"><div class="section-inner">
 <div class="kicker">Nutzen</div>
 <h2>Ihr konkreter Nutzen</h2>
 <p class="sub">Mehr relevante Besucher und eine klarere Verbindung zwischen Suche und Angebot.</p>
-<p class="text">SEO verbessert nicht nur Rankings, sondern auch Struktur, Verständlichkeit und Nutzerführung der gesamten Website. Relevante Leistungen werden leichter gefunden und Besucher gezielter zu passenden Inhalten, Downloads und Anfragen geführt.</p>
-<ul class="label-list">
+<div class="media-split media-split--visual-left seo-benefits seo-content"><figure class="section-photo"><img alt="Gemeinsame Planung und Auswertung der digitalen Sichtbarkeit" decoding="async" height="408" loading="lazy" src="assets/Fotos/seo_2.jpg" width="612"/></figure><div class="media-copy"><p class="text">SEO verbessert nicht nur Rankings, sondern auch Struktur, Verständlichkeit und Nutzerführung der gesamten Website. Relevante Leistungen werden leichter gefunden und Besucher gezielter zu passenden Inhalten, Downloads und Anfragen geführt.</p><ul class="label-list label-list--single">
 <li><strong>Bessere Auffindbarkeit</strong>Relevante Leistungsseiten werden für passende Suchanfragen sichtbar.</li>
 <li><strong>Qualifiziertere Besucher</strong>Inhalte richten sich an Nutzer mit konkreter Informations-, Vergleichs- oder Kaufabsicht.</li>
 <li><strong>Weniger Anzeigenabhängigkeit</strong>Organische Sichtbarkeit ergänzt oder reduziert bezahlte Reichweite.</li>
 <li><strong>Klare Seitenstruktur</strong>Leistungen und Inhalte sind logisch aufgebaut und leichter verständlich.</li>
 <li><strong>Mehr verwertbare Inhalte</strong>Bestehendes Fachwissen wird gezielt für relevante Suchanfragen aufbereitet.</li>
 <li><strong>Messbare Entwicklung</strong>Rankings, Klicks, Sichtbarkeit und Anfragen können regelmäßig ausgewertet werden.</li>
-</ul>
-</div></section>
+</ul></div></div></div></section><div aria-hidden="true" class="section-divider"></div>
 <section class="section" id="kontakt"><div class="section-inner">
 <div class="kicker">Abschluss</div>
 <h2>Sichtbarkeit verbessern</h2>
 <p class="sub">Prüfen Sie, welche Seiten, Inhalte und technischen Faktoren das größte SEO-Potenzial bieten.</p>
-<p class="text">Die SEO-Analyse zeigt relevante Suchthemen, strukturelle Schwächen und priorisierte Maßnahmen für bessere Auffindbarkeit und qualifiziertere Anfragen.</p>
-<div class="actions"><a class="btn" href="#nv-seo-inline">SEO-Potenzial analysieren</a><a class="btn" href="index.html#leistungen">Leistungen ansehen</a></div>
-</div></section>
+<div class="panel seo-contact-panel seo-content"><p class="text">Die SEO-Analyse zeigt relevante Suchthemen, strukturelle Schwächen und priorisierte Maßnahmen für bessere Auffindbarkeit und qualifiziertere Anfragen.</p><div class="actions"><a class="btn" href="#nv-seo-inline">SEO-Potenzial analysieren</a><a class="btn" href="index.html#leistungen">Leistungen ansehen</a></div></div></div></section><div aria-hidden="true" class="section-divider"></div>
 <section class="section" id="faq"><div class="section-inner">
 <div class="kicker">FAQ</div>
 <h2>Häufige Fragen</h2>
@@ -380,10 +250,10 @@ h3 + h3 { margin-top: 24px; }
 <details class="faq-item"><summary><span>Ist eine laufende Betreuung notwendig?</span></summary><p>Nicht zwingend für jede Website. Eine regelmäßige Auswertung ist jedoch sinnvoll, wenn Inhalte, Wettbewerb oder Suchverhalten sich verändern.</p></details>
 <details class="faq-item"><summary><span>Können SEO und KI-Content kombiniert werden?</span></summary><p>Ja. KI kann bei Recherche und Vorbereitung unterstützen. Inhalte müssen trotzdem fachlich geprüft, klar strukturiert und auf den tatsächlichen Suchbedarf ausgerichtet werden.</p></details>
 </div>
-</div></section>
-<section class="section" aria-label="SEO Toolbox">
-<div id="nv-seo-inline" class="nv-seo-inline">
-  <iframe id="nv-seo-inline-frame" src="https://seo.nurovelle.de/toolbox/embed?inline=1" title="Nurovelle SEO Toolbox"></iframe>
+</div></section><div aria-hidden="true" class="section-divider"></div>
+<section aria-label="SEO Toolbox" class="section">
+<div class="nv-seo-inline" id="nv-seo-inline">
+<iframe id="nv-seo-inline-frame" src="https://seo.nurovelle.de/toolbox/embed?inline=1" title="Nurovelle SEO Toolbox"></iframe>
 </div>
 </section>
 </main>

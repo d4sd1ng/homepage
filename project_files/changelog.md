@@ -1,3 +1,24 @@
+## 2026-12-06 – AP-000.2/3: Historische Branches archivieren und Homepage konsolidieren
+
+Status: geprüft; Main-Integration zur Review vorbereitet
+
+Vier historische Branchreferenzen entsprechend Arbeitsauftrag nach verifizierter
+Sicherung entfernt; exakte Stände über Archivtags erhalten. tools/detail_pages/
+mit allen zehn Dateien separat archiviert, nicht in main übernommen.
+
+Integrationsbranch auf bereinigtes main gebracht; nativer Three-Way-Merge der
+aktuellen 13 CTA-Commits. Sechs Konfliktdateien einzeln aufgelöst. Aktuelle Paket-CTA-Texte
+und vollständige Live-Vertragsnotiz erhalten. Sieben nachgestellte Leerzeichen
+und fehlende CSS-Deklarationstrenner in zwei Branding-Zeilen korrigiert.
+Keine historischen Service-Card- oder Claude-Designs wiederhergestellt.
+
+Formular-/Engagementregression, Browserfunktionen, Consent/Widerruf, lesende
+Runtime-API und isolierte echte PDF-Erzeugung geprüft. Grenzen und Altbefunde
+stehen in AP-000.3-integration.md. Keine neue Produktionsanalyse, kein Lead,
+keine Mail/Notion-Schreiboperation und kein Homepage-Deployment ausgeführt.
+
+Dokumentation: AP-000.2-cleanup.md, AP-000.3-integration.md, AP-000-verification.json.
+
 ## 2026-12-06 – AP-000.1: Projektfremden PCB-Workflow entfernen
 
 Status: geprüft
@@ -3303,3 +3324,223 @@ Status: in Arbeit
 - Download-Texte, Assets, Links, CTA- und Checklist-Logik unveraendert.
 
 Offen: gerenderte Desktop- und Mobile-Pruefung.
+
+## 2026-12-03 - Besuchs- und Engagementmessung vorbereitet
+
+Status: in Arbeit
+
+- `homepage/engagement.js`: neues, noch nicht eingebundenes Messmodul für Aktivzeit, Scrolltiefe, Sektionssichtbarkeit, Leistungs-/Analyse-/Kontakt-/Downloadklicks und die zwei vorhandenen Analyseformulare. Ohne expliziten Start keine Events, keine Netzwerkanfragen und kein Zugriff auf Browserspeicher. Erfolg, Fehler und Übergabe benötigen noch Hooks im vorhandenen Flow.
+- `tools/analytics/compose.yml`: isolierte Umami-/Postgres-Konfiguration mit lokalem Port und standardmäßig deaktivierter öffentlicher Route.
+- `tools/analytics/bootstrap.py`: Einrichtung eines zufälligen Adminpassworts und getrennter Produktions-/Test-Websites ohne Secret-Ausgabe.
+- `tools/analytics/engagement.test.mjs`: sechs bestandene Verhaltenstests, insbesondere Aktivzeit ohne Leerlauf/Tabhintergrund, Formulare ohne falsche Erfolgsmeldung, Abbruchabgrenzung und keine Formulareingaben/Query-Parameter in Klickevents.
+- `tools/analytics/README.md`: tatsächlicher Installationsstand, Eventdefinitionen und noch fehlende Einbindung dokumentiert.
+- VPS `/opt/nurovelle-analytics`: Umami 3.5.1 aus offiziellem Commit `4ec811d74d063710dc8f1785b629e8f02fe2c92b` für `/analytics` gebaut und mit eigener Datenbank gestartet. Beide Container gesund. Standardpasswort ersetzt; Secrets ausschließlich in privaten Dateien auf dem VPS. Ein Testevent in der separaten Testwebsite per SQL nachgewiesen, null Produktions-Events.
+- Öffentliche Freischaltung von der automatischen Freigabeprüfung abgelehnt; `ANALYTICS_PUBLIC=false` blieb unverändert. Entscheidung zum Statistik-Einwilligungsdialog ist angefragt und noch offen.
+- Nicht geändert: vorhandene HTML-Seiten, sichtbare Texte, CSS, IDs, Assetpfade, Formular-, API-, Consent-, Lead-, Notion- und Nurturing-Logik sowie vorbestehende lokale Änderungen. Noch keine Besuchermessung auf der Website aktiv. Desktop, Mobile, Reduced Motion, Browserkonsole und echter Formularflow für diese Integration noch nicht geprüft.
+
+## 2026-12-03 - Besuchs- und Engagementmessung live eingebunden
+
+Status: geprüft
+
+- Nutzerfreigabe für freiwilligen Statistikdialog, Browserkennung und öffentliches passwortgeschütztes Dashboard umgesetzt. Öffentliche Dashboard-Route: `https://nurovelle.de/analytics/login`; Daten-API ohne Anmeldung HTTP 401. Bestehendes Admin-Standardpasswort war vor Veröffentlichung ersetzt. Passwort und Secrets ausschließlich in privaten Dateien auf dem VPS.
+- `homepage/analytics-config.js`: reale Umami-Website-ID, same-origin Collection-Endpunkt, erlaubte Produktionshosts, 180 Tage Gültigkeit. `homepage/analytics-consent.js`: zustimmungsgebundener Transport mit `keepalive` und ohne HTTP-Referer; Seitenpfade ohne Query/Fragment, Herkunft als externe Origin; zufällige Browserkennung und Besuchserkennung nach 30 Minuten; Ablehnen, Widerruf zwischen Tabs und Ablauf. Keine Formulareingaben in Statistikdaten.
+- `homepage/analytics-consent.css`: ausschließlich neue Dialog-/Einstellungsselektoren `.nv-statistics`, `.nv-statistics__actions`, `.nv-statistics__withdraw`, `.nv-statistics-settings`; vorhandene `.golden-button` wiederverwendet. Farben, Fonts und Materialwerte aus den bestehenden Tokens. Keine neuen globalen Overrides, `!important`-Regeln oder Änderungen bestehender Layoutregeln.
+- 34 HTML-Seiten: je ein Stylesheet und drei defer-Script-Includes ergänzt. Exakte Dateiliste in `tools/analytics/README.md`. Keine History-, Preview- oder Stripe-Beispielseiten geändert. Neuer Footer-Button `Statistik-Einstellungen` und Dialogtexte werden ausschließlich vom Consent-Modul erzeugt.
+- `homepage/index.html`: `form_handoff` unmittelbar vor der vorhandenen Navigation nach `analyse.html#analyse-formular`. `homepage/analyse.html`: drei Hooks in `startAnalysis` für Versuch, bestätigte Lead-Speicherung und Fehler. Keine API-Endpunkte, Payloads, Formularfelder, Consent-/Honeypot- oder Lead-Logik durch diese Integration geändert.
+- `homepage/datenschutz.html`, Artikel `#cookies` und Stand; `homepage/cookie-hinweis.html`, Artikel `#tracking`, `#einwilligung` und Stand: tatsächliche freiwillige Statistik, Browserspeicher, Datenumfang, Speicherdauer und Widerruf beschrieben.
+- `tools/analytics/integrate.py`: wiederholbare, auf die Analytics-Einfügungen begrenzte Integration. `tools/analytics/maintenance.py`: Sicherung standardmäßig ohne Löschung; 180-Tage-Bereinigung und sieben Tage Backup-Aufbewahrung nur mit `--apply-retention`. Nach konkreter Wartungsfrage und Nutzeranweisung zur Fortsetzung auf dem VPS täglich um 03:17 Uhr in dessen Zeitzone eingeplant. Erste Ausführung bestanden; private gzip-SQL-Sicherung auf Dekompression, Schema und Dateimodus 0600 geprüft. Andere Crontab-Einträge erhalten.
+- `tools/analytics/README.md` aktualisiert; `tools/analytics/verification-2026-12-03.json` mit tatsächlichen Prüfergebnissen und Modul-Hashes ergänzt.
+- Deployment: vorherige produktive HTML-Dateien unter `/opt/nurovelle-analytics/frontend-backups/20261203T130021Z.tar.gz` gesichert; nur gezielte Analytics-Einfügungen und die vier neuen Module auf den VPS übertragen. Ausschließlich `nurovell_frontend` neu gestartet, weil Next.js zuvor unbekannte neue statische Dateien erst danach ausliefert. Neue JS-/CSS-Dateien anschließend HTTP 200; Homepage, Analyseseite, bestehende API und Dashboard antworten HTTP 200. Öffentliche Collection-API per Testwebsite und SQL-Nachweis geprüft; Testevents nicht in der Produktionswebsite gespeichert.
+- Getestet: sechs Verhaltenstests; Syntax von 47 Inline-Scripts sowie neuen JS-/Python-Modulen; elf lokale Chromium-Prüfungen; zehn Prüfungen des ausgelieferten Produktions-HTMLs mit abgefangenen API-/Statistikrequests. Ablehnung ohne Requests, Wiederkehrer, aktiver Tab/Leerlauf, Scrolltiefe, Formularerfolg versus Fehler, Übergabe/Abbruch, Widerruf zwischen Tabs, Ablauf, Desktop, Mobile 390 x 844, Reduced Motion, keine Test-Formularwerte/Query-/HTTP-Referer-Leaks und keine JavaScript-Seitenfehler. Keine echten Leads erzeugt; Backend-Antworten in Browsertests simuliert. Keine vollständige Wiederherstellung der Sicherung getestet.
+- Erhalten: bestehende Assetpfade, IDs, Inhalte außerhalb der Statistikhinweise, Layouts, Formulare, API-, Notion- und Nurturing-Verarbeitung. Während der Arbeit parallel vorgenommene lokale Formular-/CSS-Änderungen weder überschrieben noch als Analytics-Änderungen deployt. Diese Arbeit wurde nicht committed oder gepusht.
+- Separat offen: Der ältere Live-Analysestand hat bereits keine Absende-Schaltfläche und liest die sessionStorage-Übergabe vom Homepage-Formular nicht ein. Der Erfolgshook wurde deshalb dort mit `requestSubmit()` und simuliertem Backend geprüft. Diese bestehenden Formularprobleme sind nicht Gegenstand der Analytics-Integration; lokale parallele Formularänderungen wurden nicht zusätzlich deployt.
+
+## 2026-12-03 - Defekten Formularübergang und Submit repariert
+
+Status: geprüft
+
+- `homepage/analyse.html`: vorhandener Submit-Button wird innerhalb von `#nurovelle-analysis-form` ermittelt; fehlerhafter Selektor `#nurovelle-analysis-submit` entfällt, vorhandene IDs werden nicht umbenannt. `analysisInFlight` verhindert parallele Starts; Button und Zustand werden im `finally` zurückgesetzt.
+- `prefillFromQuery` liest zusätzlich die vorhandene `nurovelle-analyse-uebergabe` aus sessionStorage, übernimmt vorhandene Felder samt Einwilligung, löst die bestehenden Input-/Change-Listener aus und verbraucht die Übergabe einmalig. URL-Vorbefüllung bleibt erhalten. Erneute Homepage-Anfragen im selben Tab können erneut automatisch starten; die frühere leere URL-Signatur verhindert sie nicht mehr.
+- Zwei Fehlerhinweise ergänzt: `Die gespeicherten Formularangaben konnten nicht übernommen werden. Bitte prüfen Sie Ihre Angaben.` und `Bitte starten Sie die Analyse über die Schaltfläche.`
+- Bestehender Lead-Payload um die bereits im Backend und Datenvertrag vorhandenen Felder `analysis_id`, `result_url`, `industry`, `source: nurovelle_homepage_analysis` vervollständigt. Damit ist der Lead strukturiert mit seinem Bericht verknüpft; die bestehende Nachricht bleibt erhalten.
+- `tools/repair_analysis_form.py`: gezielte, wiederholbare Reparatur für den unterschiedlichen lokalen und produktiven Stand. Im älteren Live-Formular wurde zusätzlich die bereits im lokalen Stand vorhandene Submit-Markierung mit `#analyse-submit`, `.hero-cta`, `.golden-button`, `.golden-text` und Text `Kostenlose Analyse starten` vor dem bestehenden Statusbereich eingefügt. Die übrige Live-Formularstruktur wurde erhalten.
+- `tools/analysis_form.test.mjs`: vier bestandene Regressionstests für lange Übergabetexte/Einwilligung, URL-Vorbefüllung, fehlerhafte gespeicherte Daten und Parallelstartschutz inklusive strukturierter Berichtszuordnung. `tools/analysis_form_verification.json`: acht bestandene Browserprüfungen des reparierten Live-HTMLs mit vollständig simulierten API-Antworten: Homepage-Übergabe, einmaliger Verbrauch, echter Submit-Button, Pflichtfelder, direkte Absendung, wiederholte Übergabe im selben Tab, Mobile, keine JavaScript-Seitenfehler.
+- Gezielt auf dem VPS angewendet; vorherige Live-Analyseseite gesichert unter `/opt/nurovelle-analytics/frontend-backups/20261203T175217Z-analyse-before-form-repair.html`. Keine vollständige Übertragung der parallel geänderten lokalen Formularseite oder CSS-Dateien. Kein Backend-/Worker-Neustart und keine Backend-Konfigurationsänderung.
+- Echte GET-Prüfung: Fragen-API HTTP 200; bestehender gespeicherter Bericht `071b8493-875f-48a6-beab-b70e7e0dae84` über `/api/v1/report/<id>` HTTP 200 mit `success=true`, sieben Befunden und 21 Empfehlungen. Der frühere reine HTTP-200-Test der Ergebnisseite allein war kein Nachweis des Berichtsinhalts.
+- Offen: vollständige Neuanlage von Testanalyse und Test-Lead in Produktion. Automatische Freigabeprüfung hat diese dauerhaften Produktionsdaten ohne ausdrückliche Freigabe abgelehnt; Nutzerfreigabe gesondert angefragt. Test wurde nicht ausgeführt. Es wurden weder Notion-Nachrichten noch E-Mails verschickt. Mit welchem „Analysedokument“ der Nutzer die Auswertung oder das separate CRO-Dokument meint, ist angefragt und noch offen.
+- Nicht geändert: bestehende sichtbare Formulartexte im lokalen Stand, Layouts, CSS, Assetpfade, Formularfelder, Consent-/Honeypot-Prüfung, Score-/Berichtsgenerierung im Backend, Analytics-Einwilligung, Notion- und Newsletter-Konfiguration. Kein Commit oder Push.
+
+## 2026-12-03 - Echte Analyse, Ergebnisanzeige und PDF vollständig geprüft
+
+Status: geprüft
+
+- Nach ausdrücklicher Nutzerfreigabe genau eine markierte Testanalyse `9423f873-4f3b-4ead-9e94-e3c79c4aded5` und Test-Lead `15` in der bestehenden Produktionsdatenbank erzeugt. Öffentliche Fragen-, Start-, Antworten-, Score- und Report-Endpunkte tatsächlich durchlaufen. Test-Lead über dieselbe Backend-Anwendung und Datenbank in einem separaten Prozess mit `NOTION_LEAD_SYNC_ENABLED=false` und `PERSONALIZED_SEQUENCE_ENABLED=false` gespeichert; tatsächliche gespeicherte Analyse-ID, Ergebnislink und `newsletter=false` geprüft. Keine Testnachricht an Notion oder E-Mail versandt. Laufende Produktionskonfiguration bleibt aktiviert.
+- Echte Prüfung deckte weitere Fehler der Ergebnisseite auf: eingebautes `http://localhost:5000/api/v1` plus erneut vorangestelltes `/api/v1` im Report-Client; gespeicherte Report-Response enthielt nicht alle vom Ergebnis-Client benötigten Felder. HTTP 200 allein war kein Nachweis einer funktionierenden Ergebnisanzeige.
+- VPS `/opt/nurovell-potential-analysis/frontend/.env.local`: nur `NEXT_PUBLIC_API_BASE_URL` geleert; Ergebnis-Client verwendet dadurch Same-Origin mit seinen vorhandenen vollständigen API-Pfaden. VPS `compose/docker-compose.vps.yml`: entsprechende öffentliche Frontend-Variable ebenfalls geleert. Allgemeiner API-Client verwendet seinen bestehenden `/api/v1`-Standard. Frontend neu gebaut, da die öffentliche Variable beim Next-Build eingebaut wird. Keine TypeScript-, Layout- oder Inhaltsänderung am Ergebnis-Client.
+- VPS `backend/services/reporting/report_service.py`, `get_report_for_analysis`: vollständigen bestehenden Report-Vertrag schreibfrei aus gespeicherten Analyse-/Antwort-/Score-Daten und vorhandenen Report-Inhalten zusammensetzen. Gespeicherte Zusammenfassung, Befunde, Empfehlungen, Erstellungsdatum und vorhandene ROI-Werte erhalten; Storage-Metadaten bleiben zusätzlich verfügbar. Keine Migration und keine erneute Speicherung beim Abruf. Mit neuer Testanalyse und bestehendem Bericht vom Juni geprüft; Zusammenfassungen und Datensatzanzahl unverändert.
+- VPS `backend/services/reporting/pdf_report_service.py`, PDF-Projektion: ausschließlich interne ROI-Felder `breakdown`, `assumptions`, `metadata`, `calculation_version` aus der an die Vorlage übergebenen Kopie entfernen. Originalbericht und gespeicherte Daten unverändert. Vorhandene PDF-Vorlage, Kennzahlen, Auswertung und Empfehlungen erhalten. Projektion separat auf unveränderte Geschäftswerte und unveränderte Quelldaten geprüft.
+- `tools/prepare_report_runtime_fix.py`: reproduzierbare, gesicherte Vorbereitung der vier gezielten Runtime-Dateiänderungen und des minimalen Backend-Image-Patches. Backups unter `/opt/nurovelle-analytics/runtime-report-fix/backup-*`; ursprüngliche Images als `nurovelle-backend:before-report-read-fix-20261203` und `nurovelle-frontend:before-report-read-fix-20261203` erhalten. Backend-Image nur mit den zwei korrigierten Python-Modulen ergänzt; vorhandenes Frontend mit korrigierter Konfiguration gebaut. Nur Backend und Frontend neu erstellt, Datenbank und Newsletter-Worker nicht neu gestartet.
+- `tools/analysis_runtime_verification.json`: tatsächliche Testnachweise und PDF-Hash. `tools/analytics/README.md` aktualisiert. `output/pdf/analysedokument-test-2026-12-03.pdf`: echtes Test-PDF aus dem Backend, 14 A4-Seiten.
+- Getestet: Ergebnis-Client lädt echten Bericht mit 13 Befunden, 14 Empfehlungen, Unternehmensdaten, sieben Scores und zwei Roadmap-Phasen. Desktop 1440 x 1000, Mobile 390 x 844, Reduced Motion, keine fehlgeschlagenen Requests und keine JavaScript-Seitenfehler. Genau ein GET zur korrekten Same-Origin-Report-API beim Seitenaufruf; keine unbeabsichtigte Reporterzeugung beim Laden. PDF über vorhandenen `PDF erzeugen`-Button tatsächlich erzeugt, Erfolgsmeldung geprüft, alle 14 Seiten gerendert und als Kontaktbogen angesehen. Keine Texte außerhalb der Seiten und keine internen ROI-Debugdaten im PDF. Homepage, Analyseseite, bestehende Health-API und Analytics-Dashboard nach Deployment auf Erreichbarkeit geprüft.
+- Nicht geändert: Score-/Befund-/Empfehlungsregeln, bestehende Ergebnis- und PDF-Vorlage, übrige Website-Texte und Layouts, Analytics-Einwilligung, Datenbankschema sowie Produktions-Notion-/Newsletter-Konfiguration. Kein Commit oder Push durch diese Arbeit.
+
+## 2026-12-05 - Formularfelder einspaltig und gleichmäßig dimensioniert
+
+Status: geprüft
+
+- `homepage/analyse.html`, bestehender Inline-CSS-Formularbereich: `.form-grid` einspaltig; Eingaben und Auswahllisten volle gemeinsame Breite und 48 px Höhe; Textarea volle Breite, 160 px Höhe und vertikal vergrößerbar. Fehlende Styles für bestehende `.form-section`, `.form-field__label`, `.form-field__hint` und `.form-field__error` auf das Analyseformular begrenzt ergänzt. Doppelte vorhandene Formularregeln innerhalb dieses Bereichs zusammengeführt.
+- HTML, Texte, IDs, Formularfelder, Validierung, Submit-, Übergabe-, Consent-, Honeypot-, Analytics- und Backend-Logik unverändert; Logo und übrige CRO-Optimierungen nicht geändert.
+- Geprüft: Desktop 1440 x 1100 und Mobil 390 x 844 mit Reduced Motion; neun Felder untereinander ohne Überschneidungen, gleiche Breiten und erwartete Höhen; keine JavaScript-Seitenfehler. Vier bestehende Formular-Regressionstests bestanden; Diff ohne Whitespacefehler. Kein neuer Produktions-Lead angelegt. Lokal umgesetzt, nicht deployt.
+
+## 2026-12-05 - Desktopformular zweispaltig
+
+Status: geprüft
+
+- `homepage/analyse.html`: `.form-grid` auf Desktop mit zwei gleich breiten Spalten; `.form-field--textarea` über beide Spalten. Vorhandener Mobil-Breakpoint bis 900 px behält eine Spalte. Einheitliche Feldhöhe 48 px und Textarea-Höhe 160 px erhalten.
+- Texte, HTML-Felder, IDs, Formular-/Validierungs-/Consent-/Honeypot-/Analytics-Logik, Logo und übrige CRO-Optimierungen unverändert.
+- Desktop 1440 x 1100 und Mobil 390 x 844 mit Reduced Motion geprüft: Spaltenpositionen, volle Textarea-Breite, Feldgrößen und keine JavaScript-Seitenfehler. Lokal umgesetzt, nicht deployt.
+
+## 2026-12-05 - Freigegebenes Formular live veröffentlicht
+
+Status: geprüft
+
+- Nach ausdrücklicher Freigabe den Formularblock und seinen CSS-Bereich gezielt in die bestehende Live-Analyseseite übertragen; zugehörige vorhandene `form-validation.js` eingebunden. Sämtliche zuvor vorhandenen Inline-Scripts exakt erhalten. Keine vollständige Übertragung der übrigen lokalen Seite.
+- Live-Dateien vorher unter `/opt/nurovelle-analytics/frontend-backups/20261205T094042Z-approved-form-layout` gesichert. Nur `nurovell_frontend` für die neue statische Datei neu gestartet; Backend, Datenbank und Newsletter-Worker unverändert.
+- Öffentlich ausgeliefertes HTML und Validierungsdatei bytegenau mit den Deployment-Dateien abgeglichen; beide HTTP 200 unter dem bestehenden `/homepage/`-Pfad. Keine Formularanfrage abgesendet.
+
+## 2026-12-05 - Nurovelle-Stil für Umfragen und linke Büropaket-Karte
+
+Status: geprüft
+
+- `homepage/paket-buero.html`: ausschließlich die linke Karte „Was ist das Büropaket?“ mit `.panel--green` auf die bestehende grüne Card-Fläche `#112A20` umgestellt; Goldrahmen, Geometrie und Text erhalten.
+- `homepage/index.html`: Buttons `#exit-submit`, `#pp-submit` und `#pp-feedback-trigger` mit den vorhandenen `.hero-cta`, `.golden-button`, `.golden-text` ausgezeichnet; IDs und sichtbare Texte erhalten.
+- `homepage/survey.css`: beide `.modal-content`-Flächen im bestehenden grünen Nurovelle-Card-Material mit Goldrahmen; Überschriften in Exo 2 mit vorhandenem Goldverlauf, Texte und Felder in Inter; Buttons übernehmen bestehendes CTA-Material mit dazugehörigen Hover-/Active-Zuständen. Styles auf die vorhandenen Umfrage-IDs begrenzt, Reduced Motion berücksichtigt, mobile Breite und Höhe begrenzt.
+- Geprüft: Browser bei 1440, 1920 und 390 px Breite mit Reduced Motion; Dialoge innerhalb der Fensterbreite, CTA-Höhen 44/48 px, Öffnen und Schließen beider Umfragen, keine JavaScript-Seitenfehler. Vorhandene Scripts in beiden HTML-Dateien bytegleich erhalten; keine neuen APIs oder Datenübertragungen. Screenshots unter `/tmp/nurovelle-pr-review/neu-*` erstellt.
+- Nicht geändert: Umfragefragen, Texte, Umfrageverarbeitung, Analyseformular, Logo, rechte Büropaket-Karte, übrige Paket-/CRO-Inhalte und PR #125. Lokale Vorschau, noch nicht committed, gepusht oder deployt.
+
+## 2026-12-05 - Gleiche Größe beider Umfragefenster
+
+Status: geprüft
+
+- `homepage/survey.css`: beide `.modal-content`-Flächen als Flex-Spalte mit gleicher Mindesthöhe 340 px; auf niedrigen Fenstern durch die verfügbare Höhe begrenzt. Gleiche Textfelder und untere CTA-Position durch automatischen oberen Textfeldabstand erhalten.
+- Screenshots bei 1440/1920 px: beide Fenster 440 x 340 px; bei 390 px: beide 342 x 340 px. Öffnen/Schließen, CTA-Höhen und keine JavaScript-Seitenfehler erneut geprüft. Texte, IDs, Verarbeitung und übrige Komponenten unverändert. Noch nicht gepusht oder deployt.
+
+## 2026-12-05 - Freigegebene Umfragefenster und grüne Karte deployt
+
+Status: geprüft
+
+- Vorherige Live-Dateien unter `/opt/nurovelle-analytics/frontend-backups/20261205T100254Z-approved-survey-card-style` gesichert. Umfragen aus dem freigegebenen lokalen Stand mit Stylesheet gezielt in die bisher umfragefreie Live-Homepage eingebunden. Sämtliche vorhandenen Live-Scripts unverändert erhalten; ausschließlich die bestehende PR-Umfragelogik ergänzt.
+- Auf der Live-Büropaketseite ausschließlich linke Karte „Was ist das Büropaket?“ grün gesetzt. Keine vollständige Übertragung der übrigen lokalen HTML-Seiten und keine Änderung am Analyseformular.
+- `homepage/survey.css`: vorhandene CTA-Maße und Fokusrahmen für die drei Umfragebuttons explizit auf die Umfrage-IDs begrenzt, damit die Darstellung unabhängig von bisher nicht deployten allgemeinen CTA-Änderungen aus PR #126 gleich bleibt. Kein neuer Buttonstil.
+- Nur `nurovell_frontend` für die neue statische CSS-Datei neu gestartet. CSS öffentlich HTTP 200 und bytegenau mit lokaler Datei verglichen. Backend, Datenbank und Newsletter-Worker unverändert. PR #125 nicht geändert.
+- Live-Browserprüfung: 1440/1920/390 px, Reduced Motion, identische Größen beider Fenster (440 x 340 bzw. 342 x 340 px), CTA 44/48 px, grüne Karte, keine JavaScript-Seitenfehler. Vor der Interaktionsprüfung Statistik abgelehnt; keine Umfrageantworten abgesendet. Bestehende vier Formular-Regressionstests erneut bestanden.
+
+## 2026-12-05 - Hero-CTAs auf Desktop nebeneinander
+
+Status: geprüft
+
+- `homepage/index.html`: `.hero-actions` verwendet ab 901 px Breite eine nicht umbrechende Reihe in Inhaltsbreite. Bestehende CTA-Texte, Größen, Materialien, Ziele und Mobilregeln erhalten; nur die Desktop-Anordnung geändert.
+- Browserprüfung bei 901, 1024, 1440 und 1920 px: beide Buttons auf gleicher Höhe, ohne Überschneidung und innerhalb der Fensterbreite. Mobil 390 px unverändert; Reduced Motion und keine JavaScript-Seitenfehler geprüft.
+- Nutzerfreigabe für PR #50 erhalten; PR #126 weiterhin nicht freigegeben. Keine PRs gemergt, keine Änderung gepusht oder deployt.
+
+## 2026-12-05 - Feedback-CTA direkt unter dem Paketvergleich
+
+Status: geprüft
+
+- `homepage/index.html`: vorhandenen `#pp-feedback-trigger` direkt nach `.nv-pack__comparison` und vor `.nv-pack__note` in den Inhaltsfluss verschoben. Vorhandene `.hero-cta`-/`.golden-button`-/`.golden-text`-Struktur, Buttontext, ID und Umfrage-Handler erhalten.
+- `homepage/survey.css`: feste Position unten rechts entfernt; Button steht mit 24 px Abstand unter der Tabelle. Kompakte Sonder-Mindestbreite entfernt; bestehende allgemeine CTA-Breite gilt.
+- Browserprüfung bei 1440, 1920 und 390 px: Button unter der Tabelle und innerhalb der Fensterbreite, Feedbackfenster öffnet; Reduced Motion, keine JavaScript-Seitenfehler. Tabelleninhalt, Texte, übrige Komponenten und Umfragelogik unverändert. Lokal, noch nicht gepusht oder deployt.
+
+## 2026-12-05 - Finale Wordmark und finales Logo eingebunden
+
+Status: geprüft
+
+- 35 produktive HTML-/CSS-Dateien unter `homepage/`: bisherige Verweise auf `Nurovelle_schrift_gold.png` und `nurovelle_logo_gold.png` durch die vorhandenen finalen Dateien `assets/hero/Wordmark_final.png` und `assets/hero/nurovelle_logo_transparent_final.webp` ersetzt. Relative Unterseitenpfade erhalten; Header, bestehende Masken und Logo-Wasserzeichen berücksichtigt. Dateiliste des Prüflaufs: `/tmp/nurovelle-logo-changes.json`.
+- `homepage/shared-header-footer.css`: Wordmark-Seitenverhältnis auf die tatsächlichen 2048/682 korrigiert. Intrinsische Bildattribute betroffener HTML-Images auf die Maße der finalen Dateien gesetzt. Header-Höhen, bestehende Bildcontainer, Navigation, Tagline und vorhandene Effekte erhalten. Keine Bilddateien bearbeitet oder alte Assets gelöscht.
+- 34 produktive Seiten im Browser auf erfolgreiche finale Asset-Requests und geladene Headerbilder geprüft; Header bei 1440, 1920 und 390 px ohne Logo-Überlauf aufgenommen. Alle vorhandenen Inline-Scripts unverändert. Diff ohne Whitespacefehler.
+- Nicht geändert: unbenutztes HTML-Beispiel `nurovelle_logo_crop.png` innerhalb der Animationsreferenz `nurovelle-animations.css`, historische Projektvorgaben, Formular- und Umfragelogik sowie übrige Inhalte. Lokaler Stand, noch nicht committed, gepusht oder deployt.
+
+## 2026-12-05 - Tagline auf allen produktiven Seiten auch mobil sichtbar
+
+Status: geprüft
+
+- `homepage/shared-header-footer.css`, `homepage/nurovelle.css`, `homepage/detail_chatbots.html` und `homepage/detail_datenabgleich.html`: vorhandene mobile Ausblendregeln für `.logo-tagline` entfernt.
+- Neun Branchenseiten unter `homepage/detailseiten/branchen/`: vorhandene Wordmark mit `.logo-text` umschlossen und den bestehenden Text „Building intelligent systems“ in `.logo-tagline` ergänzt, da die Tagline dort bisher fehlte. Wordmark, Linkziele und übrige Inhalte erhalten.
+- 34 produktive Header enthalten genau eine Tagline; im Browser auf allen 34 Seiten bei 390 px sichtbar und innerhalb der Fensterbreite geprüft. Desktop- und Mobil-Header der Analyseseite aufgenommen. Keine neuen Schriften, Farben, Funktionen oder Bildbearbeitung. Lokaler Stand, noch nicht gepusht oder deployt.
+
+## 2026-12-05 - Wortmarke vergrößert und Logo proportional verkleinert
+
+Status: geprüft
+
+- Bestehende Header-Regeln in `homepage/shared-header-footer.css`, `homepage/nurovelle.css`, `homepage/nurovelle-mobil.css`, den drei Paketseiten, `homepage/potenzialanalyse-deep.html`, `homepage/detail_chatbots.html` und `homepage/detail_datenabgleich.html` angepasst: Wortmarkenfläche auf Desktop 220 x 38 px, mobil 32 px hoch und bis 180 px breit; Logo 20 x 26 px, mittig statt um 4 px versetzt.
+- Wortmarke per `cover` proportional dargestellt, sodass transparente vertikale Bildränder nicht mehr die sichtbare Schrift verkleinern. Vorhandene Bilddateien unverändert; verschachtelte Wordmark-Images und deren Masken entsprechend angepasst.
+- Abweichende Tagline-Sperrung und Großbuchstaben-Transformation in den bisherigen Seitenregeln an den vorhandenen gemeinsamen Tagline-Stil angeglichen. Text, Schriftgröße, Sichtbarkeit und Funktionen erhalten.
+- Tagline auf allen 34 produktiven Seiten mobil sichtbar geprüft; zusätzlich fünf Seitentypen bei 320, 390, 1440 und 1920 px auf Wortmarke/Tagline-Proportionen, Headerhöhe, Überschneidungen und vollständig sichtbaren Header-CTA geprüft. Desktop- und Mobilvorschau aktualisiert. Nicht gepusht oder deployt.
+
+## 2026-12-05 - Logo und Wortmarke mit Tagline gleich hoch
+
+Status: geprüft
+
+- Bestehende Header-Regeln verwenden gemeinsame komponentenbezogene Größenwerte: Logo und `.logo-text` sind auf Desktop jeweils 40 px, mobil jeweils 34 px und bei maximal 360 px jeweils 26 px hoch. Wortmarke und Tagline teilen sich die Texthöhe; Wortmarkenbreite auf Desktop 180 px und mobil bis 150 px begrenzt. Tagline bleibt untergeordnet und sichtbar.
+- Änderungen in den zuvor betroffenen neun Header-Quelldateien; Seiten mit eigenständigen Header-Regeln erhalten dieselben Werte. Transparente Wordmark-Ränder nur über CSS ausgeglichen, Bilddateien unverändert.
+- Fünf Seitentypen bei 320, 390, 1440 und 1920 px geprüft: Höhe von Logo und Textblock jeweils gemessen identisch; keine Überschneidung zwischen Marke und CTA, CTA vollständig innerhalb des Viewports. Vorschauen unter `/tmp/nurovelle-pr-review/ausgewogener-header-*.png`. Noch nicht gepusht oder deployt.
+
+## 2026-12-05 - Freigegebenes finales Branding live veröffentlicht
+
+Status: geprüft
+
+- Nach Nutzerfreigabe Logo, Wortmarke und überall sichtbare Tagline gezielt auf den bestehenden Live-Stand übertragen, einschließlich aller Rechtstext- und Branchenseiten. Abweichende Live-Header-Regeln berücksichtigt; keine vollständige Übertragung übriger lokaler HTML-Seiten.
+- 36 HTML-/CSS-Dateien und die zwei unveränderten verwendeten Assets (`Wordmark_final.png`, `nurovelle_logo_transparent_final.webp`) ausgerollt. Vorherigen Stand unter `/opt/nurovelle-analytics/frontend-backups/20261205T171931Z-approved-final-branding` gesichert. Vorher-/Nachher-Hashes geprüft; 38 ausgerollte Dateien stimmen exakt mit dem geprüften Deployment-Kandidaten überein. Alle bestehenden Inline-Scripts erhalten.
+- Deployment-Kandidat: Tagline auf allen 34 produktiven Seiten mobil sichtbar; fünf Seitentypen bei 320/390/1440/1920 px mit gleichen Logo-/Textblockhöhen und ohne Kollisionen geprüft. Nur Frontendcontainer für neue statische Assets neu gestartet; Backend, Datenbank und Newsletter-Worker unverändert.
+- Die noch nicht freigegebene Desktop-Hero-CTA-Korrektur und die lokale Feedback-CTA-Verschiebung wurden nicht mit deployt; Vergleichstabelle nicht ergänzt. Unabhängige lokale Assets und Löschungen unberührt.
+- Live-Browserprüfung bestanden: Haupt-/Analyseseite, Impressum, Datenschutz, AGB, Cookie- und Analyse-Rechtshinweise sowie Branchenseite auf Mobil; Analyse, Impressum, Datenschutz und Deep-Analyse auf Desktop. Gemeinsame Höhe 34/40 px (Branchenseiten-Rundung unter 0,5 px), Tagline sichtbar, kein Marken-/CTA-Überlauf. Beide finalen Assets öffentlich HTTP 200.
+
+## 2026-12-05 - Vergleich und CTA-Anpassungen freigegeben und live
+
+Status: geprüft
+
+- Nach ausdrücklicher Deployment-Freigabe Vergleichstabelle aus PR #124 in die bestehende Live-Paketsektion übernommen; vorhandenen goldenen Feedback-CTA darunter in den Inhaltsfluss verschoben. Hero-CTAs ab 901 px nebeneinander; bestehende Haupt-/Neben-CTA-Gewichtung aus PR #126 gezielt auf `.hero-actions` angewendet. Übrige Live-CTAs und sämtliche Inline-Scripts erhalten.
+- `homepage/index.html`, `homepage/survey.css`: lokale CTA-Korrekturen abgeschlossen. Live-Dateien vorher unter `/opt/nurovelle-analytics/frontend-backups/20261205T183932Z-approved-comparison-cta` gesichert und atomar aktualisiert; keine Container-Neustarts.
+- Öffentliches HTML HTTP 200; Browserprüfungen bei 1440/1920/390 px: Vergleich sichtbar, Feedback darunter und funktionsfähig, Desktop-Hero-CTAs auf gleicher Höhe, keine JavaScript-Seitenfehler. Statistik vor Interaktion abgelehnt; keine Umfrageantworten abgesendet. Vier bestehende Formular-Regressionstests bestanden.
+
+## 2026-12-05 - SEO-Detailseite im vorhandenen Detailseiten-System gegliedert
+
+Status: geprüft
+
+- `homepage/detail_seo.html`: leeren Hero-Bildbereich durch die vorhandenen, unveränderten `assets/detail_pages_grafics/seo_detail_page.webp`/`.png` ersetzt; Abschnittsraster an die Analyseseite angeglichen. Definition in bestehender Grün-/Gold-Card-Optik, Ausgangslage und Anwendung als zweispaltige Text-/Listenbereiche, Leistungsumfang in zwei gleich breiten Cards, zehn vorhandene Schritte mit gerahmten Modul-Icons, zehn vollständig sichtbare Themenblöcke mit Text links und Listen rechts, Nutzen und Abschluss-CTA klar gegliedert. Auf Mobil einspaltig. Zehn vorhandene Sektionsübergänge mit je einem Divider; veralteten Hero-Eckenlinien-Piloten gemäß aktuellem Styleguide entfernt.
+- `homepage/detail-seo.css`: neue ausschließlich auf `.page-seo` begrenzte Inhaltsstyles statt der bisherigen seiteneigenen Layoutregeln; 1560-px-Außenraster und maximal 1300-px-Inhaltsbreite, bestehende Farben/Schriften/CTA-Materialien, Modulrahmen 54 px mit 41-px-Icon und 83-px-Texteinzug. Keine globalen Stylesheets geändert.
+- Geprüft: normalisierter sichtbarer Hauptinhalt vollständig identisch (1303 Wörter), sämtliche vorhandenen IDs, Linkziele und Scripts erhalten; zehn Schritte, zehn Themen, acht FAQ und zehn Divider. Browser bei 1440/1920/900/390/320 px, Reduced Motion, korrektes Zwei-/Einspaltenraster, Hero-Seitenverhältnis erhalten, kein horizontaler Seitenüberlauf, keine JavaScript-Seitenfehler und keine fehlgeschlagenen lokalen Asset-Requests. FAQ-Öffnen/Schließen und SEO-Check-Anker geprüft. Bestehende origin-/source-validierte Toolbox-Höhenkommunikation mit simuliertem iframe bei 640 px geprüft; echtes Embed zusätzlich ausschließlich lesend HTTP 200. Keine SEO-Analyse oder Formularanfrage abgesendet.
+- Nicht geändert: bestehende Seitentexte, Meta-/Canonical-/strukturierte Daten, Header/Logo, Footer, Newsletterformular, Analytics-/Consent-Module, Toolbox-URL, vorhandene Scripts/API-Verbindungen und andere Seiten. Keine Bilder bearbeitet oder generiert. SEO-Seite noch nicht committed, gepusht oder deployt; lokale Desktop-/Mobilvorschauen unter `/tmp/nurovelle-pr-review/seo-*`.
+
+## 2026-12-06 - SEO-Bild-/Textsektionen am Analyse-Muster ausgerichtet
+
+Status: geprüft
+
+- Nach Nutzerkorrektur `homepage/detail_seo.html`: Ausgangslage als `.media-split--text-left` mit Text links und vorhandenem `assets/Fotos/seo_1.jpg` rechts; Nutzen als `.media-split--visual-left` mit vorhandenem `assets/Fotos/seo_2.jpg` links und vollständigem Text samt einspaltiger Nutzenliste rechts. Vorhandene Bilddateien unverändert verwendet. Hero-Grafik und übrige Originalinhalte erhalten.
+- `homepage/detail-seo.css`: vorhandene `.media-split`, `.media-copy` und `.section-photo`-Struktur der Analyseseite übernommen; 1300-px-Inhaltsraster, 544-px-Bildspalte und 56-px-Abstand auf breiten Desktopansichten, flexible Spalten bei schmalerem Desktop. Mobil Bilder oberhalb des Textes. Bestehende grüne `assets/Bulletpoint.png` in der Nutzenliste wie auf der Analyseseite verwendet.
+- Lokale und produktive Roadmap ausschließlich lesend als Referenz geprüft; Bildanordnung aus der vorhandenen Analyseseite übernommen. Keine Änderung an Analyse oder Roadmap.
+- Browserprüfung bei 1440/1920/900/390/320 px: Fotos nach Lazy-Loading erfolgreich geladen, Desktop-Seitenpositionen und 544-px-Breite geprüft, mobil Bilder vor dem Text, Nutzenliste einspaltig, kein horizontaler Seitenüberlauf, keine JavaScript-Seitenfehler oder fehlenden lokalen Assets. Sämtliche 1303 Originalwörter, vorhandenen IDs und Scripts unverändert. Kein Commit, Push oder Deployment der SEO-Seite.
+
+## 2026-12-06 - Ausführliche SEO-Themen aufklappbar
+
+Status: geprüft
+
+- Nach ausdrücklicher Nutzerfreigabe zehn ausführliche Themenblöcke in `homepage/detail_seo.html` als native `details.seo-topic` mit `summary` und unveränderten H3-Überschriften umgesetzt. Inhalte liegen vollständig im HTML in `.seo-topic__body`; keine Texte entfernt oder nachgeladen. Über den gemeinsamen Namen `seo-topics` ist jeweils ein Thema geöffnet. Die bestehenden acht FAQ bleiben separat und unverändert.
+- `homepage/detail-seo.css`: geschlossenes Themenraster in zwei Desktopspalten und einer Mobilspalte, Aufklappflächen mit den vorhandenen Gold-/FAQ-Materialien, Fokusrahmen, Plus-/Minus-Zuständen und dunkler Inhaltspanel-Fläche. Bild-/Textsektionen bleiben im Analyse-Muster erhalten. Keine JavaScript-Änderung.
+- Geprüft bei 1440/1920/900/390/320 px mit Reduced Motion: initial zehn geschlossene Themen, Öffnen per Enter, Schließen per Leertaste, automatische Einzelöffnung, sichtbarer vollständiger Inhalt, unveränderte FAQ-Umschaltung, kein horizontaler Seitenüberlauf, keine JavaScript-Seitenfehler oder fehlenden lokalen Assets. Alle 1303 Originalwörter, vorhandenen IDs, Scripts und zehn H3-Thementitel erhalten. Desktop-/Mobilvorschauen unter `/tmp/nurovelle-pr-review/seo-accordion-*`. Lokal, noch nicht committed, gepusht oder deployt.
+
+## 2026-12-06 - SEO-Aufklappflächen in Gunmetal-Grau
+
+Status: geprüft
+
+- `homepage/detail-seo.css`: ausschließlich die zehn SEO-Themenköpfe von vollflächigem Gold auf das vorhandene Gunmetal `#252B2C` umgestellt. Helle Beschriftung, kein goldener Textschatten oder Material-Innenglanz; dünner bestehender Goldrahmen, Plus-/Minus-Symbol und Tastaturfokus bleiben dezente Akzente. Hover behält die graue Fläche.
+- Inhalte, Maße, Details-/Tastaturbedienung, Bilder, FAQ, Scripts und sonstige CTAs unverändert. Desktop 1440 px und Mobil 390 px erneut im Browser geprüft; Öffnen/Schließen, Einzelöffnung, FAQ und keine JavaScript-Seitenfehler oder fehlenden lokalen Assets. Aktualisierte Screenshots unter `/tmp/nurovelle-pr-review/seo-accordion-grau-*`. Noch nicht gepusht oder deployt.
+
+## 2026-12-06 - Freigegebene SEO-Detailseite live veröffentlicht
+
+Status: geprüft
+
+- Nach ausdrücklicher Deployment-Freigabe Hauptinhalt und seiteneigene Layoutregeln der Live-SEO-Seite gezielt aktualisiert; bestehende Live-Metadaten, Header/Footer und vorhandene Scripts erhalten. Ausgerollt: `detail_seo.html`, `detail-seo.css`, vorhandene SEO-Hero-PNG/WebP-Dateien und `assets/Fotos/seo_1.jpg`/`seo_2.jpg`. Neue WebP-Referenz und CSS im Repository aufgenommen.
+- Deployment-Prüfung stellte fest, dass in der produktiven Homepage die vier bereits versionierten Statistik-/Einwilligungsdateien fehlten und die SEO-Seite deren Einbindungen nicht enthielt. Analytics-Container und Datenbank liefen weiterhin gesund. Vor einem SEO-Dateiaustausch gestoppt; anschließend die vorhandenen, ursprünglich freigegebenen `analytics-config.js`, `engagement.js`, `analytics-consent.js` und `analytics-consent.css` unverändert wiederhergestellt und wie im lokalen SEO-Stand eingebunden. Keine Analytics-Konfiguration oder Datenbank geändert.
+- Vorherige Dateien unter `/opt/nurovelle-analytics/frontend-backups/20261206T191913Z-approved-seo-page` gesichert. Zehn ausgelieferte Dateien per Hash gegen den Deployment-Kandidaten geprüft; nur Frontendcontainer für neue statische Dateien neu gestartet. Während der Vorprüfung gab es einen zusätzlichen Frontend-Neustart nach dem verhinderten Dateiaustausch; Backend, Datenbank und Newsletter-Worker blieben unverändert.
+- Live-Browserprüfung bei 1440/1920/390 px: HTTP 200, zehn initial geschlossene graue Themen, Enter-/Leertastenbedienung und Einzelöffnung, beide Fotos geladen, FAQ-Umschaltung, SEO-Check-Anker und bestehende Toolbox-Höhenkommunikation mit simuliertem iframe (640 px); kein Seitenüberlauf, keine JavaScript-Seitenfehler und keine fehlenden Frontend-Dateien. Nach Ablehnung keine Requests an `/analytics/api/send`. Keine echte SEO-Analyse, Lead-Anfrage oder Umfrageantwort abgesendet. Ausführliche lokale Vorprüfungen einschließlich 320/900 px stehen in den vorigen Einträgen.
