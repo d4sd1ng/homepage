@@ -3553,3 +3553,11 @@ Status: geprüft
 - Neu: `project_files/audit/AP-007-ist-soll.md` und `AP-007-evidence.json`: Abgleich aller 19 Unterpunkte mit dem konsolidierten Stand, konkrete Vorschläge je Seite, Demo-/Assetinventar, Quellenkonflikt zwischen Fallbeispielen und modellhafter PDF sowie tatsächliche Paket-CTA-/Vertragsbefunde.
 - Nicht geändert: Website-Dateien, sichtbare Texte, Branding, Layout, Assets, Preise, Formulare, Consent, Analytics und Backend-/PDF-Logik. Keine produktiven Testdaten erzeugt.
 - Geprüft: HTML-Quellbestand bei `ecf46407`, 13-seitige Case Study und lesender Toolbox-Abgleich. Umsetzungsfreigabe offen; kein Seitenumbau oder Deployment durch diesen Dokumentationsschritt.
+
+
+## 2026-12-07 – AP-007 erforderliche PDF-Änderung vermerkt
+
+Status: geprüft
+
+- `project_files/audit/AP-007-ist-soll.md`: ausdrückliche Nutzeranweisung aufgenommen, dass die Case-Study-PDF geändert werden muss; Umfang der PDF-Neufassung und zugehörige Textfreigaben bleiben offen.
+- PDF, Website und bestehende Preis-/Vertragsangaben nicht geändert.

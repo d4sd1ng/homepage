@@ -11,6 +11,12 @@ Status: geprüft (Quellbestand und Vorschläge); offen (Umsetzungsfreigabe).
 - Vorhandene private Dateien und lokale Asset-Löschungen sind nicht Inhalt dieses Auftrags und werden nicht committed.
 - Quelltextbefunde belegen vorhandene Aussagen und Einbindungen, keine tatsächlichen Kundenergebnisse oder produktiven Fähigkeiten der beworbenen Systeme. Fehlende Nachweise bleiben ausdrücklich offen.
 
+## Aktuelle Nutzeranweisung vom 07.12.2026
+
+**Die Case-Study-PDF muss geändert werden.** Betroffen: `homepage/assets/downloads/CASE_STUDY_KI_AUTOMATISIERUNG_NUROVELLE_FINAL.pdf`. Diese Aufgabe ist offen. Der Nutzer hat ausdrücklich verlangt, den Änderungsbedarf zu vermerken; die PDF wird in diesem Arbeitsschritt nicht bearbeitet. Welche Aussagen, Szenariokennzeichnungen und Zahlen geändert werden sollen, ist noch festzulegen. Ein Entfernen des Modellhinweises allein würde reale Kundenergebnisse nicht belegen. Die aktuelle PDF wird nicht als endgültig richtige Grundlage für automatische Textkorrekturen behandelt.
+
+Der unten dokumentierte Widerspruch bleibt ein Befund. Die vorgeschlagenen HTML-Korrekturen sind nicht ausgeführt und müssen zusammen mit der PDF-Neufassung entschieden werden.
+
 ## Zuerst entscheiden: drei konkrete Konflikte
 
 | Priorität | Verifizierter Befund | Konkreter Vorschlag zur Freigabe |
