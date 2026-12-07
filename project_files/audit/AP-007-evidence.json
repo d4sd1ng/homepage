@@ -5356,5 +5356,13 @@
     "local_commit": "1be7e04e136e4a25a9b1d950f888338a1a06a260",
     "public_availability_verified": false
   },
-  "production_files_changed": []
+  "production_files_changed": [],
+  "user_supplied_roadmap_example": {
+    "path": "project_files/audit/AP-007-roadmap-fallbeispiel.md",
+    "sha256": "4f058882f355feb770cff87e1876175ac3ee897baa2541ba5790f76603f6b209",
+    "received": "2026-12-07",
+    "verbatim_copy_verified": true,
+    "public_html_changed": false,
+    "customer_measurement_verified": false
+  }
 }

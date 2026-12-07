@@ -3561,3 +3561,11 @@ Status: geprüft
 
 - `project_files/audit/AP-007-ist-soll.md`: ausdrückliche Nutzeranweisung aufgenommen, dass die Case-Study-PDF geändert werden muss; Umfang der PDF-Neufassung und zugehörige Textfreigaben bleiben offen.
 - PDF, Website und bestehende Preis-/Vertragsangaben nicht geändert.
+
+
+## 2026-12-07 – Geliefertes Roadmap-Fallbeispiel dokumentiert
+
+Status: geprüft
+
+- Nutzertext unverändert in `project_files/audit/AP-007-roadmap-fallbeispiel.md` übernommen und bytegenau verglichen. Ist-Soll-Bericht und Evidenz um den vorhandenen Text, Kennzeichnungs-/Messzeitraumfragen und noch nicht erreichte Zielwerte ergänzt.
+- Öffentliche Roadmap-Seite, Case-Study-PDF, Preise und Vertragsbedingungen nicht geändert.

@@ -80,6 +80,23 @@ Datei: `homepage/detail_roadmap.html`; erste Hero-/Definitionssektionen ohne ID 
 
 **Vorschlag:** Ein freigegebenes Roadmap-Artefakt nach `#module` zeigen, mit Ausgangslage, Priorität, Voraussetzung, Verantwortlichkeit, Freigabe und nächstem Umsetzungsschritt. Optional anonymisiert; ohne Veröffentlichungserlaubnis nicht verwenden. Abgrenzung anhand vorhandener Leistungen: kostenlose Analyse ordnet ein; Deep-Analyse untersucht mehrere Prozesse mit Architektur/ROI; Roadmap strukturiert die Umsetzung. Exakte Schnittmenge der Angebote bestätigen lassen. Bild `ki_roadmap_detail_page.png` ist ein Hero-Visual, kein Beleg für einen tatsächlich ausgelieferten Kundenfahrplan.
 
+### Vom Nutzer am 07.12.2026 nachgeliefertes Roadmap-Fallbeispiel
+
+Der vollständige Wortlaut liegt unverändert in [AP-007-roadmap-fallbeispiel.md](AP-007-roadmap-fallbeispiel.md). Damit ist der zuvor fehlende Beispieltext vorhanden. Er wurde noch nicht in `homepage/detail_roadmap.html` eingebaut.
+
+Der Text liefert Ausgangslage, vier Umsetzungsphasen, Abhängigkeiten über Artikelstamm/Rollen/Prüfobjekte, Modulstatus, Kosten und eine Ergebnisübersicht. Die Einordnung als reine Beschreibung ohne Beispieltext ist damit für den geplanten Seitenstand überholt; der aktuelle öffentliche HTML-Stand bleibt unverändert.
+
+Vor Veröffentlichung zu entscheiden beziehungsweise zu präzisieren, ohne den gelieferten Wortlaut still umzuschreiben:
+
+- Der Schluss nennt die Werte ausdrücklich beispielhaft. Andere Absätze sprechen zugleich von tatsächlicher vierwöchiger Erhebung und anschließenden Messungen. Bis zur Klärung nicht als nachgewiesene Kundenreferenz oder tatsächlich erhobene Betriebskennzahl ausgeben. Als klar gekennzeichnetes Beispiel verwenden oder Mess-/Kundenfreigabe nachreichen.
+- Das Ziel „≤ 3 h/Woche“ wird mit 3,1 h/Woche nicht erreicht; das Ziel „unter 5 %“ wird mit 5 % ebenfalls nicht erreicht. Die relativen Verbesserungen können daneben korrekt sein, ersetzen aber keine Zielerreichung.
+- Zwei verpasste Fristen in einem Vorjahr sind nicht unmittelbar mit null Vorfällen nach acht/zwölf Wochen vergleichbar. „−100 %“ benötigt einen vergleichbaren Zeitraum oder muss als Beispielannahme kenntlich bleiben.
+- „rechtssicher“ und „DSGVO-konform“ sind keine durch diesen Text technisch nachgewiesenen Garantien. Offene Mängel als Kontrollregel zeigen; keine pauschale rechtliche Zusicherung aus der Regel ableiten.
+- 799 € Einrichtung und 69 €/Monat passen zum bestehenden Handwerkspaket. Die gewünschte Abgrenzung zwischen Roadmap-Beratung, Paket-Einrichtung und späterem Ausbau bleibt explizit festzulegen. Neue beziehungsweise bereits verfügbare Module nicht vermischen.
+- Reaktionszeit und Geld-zurück-Angabe des Beispiels sind zusammen mit den tatsächlichen Vertrags-/Leistungszusagen zu bestätigen; keine globalen Vertragsänderungen aus dem Beispiel ableiten.
+
+Der PDF-Änderungsvermerk bleibt davon unabhängig offen. Dieses Roadmap-Fallbeispiel wird nicht automatisch in die bestehende Case-Study-PDF übernommen.
+
 ## AP-007.04 – KI-Agenten
 
 Datei: `homepage/detail_ki-agenten.html`; `#leistungsumfang`, `#module`, `#anwendung`, `#moeglich`.
@@ -236,7 +253,7 @@ Die zusätzliche Seite `homepage/detail_prozessautomatisierung.html` bleibt erha
 
 | Ergebnis / Asset | Vorhandener überprüfter Kandidat | Fehlender Nachweis / Freigabe |
 |---|---|---|
-| Echte Roadmap | Hero-Grafik und Roadmap-Texte | Tatsächliches priorisiertes Dokument, Abhängigkeiten, Veröffentlichungsfreigabe. |
+| Roadmap-Fallbeispiel | Nutzertext vom 07.12.2026 vollständig unter `AP-007-roadmap-fallbeispiel.md`; Hero-Grafik und bestehende Roadmap-Texte | Kennzeichnung Beispiel/echte Messung, Zielerreichung und Vergleichszeiträume klären; Einbau und tatsächliche Referenzfreigabe offen. |
 | Agentendurchlauf | Acht Prozessmodule | Ein-/Ausgabe, tatsächlich eingesetzte Werkzeuge, Freigabeprotokoll. |
 | Chatbot-Demo | Dialogbeschreibung | Freigegebene Wissensquelle und Dialoge; Demo-Kennzeichnung; ggf. Betriebs-/Datenschutzfreigabe. |
 | Hörbeispiel | Kein Audioasset im versionierten Website-Bestand | Datei, Rechte, Transkript, strukturiertes Ergebnis. |
