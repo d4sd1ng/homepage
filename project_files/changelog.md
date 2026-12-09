@@ -1,15 +1,14 @@
-## 2026-12-06 – AP-000.2/3: Historische Branches archivieren und Homepage konsolidieren
-
-## 2026-12-09 – Hero und Nutzenleiste nach Nutzervorlage
+## 2026-12-09 – Hero-Textposition und Nutzenleiste
 
 Status: in Arbeit
 
-- `homepage/index.html`: freigegebene Hero-Texte und CTA-Ziele eingesetzt; Textblock links auf das Referenzraster gesetzt; Hero-Headline auf maximal 68 px begrenzt, erste Aussage weiß und zweite Aussage im bestehenden Goldverlauf. Hero mit bestehendem Gunmetal-Token; bestehender Cube mit weichem Transparenzverlauf links.
-- Alte Hero-Kennzahlen entfernt. Direkt unter dem Hero vier freigegebene Nutzenpunkte mit der gelieferten detaillierten Icon-Vorlage eingebunden; vier Spalten auf Desktop, zwei auf Tablet, eine auf kleinen Displays.
-- `homepage/assets/cards/service/icons/nurovelle-icon-sheet.png`: unveränderte vom Nutzer gelieferte Icon-Datei ergänzt; Ausschnitte per CSS, keine simplen Ersatzicons.
-- Header, Breadcrumbs, Footer, alle nachfolgenden Sektionen, bestehende Assetpfade, JavaScript und Formularlogik unverändert.
-- Statische Prüfung von Hero-HTML, CTA-Zielen und CSS-Klammerstruktur sowie Vergleich der unveränderten Bereiche durchgeführt. Visuelle Desktop-/Mobile-Prüfung, Browserkonsole und Laufzeittest offen.
+- `homepage/index.html`: ausschließlich Hero-Textblock positioniert und verbreitert sowie Hero-Überschrift verkleinert; Zeilenumbruch ermöglicht und Abstand unter der Überschrift reduziert. Hero-HTML einschließlich Texten, Buttons, Kennzahlen und Cube unverändert.
+- Direkt unter dem Hero vier vom Nutzer beauftragte Nutzenpunkte mit der gelieferten detaillierten Icon-Datei ergänzt; responsive vier, zwei beziehungsweise eine Spalte.
+- `homepage/assets/cards/service/icons/nurovelle-icon-sheet.png`: unveränderte Icon-Vorlage des Nutzers, per CSS-Ausschnitt eingebunden.
+- Hero-Hintergrund, Farben, Cube-Darstellung, Header, Breadcrumbs, Footer, alle folgenden Sektionen, JavaScript und Formulare unverändert.
+- Statischer Vergleich durchgeführt; visuelle Desktop-/Mobile-Prüfung, Browserkonsole und Laufzeittest offen.
 
+## 2026-12-06 – AP-000.2/3: Historische Branches archivieren und Homepage konsolidieren
 
 Status: geprüft; Main-Integration zur Review vorbereitet
 

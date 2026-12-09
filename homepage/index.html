@@ -238,10 +238,10 @@ a:active .golden-button,
 .hero {
   position: relative;
   min-height: calc(100vh - var(--header-height));
-  height: auto;
-  padding: 64px var(--hero-side);
+  height: calc(100vh - var(--header-height));
+  padding: 0 var(--hero-side);
   overflow: hidden;
-  background: var(--color-gunmetal);
+  background: var(--color-deep-green);
   display: flex;
   align-items: center;
 }
@@ -277,21 +277,19 @@ a:active .golden-button,
 
 
 .hero::before { content: ""; position: absolute; right: 7%; left: 7%; bottom: 0; z-index: 3; height: 0.8px; background: linear-gradient(90deg, #00000000, #fae385 20%, #fae385 80%, #00000000); box-shadow: 0 0 6.4px #fae38566; pointer-events: none; }
-.hero::after { content: ""; position: absolute; inset: 0; background: none; z-index: 2; pointer-events: none; }
+.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #000000e6 0%, #000000b8 36%, #0000006b 62%, #0000001f 100%); z-index: 2; pointer-events: none; }
 .hero-particle-bg { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; display: block; pointer-events: none; }
 /* height kommt aus dem height-Attribut des img (1600) und wird von der
    px-Umrechnung nicht erfasst. Der Wert haelt die Darstellung so, wie sie
    unter zoom war. Hinweis: das Bild ist quadratisch und wird dadurch um
    knapp 9 % in die Hoehe gezogen - das war schon vorher so. */
 .hero-cube { aspect-ratio: 1 / 1; height: auto; }
-.hero-cube { position: absolute; right: calc(max(var(--hero-side), calc((100vw - 1560px) / 2)) - 150px); top: 50%; transform: translateY(-50%); width: 1020px; max-width: 1020px; z-index: 1; pointer-events: none; filter: brightness(1) contrast(0.98) saturate(1.4); opacity: 1; -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.15) 35%, #000 75%); mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.15) 35%, #000 75%); }
+.hero-cube { position: absolute; right: calc(max(var(--hero-side), calc((100vw - 1560px) / 2)) - 150px); top: 50%; transform: translateY(-50%); width: 1020px; max-width: 1020px; z-index: 1; pointer-events: none; filter: brightness(1) contrast(0.98) saturate(1.4); opacity: 1; }
 .hero-content { position: relative; z-index: 4; width: min(880px, 100%); max-width: 880px; margin-left: max(0px, calc((100vw - 1232px) / 2 - var(--hero-side))); margin-right: auto;
   padding: 0; display: flex; flex-direction: column; align-items: flex-start; }
 .hero-kicker { margin: 0; padding: 0 0 24px; color: var(--nv-kicker-color); font-family: "Inter", Arial, sans-serif; font-size: var(--t-kicker-sektion); font-weight: var(--w-kicker-sektion); line-height: var(--nv-kicker-line-height); letter-spacing: var(--nv-kicker-letter-spacing); text-transform: uppercase; }
 .hero h1 { margin: 0; padding: 0 0 28px;
-  max-width: 880px; font-family: "Exo 2", "Inter", Arial, sans-serif; font-size: clamp(40px, 3.542vw, 68px); font-weight: 700; line-height: 1.2; background: none; color: var(--color-text-light); -webkit-text-fill-color: currentColor; }
-.hero h1 .hero-title-l1 { display: block; color: var(--color-text-light); -webkit-text-fill-color: currentColor; }
-.hero-title-l2 { display: block; background: var(--nv-gold-title-gradient); background-clip: text; -webkit-background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
+  max-width: 880px; font-family: "Exo 2", "Inter", Arial, sans-serif; font-size: clamp(40px, 3.542vw, 68px); font-weight: var(--w-sektionstitel); line-height: var(--nv-line-height-heading); background: var(--nv-gold-title-gradient); background-clip: text; -webkit-background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
 .hero-title-l1 { white-space: normal; }@media (max-width: 768px) {
   .hero-title-l1 { white-space: normal; }
 }
@@ -299,10 +297,8 @@ a:active .golden-button,
 .hero-subtitle-l1 { white-space: nowrap; }@media (max-width: 768px) {
   .hero-subtitle-l1 { white-space: normal; }
 }
-.hero-text { font-family: "Inter", Arial, sans-serif; font-size: 19.2px; font-weight: var(--w-fliesstext); line-height: 1.5; color: var(--color-text-muted); max-width: 700px; margin: 0; padding: 0 0 36px; }
+.hero-text { font-family: "Inter", Arial, sans-serif; font-size: var(--t-fliesstext); font-weight: var(--w-fliesstext); line-height: var(--nv-section-body-line); color: var(--color-text-muted); max-width: 528px; margin: 0; padding: 0 0 64px; }
 .hero-actions { display: flex; gap: 14.4px; flex-wrap: wrap; align-items: center; }
-.hero-actions .hero-cta .golden-button { min-width: 0; height: 44px; min-height: 44px; padding: 0 20px; font-size: 14px; line-height: 1.2; }
-.hero-principles { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 24px 0 0; padding: 0; list-style: none; color: var(--color-text-muted); font: 400 13px/1.5 "Inter", Arial, sans-serif; }
 .hero-benefits { padding: 20px var(--hero-side); background: var(--color-gunmetal-dark); border-bottom: var(--border-subtle); }
 .hero-benefits__inner { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 1232px; margin: 0 auto; padding: 0; list-style: none; }
 .hero-benefits__item { display: flex; align-items: center; gap: 16px; padding: 8px 20px; }
@@ -1374,7 +1370,7 @@ canvas.nv-step-viz {
         }
       }
 /* Glanzband auf Titeln, nicht auf Kartenflaechen oder Kennzahlen. */
-.hero-title-l2,
+.hero h1,
 .nv-about__title,
 .nv-section-step__content h2,
 .nvp4-projectidea__title,
@@ -1405,7 +1401,7 @@ canvas.nv-step-viz {
   33%  { background-position: 250% center; }   /* Durchlauf in 6s wie zuvor */
   100% { background-position: 250% center; }   /* danach 12s Pause */
 }
-@media (prefers-reduced-motion: reduce) { .hero-title-l2, .nv-about__title, .nv-section-step__content h2, .nvp4-projectidea__title, .nv-pack__title, .nv-s7__title, .nv-analyse__title, .nv-process__title, .nv-contact__title, .downloads-section__title, .downloads-section .section-title, .nv-resource-section__title, .nv-step-card h3, .nv-s7-card__heading h3, .nv-s7-card__uses .nv-s7-card__uses-title, .nv-acard__title, .nv-analyse__offer h3, .nv-aform > h3, .nv-contact__portrait h3, .nv-contact__card h3, .download-item h3, .nv-checklist-modal__head h3 { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .hero h1, .nv-about__title, .nv-section-step__content h2, .nvp4-projectidea__title, .nv-pack__title, .nv-s7__title, .nv-analyse__title, .nv-process__title, .nv-contact__title, .downloads-section__title, .downloads-section .section-title, .nv-resource-section__title, .nv-step-card h3, .nv-s7-card__heading h3, .nv-s7-card__uses .nv-s7-card__uses-title, .nv-acard__title, .nv-analyse__offer h3, .nv-aform > h3, .nv-contact__portrait h3, .nv-contact__card h3, .download-item h3, .nv-checklist-modal__head h3 { animation: none; } }
 @media (prefers-reduced-motion: reduce) { .nv-about__media, .nv-about__mini > div, .nv-step-card, .nvp4-projectidea__image, .nv-pack__card, .nv-analyse__offer, .nv-acard, .nv-contact__portrait, .nv-contact__card, .download-item { transition: none; } }
 /* Goldrahmen: metallischer Verlauf mit Lichtkante, dunkler Innenkante und wanderndem Glanzband */
 .nv-s7-card__result, .nv-about__play {
@@ -1660,7 +1656,7 @@ canvas.nv-step-viz {
     max-width: 100%;
     padding-bottom: 24px;
     font-size: clamp(30px, 7.2vw, 40px);
-    line-height: 1.2;
+    line-height: 1.02;
     overflow-wrap: break-word;
     word-break: normal;
     hyphens: none;
@@ -2036,24 +2032,43 @@ canvas.nv-step-viz {
 
 <main class="hero" id="hero">
   <canvas class="hero-particle-bg" id="heroParticleCanvas" aria-hidden="true"></canvas>
+
   <img class="hero-cube" src="assets/hero/round.png" alt="" aria-hidden="true" width="1600" height="1600" />
+
   <div class="hero-content">
-    <p class="hero-kicker">NUROVELLE — BUILDING INTELLIGENT SYSTEMS</p>
-    <h1><span class="hero-title-l1">Weniger manuelle Arbeit.</span><span class="hero-title-l2">Intelligentere Geschäftsprozesse.</span></h1>
-    <p class="hero-text">Individuelle KI-Systeme und einsatzbereite Automatisierungslösungen für kleine und mittelständische Unternehmen.</p>
+    <p class="hero-kicker">INDIVIDUELLE KI-SYSTEME</p>
+
+    <h1><span class="hero-title-l1">KI-Agenten für echte</span><br />Geschäftsprozesse.</h1>
+
+    <h2>
+      <span class="hero-subtitle-l1">Nurovelle automatisiert wiederkehrende Aufgaben, macht Wissen nutzbar</span><br />
+      und verbindet bestehende Systeme mit individueller KI-Software.
+    </h2>
+
+    <p class="hero-text">
+      Von der kostenlosen Potenzialanalyse bis zur einsatzbereiten Lösung
+      in Ihrem Unternehmen.
+    </p>
+
     <div class="hero-actions">
       <a class="hero-cta" href="analyse.html" aria-label="Kostenlose Potenzialanalyse starten">
-        <span class="golden-button"><span class="golden-text">Kostenlose Potenzialanalyse</span></span>
+        <span class="golden-button">
+          <span class="golden-text">Kostenlose Potenzialanalyse</span>
+        </span>
       </a>
-      <a class="hero-cta hero-cta--outline" href="#leistungen">
-        <span class="golden-button"><span class="golden-text">Lösungen entdecken</span></span>
+      <a class="hero-cta hero-cta--outline" href="https://calendly.com/d4sd1ng/30min" target="_blank" rel="noopener" aria-label="Erstgespräch vereinbaren">
+        <span class="golden-button">
+          <svg class="nv-calendly-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#nv-calendly-mark"></use></svg>
+          <span class="golden-text">Erstgespräch vereinbaren</span>
+        </span>
       </a>
     </div>
-    <ul class="hero-principles">
-      <li>Prozessorientiert</li>
-      <li>Individuell integriert</li>
-      <li>Kontrollierbar</li>
-    </ul>
+
+    <div class="hero-stats">
+      <div class="hero-stat"><b>11</b><span>KI-Leistungsbereiche</span></div>
+      <div class="hero-stat"><b>Prozess</b><span>zuerst — dann Technologie</span></div>
+      <div class="hero-stat"><b>End&#8209;to&#8209;End</b><span>Analyse bis Betrieb</span></div>
+    </div>
   </div>
 </main>
 <div class="hero-benefits" aria-label="Nutzen unserer Lösungen">
