@@ -285,12 +285,12 @@ a:active .golden-button,
    knapp 9 % in die Hoehe gezogen - das war schon vorher so. */
 .hero-cube { aspect-ratio: 1 / 1; height: auto; }
 .hero-cube { position: absolute; right: calc(max(var(--hero-side), calc((100vw - 1560px) / 2)) - 150px); top: 50%; transform: translateY(-50%); width: 1020px; max-width: 1020px; z-index: 1; pointer-events: none; filter: brightness(1) contrast(0.98) saturate(1.4); opacity: 1; }
-.hero-content { position: relative; z-index: 4; width: min(960px, calc(100% - 680px - 56px)); max-width: 960px; margin-left: max(0px, calc((100vw - 1560px) / 2 - var(--hero-side))); margin-right: auto;
-  padding: 32px 0; display: flex; flex-direction: column; align-items: flex-start; }
+.hero-content { position: relative; z-index: 4; width: min(880px, 100%); max-width: 880px; margin-left: max(0px, calc((100vw - 1232px) / 2 - var(--hero-side))); margin-right: auto;
+  padding: 0; display: flex; flex-direction: column; align-items: flex-start; }
 .hero-kicker { margin: 0; padding: 0 0 24px; color: var(--nv-kicker-color); font-family: "Inter", Arial, sans-serif; font-size: var(--t-kicker-sektion); font-weight: var(--w-kicker-sektion); line-height: var(--nv-kicker-line-height); letter-spacing: var(--nv-kicker-letter-spacing); text-transform: uppercase; }
-.hero h1 { margin: 0; padding: 0 0 72px;
-  max-width: none; font-family: "Exo 2", "Inter", Arial, sans-serif; font-size: var(--t-sektionstitel); font-weight: var(--w-sektionstitel); line-height: var(--nv-line-height-heading); background: var(--nv-gold-title-gradient); background-clip: text; -webkit-background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
-.hero-title-l1 { white-space: nowrap; }@media (max-width: 768px) {
+.hero h1 { margin: 0; padding: 0 0 28px;
+  max-width: 880px; font-family: "Exo 2", "Inter", Arial, sans-serif; font-size: clamp(40px, 3.542vw, 68px); font-weight: var(--w-sektionstitel); line-height: var(--nv-line-height-heading); background: var(--nv-gold-title-gradient); background-clip: text; -webkit-background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
+.hero-title-l1 { white-space: normal; }@media (max-width: 768px) {
   .hero-title-l1 { white-space: normal; }
 }
 .hero h2 { font-family: "Inter", Arial, sans-serif; font-size: var(--t-subtitle); line-height: 1.22; font-weight: var(--w-subtitle); color: var(--color-text-sub); max-width: 720px; margin: 0; padding: 0 0 64px; }
@@ -299,6 +299,26 @@ a:active .golden-button,
 }
 .hero-text { font-family: "Inter", Arial, sans-serif; font-size: var(--t-fliesstext); font-weight: var(--w-fliesstext); line-height: var(--nv-section-body-line); color: var(--color-text-muted); max-width: 528px; margin: 0; padding: 0 0 64px; }
 .hero-actions { display: flex; gap: 14.4px; flex-wrap: wrap; align-items: center; }
+.hero-benefits { padding: 20px var(--hero-side); background: var(--color-gunmetal-dark); border-bottom: var(--border-subtle); }
+.hero-benefits__inner { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 1232px; margin: 0 auto; padding: 0; list-style: none; }
+.hero-benefits__item { display: flex; align-items: center; gap: 16px; padding: 8px 20px; }
+.hero-benefits__item + .hero-benefits__item { border-left: var(--border-subtle); }
+.hero-benefits__icon { flex: 0 0 64px; width: 64px; height: 64px; background-image: url("assets/cards/service/icons/nurovelle-icon-sheet.png"); background-repeat: no-repeat; background-size: 512% 512%; }
+.hero-benefits__icon--automation { background-position: 3.398058% 65.533981%; }
+.hero-benefits__icon--knowledge { background-position: 65.533981% 65.533981%; }
+.hero-benefits__icon--efficiency { background-position: 96.601942% 3.398058%; }
+.hero-benefits__icon--security { background-position: 65.533981% 96.601942%; }
+.hero-benefits__item strong { display: block; margin-bottom: 5px; color: var(--color-text-light); font: 600 14px/1.4 "Inter", Arial, sans-serif; }
+.hero-benefits__item p { margin: 0; color: var(--color-text-muted); font: 400 13px/1.5 "Inter", Arial, sans-serif; }
+@media (max-width: 1100px) {
+  .hero-benefits__inner { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 0; }
+  .hero-benefits__item:nth-child(3) { border-left: 0; }
+}
+@media (max-width: 560px) {
+  .hero-benefits__inner { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .hero-benefits__item { padding: 16px 0; }
+  .hero-benefits__item + .hero-benefits__item { border-left: 0; border-top: var(--border-subtle); }
+}
 @media (min-width: 901px) {
   .hero-actions { flex-wrap: nowrap; width: max-content; }
 }
@@ -1635,7 +1655,7 @@ canvas.nv-step-viz {
     width: 100%;
     max-width: 100%;
     padding-bottom: 24px;
-    font-size: clamp(36px, 9.8vw, 44px);
+    font-size: clamp(30px, 7.2vw, 40px);
     line-height: 1.02;
     overflow-wrap: break-word;
     word-break: normal;
@@ -2051,6 +2071,14 @@ canvas.nv-step-viz {
     </div>
   </div>
 </main>
+<div class="hero-benefits" aria-label="Nutzen unserer Lösungen">
+  <ul class="hero-benefits__inner">
+    <li class="hero-benefits__item"><span class="hero-benefits__icon hero-benefits__icon--automation" aria-hidden="true"></span><div><strong>Prozesse automatisieren</strong><p>Weniger Aufwand, mehr Zeit</p></div></li>
+    <li class="hero-benefits__item"><span class="hero-benefits__icon hero-benefits__icon--knowledge" aria-hidden="true"></span><div><strong>Wissen zentral nutzen</strong><p>Dokumente, Daten und Erfahrung bündeln</p></div></li>
+    <li class="hero-benefits__item"><span class="hero-benefits__icon hero-benefits__icon--efficiency" aria-hidden="true"></span><div><strong>Effizienz steigern</strong><p>Kosten senken, Durchlaufzeiten verkürzen</p></div></li>
+    <li class="hero-benefits__item"><span class="hero-benefits__icon hero-benefits__icon--security" aria-hidden="true"></span><div><strong>DSGVO-konform</strong><p>Sichere und kontrollierte KI-Nutzung</p></div></li>
+  </ul>
+</div>
 
 <section class="nv-about" id="warum-nurovelle" aria-labelledby="warum-nurovelle-title">
   <div class="nv-about__inner">

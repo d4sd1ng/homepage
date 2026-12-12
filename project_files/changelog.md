@@ -1,3 +1,13 @@
+## 2026-12-09 – Hero-Textposition und Nutzenleiste
+
+Status: in Arbeit
+
+- `homepage/index.html`: ausschließlich Hero-Textblock positioniert und verbreitert sowie Hero-Überschrift verkleinert; Zeilenumbruch ermöglicht und Abstand unter der Überschrift reduziert. Hero-HTML einschließlich Texten, Buttons, Kennzahlen und Cube unverändert.
+- Direkt unter dem Hero vier vom Nutzer beauftragte Nutzenpunkte mit der gelieferten detaillierten Icon-Datei ergänzt; responsive vier, zwei beziehungsweise eine Spalte.
+- `homepage/assets/cards/service/icons/nurovelle-icon-sheet.png`: unveränderte Icon-Vorlage des Nutzers, per CSS-Ausschnitt eingebunden.
+- Hero-Hintergrund, Farben, Cube-Darstellung, Header, Breadcrumbs, Footer, alle folgenden Sektionen, JavaScript und Formulare unverändert.
+- Statischer Vergleich durchgeführt; visuelle Desktop-/Mobile-Prüfung, Browserkonsole und Laufzeittest offen.
+
 ## 2026-12-06 – AP-000.2/3: Historische Branches archivieren und Homepage konsolidieren
 
 Status: geprüft; Main-Integration zur Review vorbereitet
