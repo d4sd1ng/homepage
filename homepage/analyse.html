@@ -890,36 +890,8 @@ h1, main h2 {\n  -webkit-text-stroke: .6px rgba(255,248,207,.40);\n  background-
   <h3>Potenzialanalyse starten</h3>
   <p class="form-hint">Alle Pflichtfelder sind mit <span class="required-mark" aria-hidden="true">*</span> markiert.</p>
 
-  <!-- SECTION 1: PERSON -->
   <fieldset class="form-section">
-    <legend>Ihre Kontaktdaten</legend>
-    <div class="form-grid">
-      <div class="form-field">
-        <label class="form-field__label" for="vorname">Vorname <span class="required-mark" aria-hidden="true">*</span></label>
-        <input class="form-field__input" type="text" id="vorname" name="vorname" autocomplete="given-name" required aria-required="true" aria-describedby="vorname-error">
-        <span class="form-field__error" id="vorname-error" aria-live="polite"></span>
-      </div>
-      <div class="form-field">
-        <label class="form-field__label" for="nachname">Nachname <span class="required-mark" aria-hidden="true">*</span></label>
-        <input class="form-field__input" type="text" id="nachname" name="nachname" autocomplete="family-name" required aria-required="true" aria-describedby="nachname-error">
-        <span class="form-field__error" id="nachname-error" aria-live="polite"></span>
-      </div>
-      <div class="form-field">
-        <label class="form-field__label" for="email">E-Mail-Adresse <span class="required-mark" aria-hidden="true">*</span></label>
-        <input class="form-field__input" type="email" id="email" name="email" autocomplete="email" required aria-required="true" aria-describedby="email-error" placeholder="name@firma.de">
-        <span class="form-field__error" id="email-error" aria-live="polite"></span>
-      </div>
-      <div class="form-field">
-        <label class="form-field__label" for="unternehmen">Unternehmen / Organisation <span class="required-mark" aria-hidden="true">*</span></label>
-        <input class="form-field__input" type="text" id="unternehmen" name="unternehmen" autocomplete="organization" required aria-required="true" aria-describedby="unternehmen-error">
-        <span class="form-field__error" id="unternehmen-error" aria-live="polite"></span>
-      </div>
-    </div>
-  </fieldset>
-
-  <!-- SECTION 2: UNTERNEHMEN -->
-  <fieldset class="form-section">
-    <legend>Ihr Unternehmen</legend>
+    <legend>Ausgangslage</legend>
     <div class="form-grid">
       <div class="form-field form-field--select">
         <label class="form-field__label" for="branche">Ihre Branche <span class="required-mark" aria-hidden="true">*</span></label>
@@ -949,12 +921,17 @@ h1, main h2 {\n  -webkit-text-stroke: .6px rgba(255,248,207,.40);\n  background-
         </select>
         <span class="form-field__error" id="mitarbeiteranzahl-error" aria-live="polite"></span>
       </div>
+      <div class="form-field form-field--textarea">
+        <label class="form-field__label" for="herausforderung">Prozess beschreiben <span class="required-mark" aria-hidden="true">*</span></label>
+        <textarea class="form-field__input" id="herausforderung" name="herausforderung" required aria-required="true" aria-describedby="herausforderung-error herausforderung-hint" rows="4" placeholder="Was soll automatisiert werden? Aufgabe, Zeitaufwand, Datenquellen, aktuelles Problem."></textarea>
+        <span class="form-field__hint" id="herausforderung-hint"><span class="char-count" id="herausforderung-count">0</span>/2000 Zeichen — mind. 20 Zeichen</span>
+        <span class="form-field__error" id="herausforderung-error" aria-live="polite"></span>
+      </div>
     </div>
   </fieldset>
 
-  <!-- SECTION 3: PROZESS -->
   <fieldset class="form-section">
-    <legend>Der zu prüfende Prozess</legend>
+    <legend>Potenzial</legend>
     <div class="form-grid">
       <div class="form-field form-field--select">
         <label class="form-field__label" for="zeitaufwand">Wöchentlicher Zeitaufwand <span class="required-mark" aria-hidden="true">*</span></label>
@@ -979,15 +956,33 @@ h1, main h2 {\n  -webkit-text-stroke: .6px rgba(255,248,207,.40);\n  background-
         </select>
         <span class="form-field__error" id="datenlage-error" aria-live="polite"></span>
       </div>
-      <div class="form-field form-field--textarea">
-        <label class="form-field__label" for="herausforderung">Prozess beschreiben <span class="required-mark" aria-hidden="true">*</span></label>
-        <textarea class="form-field__input" id="herausforderung" name="herausforderung" required aria-required="true" aria-describedby="herausforderung-error her-forderung-hint" rows="4" placeholder="Was soll automatisiert werden? Aufgabe, Zeitaufwand, Datenquellen, aktuelles Problem."></textarea>
-        <span class="form-field__hint" id="herausforderung-hint"><span class="char-count" id="herausforderung-count">0</span>/2000 Zeichen — mind. 20 Zeichen</span>
-        <span class="form-field__error" id="herausforderung-error" aria-live="polite"></span>
-      </div>
     </div>
   </fieldset>
 
+  <fieldset class="form-section">
+    <legend>Kontakt und Einwilligungen</legend>
+    <div class="form-grid">
+      <div class="form-field">
+        <label class="form-field__label" for="vorname">Vorname <span class="required-mark" aria-hidden="true">*</span></label>
+        <input class="form-field__input" type="text" id="vorname" name="vorname" autocomplete="given-name" required aria-required="true" aria-describedby="vorname-error">
+        <span class="form-field__error" id="vorname-error" aria-live="polite"></span>
+      </div>
+      <div class="form-field">
+        <label class="form-field__label" for="nachname">Nachname <span class="required-mark" aria-hidden="true">*</span></label>
+        <input class="form-field__input" type="text" id="nachname" name="nachname" autocomplete="family-name" required aria-required="true" aria-describedby="nachname-error">
+        <span class="form-field__error" id="nachname-error" aria-live="polite"></span>
+      </div>
+      <div class="form-field">
+        <label class="form-field__label" for="email">E-Mail-Adresse <span class="required-mark" aria-hidden="true">*</span></label>
+        <input class="form-field__input" type="email" id="email" name="email" autocomplete="email" required aria-required="true" aria-describedby="email-error" placeholder="name@firma.de">
+        <span class="form-field__error" id="email-error" aria-live="polite"></span>
+      </div>
+      <div class="form-field">
+        <label class="form-field__label" for="unternehmen">Unternehmen / Organisation <span class="required-mark" aria-hidden="true">*</span></label>
+        <input class="form-field__input" type="text" id="unternehmen" name="unternehmen" autocomplete="organization" required aria-required="true" aria-describedby="unternehmen-error">
+        <span class="form-field__error" id="unternehmen-error" aria-live="polite"></span>
+      </div>
+    </div>
   <!-- HONEYPOT -->
   <div class="hp-field" aria-hidden="true">
     <label>Bitte dieses Feld leer lassen <input autocomplete="off" name="website_confirmation" tabindex="-1" type="text"/></label>
@@ -995,8 +990,7 @@ h1, main h2 {\n  -webkit-text-stroke: .6px rgba(255,248,207,.40);\n  background-
 
   <!-- CONSENTS -->
   <div class="consent-group">
-    <fieldset class="form-section form-section--consent">
-      <legend>Einwilligungen</legend>
+    <p class="form-hint">Einwilligungen</p>
       <div class="consent-row">
         <input class="consent-row__input" type="checkbox" id="privacy_consent" name="privacy_consent" value="yes" required aria-required="true" aria-describedby="privacy_consent-error">
         <label class="consent-row__label" for="privacy_consent">
@@ -1013,8 +1007,9 @@ h1, main h2 {\n  -webkit-text-stroke: .6px rgba(255,248,207,.40);\n  background-
         </label>
       </div>
       <span class="form-field__hint" id="newsletter-hint">Optional — jederzeit abbestellbar.</span>
-    </fieldset>
   </div>
+
+  </fieldset>
 
   <!-- SUBMIT -->
   <div class="form-grid">
@@ -1595,7 +1590,7 @@ async function startAnalysis(form) {
         'Backend-Flow abgebrochen',
         'Keine lokale Score-Berechnung',
         'Bitte Angaben prüfen oder später erneut starten',
-        'Kontakt: info@nurovelle.de'
+        'Kontakt: mail@nurovelle.de'
       ],
       error: true
     });
