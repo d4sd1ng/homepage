@@ -4361,8 +4361,9 @@ void main(){
 <script>
   // Exit-intent
   let exitTriggered = false;
+  const exitMinimumStayMs = 60_000;
   document.addEventListener("mousemove", (e) => {
-    if (e.clientY < 40 && !exitTriggered) {
+    if (performance.now() >= exitMinimumStayMs && e.clientY < 40 && !exitTriggered) {
       exitTriggered = true;
       document.getElementById("exit-survey").style.display = "flex";
     }
