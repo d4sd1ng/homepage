@@ -1,3 +1,13 @@
+## 2026-12-16 – Nutzenleiste im ersten Bildschirm und Icon-Rahmen
+
+Status: in Arbeit
+
+- `homepage/index.html`: Hero und Nutzenleiste in gemeinsamem Grid angeordnet. Auf Desktop teilen sie sich die verfügbare Fensterhöhe unterhalb des Headers; der Hero beansprucht nicht länger allein die ganze Höhe. Auf Mobile bleibt die Höhe inhaltsabhängig.
+- Nutzenleiste auf bestehendes Schwarz-Token umgestellt. Detaillierte Icons mit schwarzer Fläche und bestehendem Goldverlauf als Rahmen versehen. Originale Icon-Datei unverändert; CSS-Kontrast entfernt deren dunkle Hintergrundfarbe.
+- Hero-Texte, Schriftgrößen, Cube, Header, Breadcrumbs, Footer und Formulare unverändert. JavaScript ausschließlich um die beauftragte Zeitgrenze für das Exit-Pop-up ergänzt.
+- Statischer Vergleich und CSS-Klammerprüfung durchgeführt. Browserdarstellung, Mobile und Reduced Motion noch nicht visuell geprüft.
+- Exit-Pop-up: mindestens 60 Sekunden seit Seitenaufruf erforderlich; danach weiterhin nur bei bestehendem Maus-Auslöser, nicht automatisch nach Ablauf der Zeit. Verhalten mit simulierter Uhr bei 0, 5, 59,999 und 60 Sekunden sowie einmalige Anzeige und Schließen nach Absenden geprüft.
+
 ## 2026-12-09 – Hero-Textposition und Nutzenleiste
 
 Status: in Arbeit

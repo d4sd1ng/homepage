@@ -235,10 +235,11 @@ a:active .golden-button,
 /* ==========================================================================
    5. HERO — real classes: .hero / .hero-kicker / .hero-cube / .hero-actions
    ========================================================================== */
+.hero-stage { display: grid; grid-template-rows: minmax(min-content, 1fr) auto; min-height: calc(100svh - var(--header-height)); }
 .hero {
   position: relative;
-  min-height: calc(100vh - var(--header-height));
-  height: calc(100vh - var(--header-height));
+  min-height: 0;
+  height: auto;
   padding: 0 var(--hero-side);
   overflow: hidden;
   background: var(--color-deep-green);
@@ -299,11 +300,12 @@ a:active .golden-button,
 }
 .hero-text { font-family: "Inter", Arial, sans-serif; font-size: var(--t-fliesstext); font-weight: var(--w-fliesstext); line-height: var(--nv-section-body-line); color: var(--color-text-muted); max-width: 528px; margin: 0; padding: 0 0 64px; }
 .hero-actions { display: flex; gap: 14.4px; flex-wrap: wrap; align-items: center; }
-.hero-benefits { padding: 20px var(--hero-side); background: var(--color-gunmetal-dark); border-bottom: var(--border-subtle); }
+.hero-benefits { box-sizing: border-box; padding: 20px var(--hero-side); background: var(--color-black); border-bottom: var(--border-subtle); }
 .hero-benefits__inner { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 1232px; margin: 0 auto; padding: 0; list-style: none; }
 .hero-benefits__item { display: flex; align-items: center; gap: 16px; padding: 8px 20px; }
 .hero-benefits__item + .hero-benefits__item { border-left: var(--border-subtle); }
-.hero-benefits__icon { flex: 0 0 64px; width: 64px; height: 64px; background-image: url("assets/cards/service/icons/nurovelle-icon-sheet.png"); background-repeat: no-repeat; background-size: 512% 512%; }
+.hero-benefits__icon { position: relative; box-sizing: border-box; flex: 0 0 72px; width: 72px; height: 72px; border: 2px solid transparent; border-radius: var(--radius-control); background: linear-gradient(var(--color-black), var(--color-black)) padding-box, var(--gradient-gold-border) border-box; overflow: hidden; }
+.hero-benefits__icon::before { content: ""; position: absolute; inset: 6px; background-image: url("assets/cards/service/icons/nurovelle-icon-sheet.png"); background-repeat: no-repeat; background-size: 512% 512%; background-position: inherit; filter: contrast(2); }
 .hero-benefits__icon--automation { background-position: 3.398058% 65.533981%; }
 .hero-benefits__icon--knowledge { background-position: 65.533981% 65.533981%; }
 .hero-benefits__icon--efficiency { background-position: 96.601942% 3.398058%; }
@@ -313,6 +315,9 @@ a:active .golden-button,
 @media (max-width: 1100px) {
   .hero-benefits__inner { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 0; }
   .hero-benefits__item:nth-child(3) { border-left: 0; }
+}
+@media (max-width: 900px) {
+  .hero-stage { display: block; min-height: 0; }
 }
 @media (max-width: 560px) {
   .hero-benefits__inner { grid-template-columns: minmax(0, 1fr); gap: 0; }
@@ -2030,6 +2035,7 @@ canvas.nv-step-viz {
   </div>
 </header>
 
+<div class="hero-stage">
 <main class="hero" id="hero">
   <canvas class="hero-particle-bg" id="heroParticleCanvas" aria-hidden="true"></canvas>
 
@@ -2078,6 +2084,7 @@ canvas.nv-step-viz {
     <li class="hero-benefits__item"><span class="hero-benefits__icon hero-benefits__icon--efficiency" aria-hidden="true"></span><div><strong>Effizienz steigern</strong><p>Kosten senken, Durchlaufzeiten verkürzen</p></div></li>
     <li class="hero-benefits__item"><span class="hero-benefits__icon hero-benefits__icon--security" aria-hidden="true"></span><div><strong>DSGVO-konform</strong><p>Sichere und kontrollierte KI-Nutzung</p></div></li>
   </ul>
+</div>
 </div>
 
 <section class="nv-about" id="warum-nurovelle" aria-labelledby="warum-nurovelle-title">
@@ -4354,8 +4361,9 @@ void main(){
 <script>
   // Exit-intent
   let exitTriggered = false;
+  const exitMinimumStayMs = 60_000;
   document.addEventListener("mousemove", (e) => {
-    if (e.clientY < 40 && !exitTriggered) {
+    if (performance.now() >= exitMinimumStayMs && e.clientY < 40 && !exitTriggered) {
       exitTriggered = true;
       document.getElementById("exit-survey").style.display = "flex";
     }
