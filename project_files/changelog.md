@@ -3579,3 +3579,18 @@ Status: geprüft
 
 - Nutzertext unverändert in `project_files/audit/AP-007-roadmap-fallbeispiel.md` übernommen und bytegenau verglichen. Ist-Soll-Bericht und Evidenz um den vorhandenen Text, Kennzeichnungs-/Messzeitraumfragen und noch nicht erreichte Zielwerte ergänzt.
 - Öffentliche Roadmap-Seite, Case-Study-PDF, Preise und Vertragsbedingungen nicht geändert.
+
+
+## 2026-12-16 – Bestätigte Audit-Befunde: Konsistenz und Analyse-Einstieg
+
+Status: in Arbeit
+
+- `homepage/index.html`: sichtbare Kontaktadresse und mailto auf `mail@nurovelle.de` entsprechend Impressum/Footer vereinheitlicht. Servicevergleich an bestehende 12-monatige Mindestlaufzeit angeglichen. Von drei SEO-Callouts bleibt der vorhandene im Paketbereich.
+- `homepage/analyse.html`: bestehende Felder zu Ausgangslage → Potenzial → Kontakt und Einwilligungen geordnet. Feldnamen, IDs, Optionen, Pflichtfelder, Consent, Honeypot, API-/Übergabelogik und Success-/Error-Verhalten erhalten. Fehlerhafte aria-describedby-Referenz des Prozessfelds korrigiert; Supportadresse in Fehlermeldung vereinheitlicht.
+- `homepage/paket-betreuung.html`, `homepage/paket-handwerk.html`, `homepage/paket-buero.html`: fehlerhafte Preis-CTA-Texte auf vorhandene Paket-anfragen-Texte korrigiert, Ziele erhalten.
+- `homepage/paket-betreuung.html`: WhatsApp als externer Teil des Übermittlungswegs von der lokalen KI-Verarbeitung abgegrenzt. Interne Aussage zur Verkaufsunterlage entfernt.
+- `homepage/agb.html`: Platzhalter `[Name / Firma]` durch Anbieterangabe aus Impressum ersetzt.
+- `homepage/sitemap.xml`: bestehende Automationsseite ergänzt, pauschale lastmod-Angaben vom August entfernt; keine Änderungsdaten erfunden.
+- Geprüft: Formularstruktur und unveränderte Feldverträge mit HTML-Parser, Einwilligungen/Honeypot, Label-/Beschreibungziele; gültiges Sitemap-XML mit 20 eindeutigen URLs; erhaltene IDs, CSS, Preise und JavaScript außer Supportadresse. Keine Produktivabgabe oder Zahlung ausgelöst.
+- Nicht geändert: Hero/Cube, Header-/Footer-Layout, Fonts, Farben, API-/Backend-/Lead-/Newsletterlogik, Preise, Produktfunktionen und Assets. Die unabhängig vorbereiteten Hero-Leisten-/Popup-Korrekturen bleiben in PR #132.
+- Offen: vollständige Browser-/Mobile-/Accessibility-/Performanceprüfung und Produktiv-Formularprüfung; tatsächliche Tool-Verfügbarkeit sowie veröffentlichbare Produktoberflächen, Hörbeispiele und Ergebnisnachweise.
