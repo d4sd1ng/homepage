@@ -3616,3 +3616,16 @@ Status: in Arbeit
 - Geprüft: HTML-Parser-Vergleich aller drei Karten, vollständige Texte/Preise/Links, vier Funktionen je Paket, erhaltene Vergleichstabelle, Vertragsnotiz und IDs; JavaScript und nachfolgende Sektionen unverändert; CSS-Klammerstruktur und unveränderte Anzahl !important.
 - Nicht geändert: Hero, Nutzenleiste, Popup, Navigation, Header, Footer, Formulare, APIs, Produktlogik, Assets und alle anderen Sections. Kein Deployment.
 - Offen: visuelle Prüfung Desktop/Tablet/Mobile, Tastatur-/Reduced-Motion-Prüfung und Screenshot. Weitere Startseitenstruktur und Produktpräsentationen sind nicht Bestandteil dieses ersten Layoutschritts.
+
+
+## 2026-12-17 – Layoutschritt: Drei Lösungsbereiche und separater SEO-Einstieg
+
+Status: in Arbeit
+
+- `homepage/index.html`, `#leistungen`: bestehende elf Karten nach Strategie und Beratung (Potenzialanalyse, Roadmap, Governance), Automatisierung und intelligente Systeme (sechs vorhandene Karten) sowie Software und Integration gegliedert. SEO-Karte in separatem kleineren Bereich erhalten.
+- Native Details/Summary-Gruppen ersetzen die ungegliederte lange Kartenliste. Alle Kartentexte, Nummern, Bildpfade und vorhandenen Links erhalten. Zusammenfassungen verwenden vorhandene Leistungsnamen/-Untertitel und die dokumentierten Gruppenbezeichnungen.
+- `.nv-s7__groups`, `.nv-s7-group*`: ausschließlich bestehende Gunmetal-/Schwarz-/Gold-Tokens; Gruppenicons aus der bereits eingebundenen detaillierten Nutzervorlage `assets/cards/service/icons/nurovelle-icon-sheet.png`, schwarze Flächen und Goldrahmen. Kein neues Iconasset und keine einfachen Ersatz-Serviceicons.
+- Fehlenden Mehr-erfahren-Link der vorhandenen KI-Automationen-Karte auf die tatsächlich vorhandene `detail_automationen.html` gesetzt; bestehendes data-href-/Tabindex-/Linkrollen-Muster verwendet.
+- Statische Prüfung mit HTML-Parser: drei Hauptgruppen mit 3/6/1 Karten, separate SEO-Karte, alle elf Karten und deren Texte/Assets erhalten; zehn Karten unverändert und ausschließlich Automations-Verlinkung ergänzt. Bestehende IDs erhalten, neue Gruppen-IDs eindeutig; CSS-Klammerstruktur, JavaScript und folgende Sektionen unverändert. Paket-Markup aus dem ersten Layoutschritt unverändert.
+- Nicht geändert: Header/Breadcrumbs/Footer, Hero, Preisangaben, Formulare, APIs, Consent, JavaScript und Assets. Kein Deployment.
+- Offen: visuelle Desktop-/Tablet-/Mobile-Prüfung, tatsächliche Tastatur-/Touchprüfung, Reduced Motion und Screenshot. Vollständige neue Startseiten-Reihenfolge und Produktdemonstrationen weiterhin nicht umgesetzt.
