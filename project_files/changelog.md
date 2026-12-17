@@ -3604,3 +3604,15 @@ Status: in Arbeit
 - Geprüft: Formularstruktur und unveränderte Feldverträge mit HTML-Parser, Einwilligungen/Honeypot, Label-/Beschreibungziele; gültiges Sitemap-XML mit 20 eindeutigen URLs; erhaltene IDs, CSS, Preise und JavaScript außer Supportadresse. Vier vorhandene Formular-Regressionstests mit neuem HTML im Speicher bestanden: einmalige Session-Übergabe, Query-Prefill, defekte Übergabe, paralleler Startschutz und Wiederfreigabe. API und DOM-Ereignisse simuliert. Keine Produktivabgabe oder Zahlung ausgelöst.
 - Nicht geändert: Hero/Cube, Header-/Footer-Layout, Fonts, Farben, API-/Backend-/Lead-/Newsletterlogik, Preise, Produktfunktionen und Assets. Die unabhängig vorbereiteten Hero-Leisten-/Popup-Korrekturen bleiben in PR #132.
 - Offen: vollständige Browser-/Mobile-/Accessibility-/Performanceprüfung und Produktiv-Formularprüfung; tatsächliche Tool-Verfügbarkeit sowie veröffentlichbare Produktoberflächen, Hörbeispiele und Ergebnisnachweise.
+
+
+## 2026-12-17 – Layoutschritt: Paket- und Preisansicht in Nurovelle-Farben
+
+Status: in Arbeit
+
+- `homepage/index.html`, `#pakete`: drei Paketspalten mit gemeinsam ausgerichteten Inhaltszeilen; Reihenfolge je Karte jetzt Paketname/Beschreibung → Einrichtung und Monatskosten → bestehender CTA → vier vorhandene Funktionen. Alle Texte, Preise, CTA-Ziele und Vertragsbedingungen erhalten.
+- Zuständige `.nv-pack__*`-Regeln: dunkle Gunmetal-Flächen, Smaragd-Akzent der mittleren Karte, vorhandener Goldrahmen; gerade Karten statt perspektivischer Schrägstellung. Bestehende Gold-Buttons und Typografie Exo 2/Inter verwendet. Keine neuen Farben, Assets oder globalen Overrides.
+- Einrichtungspreis größer, monatlicher Servicebetrag darunter; fluchtende Buttons und Funktionsbereiche über Grid/Subgrid. Bis 900 px einspaltig mit natürlicher Inhaltshöhe. Vergleichstabelle auf dieselbe Inhaltsbreite wie Karten gesetzt und auf schmalen Displays horizontal scrollbar.
+- Geprüft: HTML-Parser-Vergleich aller drei Karten, vollständige Texte/Preise/Links, vier Funktionen je Paket, erhaltene Vergleichstabelle, Vertragsnotiz und IDs; JavaScript und nachfolgende Sektionen unverändert; CSS-Klammerstruktur und unveränderte Anzahl !important.
+- Nicht geändert: Hero, Nutzenleiste, Popup, Navigation, Header, Footer, Formulare, APIs, Produktlogik, Assets und alle anderen Sections. Kein Deployment.
+- Offen: visuelle Prüfung Desktop/Tablet/Mobile, Tastatur-/Reduced-Motion-Prüfung und Screenshot. Weitere Startseitenstruktur und Produktpräsentationen sind nicht Bestandteil dieses ersten Layoutschritts.
