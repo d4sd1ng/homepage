@@ -3629,3 +3629,17 @@ Status: in Arbeit
 - Statische Prüfung mit HTML-Parser: drei Hauptgruppen mit 3/6/1 Karten, separate SEO-Karte, alle elf Karten und deren Texte/Assets erhalten; zehn Karten unverändert und ausschließlich Automations-Verlinkung ergänzt. Bestehende IDs erhalten, neue Gruppen-IDs eindeutig; CSS-Klammerstruktur, JavaScript und folgende Sektionen unverändert. Paket-Markup aus dem ersten Layoutschritt unverändert.
 - Nicht geändert: Header/Breadcrumbs/Footer, Hero, Preisangaben, Formulare, APIs, Consent, JavaScript und Assets. Kein Deployment.
 - Offen: visuelle Desktop-/Tablet-/Mobile-Prüfung, tatsächliche Tastatur-/Touchprüfung, Reduced Motion und Screenshot. Vollständige neue Startseiten-Reihenfolge und Produktdemonstrationen weiterhin nicht umgesetzt.
+
+
+## 2026-12-29 – Kfz-Anwendungsbeispiel: Startseiten-Teaser und Detailseite
+
+Status: in Arbeit
+
+- `homepage/index.html`: freigegebenen kompakten Kfz-Teaser nach der Leistungsübersicht und vor der Potenzialanalyse ergänzt, Anker `#anwendungsbeispiele`. Neun Werkzeug-IDs in einer Zeile, drei Beispielkarten, Nutzen-Claim, Detailseiten-Link und Fiktiv-Hinweis aus dem Nutzertext.
+- Neu: `homepage/anwendungsbeispiel-kfz.html` mit sechs beauftragten Abschnitten, Originaltexten, Ablauf-/Rollen-/Vorher-Nachher-Tabellen, drei Eingabe-/Ergebnisbeispielen und einmaligem Fiktiv-Hinweis oben. 11,00 € ausdrücklich im Zusammenhang mit der gelieferten Modellrechnungs-Einordnung dargestellt. Kein tatsächlicher Tool-Lauf oder öffentlicher Toolbox-Status behauptet.
+- Neu: `homepage/anwendungsbeispiel-kfz.css`, ausschließlich gekapselte `.nv-kfz*`-Komponenten. Bestehende Farb-/Gold-/Schrifttokens und detaillierte Iconvorlage verwendet; schwarze Iconflächen mit Goldrahmen. Responsive Karten, fokussierbare horizontal scrollbare Tabellen/Werkzeugzeile und Reduced-Motion-Regel. Keine neuen Farben oder !important-Regeln.
+- Neue Detailseite übernimmt Header und Footer unverändert aus `analyse.html`, vorhandene Breadcrumb-Navigation, Consent-/Engagement-Einbindungen und vorhandenen E-Mail-Handler. Seiten-Brotkrumen führen zur bestehenden Startseite und zum neuen Teaser-Anker. Die beiden Abschlusslinks führen zur Anwendungsbeispiel-Übersicht auf der Startseite; keine zusätzliche Übersichtsseite oder Live-Tool-URL erfunden.
+- `homepage/sitemap.xml`: neue Detailseite ergänzt, bestehende Einträge erhalten, kein erfundenes lastmod-Datum.
+- Geprüft: HTML-Parser, sechs Abschnitte/drei Beispiele/neun IDs, Originaltexte und Tabellen, eindeutige IDs/ARIA-Ziele, lokale Dateien/Anker, Header-/Footer-Gleichheit, Sitemap-XML, CSS-Syntax mit PostCSS, JavaScript-Syntax mit Node. Bestehende Startseite außerhalb neuer Stylesheet-Einbindung und Teaser bytegleich.
+- Nicht geändert: vorhandene Texte/Sektionen, Hero, Paketpreise, Header/Footer der bestehenden Seiten, Formulare, APIs, Tool-Funktionen, bestehende JavaScript-Dateien und Assets. Keine lokalen Projektdateien bearbeitet; kein Deployment.
+- Offen: tatsächliche Desktop-/Mobile-/Tastatur-/Reduced-Motion-Browserprüfung und Screenshot; die statischen Prüfungen ersetzen keine visuelle Abnahme. Keine neue Formularabgabe oder produktive Tool-Anfrage ausgeführt.
