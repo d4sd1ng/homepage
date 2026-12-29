@@ -3604,3 +3604,42 @@ Status: in Arbeit
 - Geprüft: Formularstruktur und unveränderte Feldverträge mit HTML-Parser, Einwilligungen/Honeypot, Label-/Beschreibungziele; gültiges Sitemap-XML mit 20 eindeutigen URLs; erhaltene IDs, CSS, Preise und JavaScript außer Supportadresse. Vier vorhandene Formular-Regressionstests mit neuem HTML im Speicher bestanden: einmalige Session-Übergabe, Query-Prefill, defekte Übergabe, paralleler Startschutz und Wiederfreigabe. API und DOM-Ereignisse simuliert. Keine Produktivabgabe oder Zahlung ausgelöst.
 - Nicht geändert: Hero/Cube, Header-/Footer-Layout, Fonts, Farben, API-/Backend-/Lead-/Newsletterlogik, Preise, Produktfunktionen und Assets. Die unabhängig vorbereiteten Hero-Leisten-/Popup-Korrekturen bleiben in PR #132.
 - Offen: vollständige Browser-/Mobile-/Accessibility-/Performanceprüfung und Produktiv-Formularprüfung; tatsächliche Tool-Verfügbarkeit sowie veröffentlichbare Produktoberflächen, Hörbeispiele und Ergebnisnachweise.
+
+
+## 2026-12-17 – Layoutschritt: Paket- und Preisansicht in Nurovelle-Farben
+
+Status: in Arbeit
+
+- `homepage/index.html`, `#pakete`: drei Paketspalten mit gemeinsam ausgerichteten Inhaltszeilen; Reihenfolge je Karte jetzt Paketname/Beschreibung → Einrichtung und Monatskosten → bestehender CTA → vier vorhandene Funktionen. Alle Texte, Preise, CTA-Ziele und Vertragsbedingungen erhalten.
+- Zuständige `.nv-pack__*`-Regeln: dunkle Gunmetal-Flächen, Smaragd-Akzent der mittleren Karte, vorhandener Goldrahmen; gerade Karten statt perspektivischer Schrägstellung. Bestehende Gold-Buttons und Typografie Exo 2/Inter verwendet. Keine neuen Farben, Assets oder globalen Overrides.
+- Einrichtungspreis größer, monatlicher Servicebetrag darunter; fluchtende Buttons und Funktionsbereiche über Grid/Subgrid. Bis 900 px einspaltig mit natürlicher Inhaltshöhe. Vergleichstabelle auf dieselbe Inhaltsbreite wie Karten gesetzt und auf schmalen Displays horizontal scrollbar.
+- Geprüft: HTML-Parser-Vergleich aller drei Karten, vollständige Texte/Preise/Links, vier Funktionen je Paket, erhaltene Vergleichstabelle, Vertragsnotiz und IDs; JavaScript und nachfolgende Sektionen unverändert; CSS-Klammerstruktur und unveränderte Anzahl !important.
+- Nicht geändert: Hero, Nutzenleiste, Popup, Navigation, Header, Footer, Formulare, APIs, Produktlogik, Assets und alle anderen Sections. Kein Deployment.
+- Offen: visuelle Prüfung Desktop/Tablet/Mobile, Tastatur-/Reduced-Motion-Prüfung und Screenshot. Weitere Startseitenstruktur und Produktpräsentationen sind nicht Bestandteil dieses ersten Layoutschritts.
+
+
+## 2026-12-17 – Layoutschritt: Drei Lösungsbereiche und separater SEO-Einstieg
+
+Status: in Arbeit
+
+- `homepage/index.html`, `#leistungen`: bestehende elf Karten nach Strategie und Beratung (Potenzialanalyse, Roadmap, Governance), Automatisierung und intelligente Systeme (sechs vorhandene Karten) sowie Software und Integration gegliedert. SEO-Karte in separatem kleineren Bereich erhalten.
+- Native Details/Summary-Gruppen ersetzen die ungegliederte lange Kartenliste. Alle Kartentexte, Nummern, Bildpfade und vorhandenen Links erhalten. Zusammenfassungen verwenden vorhandene Leistungsnamen/-Untertitel und die dokumentierten Gruppenbezeichnungen.
+- `.nv-s7__groups`, `.nv-s7-group*`: ausschließlich bestehende Gunmetal-/Schwarz-/Gold-Tokens; Gruppenicons aus der bereits eingebundenen detaillierten Nutzervorlage `assets/cards/service/icons/nurovelle-icon-sheet.png`, schwarze Flächen und Goldrahmen. Kein neues Iconasset und keine einfachen Ersatz-Serviceicons.
+- Fehlenden Mehr-erfahren-Link der vorhandenen KI-Automationen-Karte auf die tatsächlich vorhandene `detail_automationen.html` gesetzt; bestehendes data-href-/Tabindex-/Linkrollen-Muster verwendet.
+- Statische Prüfung mit HTML-Parser: drei Hauptgruppen mit 3/6/1 Karten, separate SEO-Karte, alle elf Karten und deren Texte/Assets erhalten; zehn Karten unverändert und ausschließlich Automations-Verlinkung ergänzt. Bestehende IDs erhalten, neue Gruppen-IDs eindeutig; CSS-Klammerstruktur, JavaScript und folgende Sektionen unverändert. Paket-Markup aus dem ersten Layoutschritt unverändert.
+- Nicht geändert: Header/Breadcrumbs/Footer, Hero, Preisangaben, Formulare, APIs, Consent, JavaScript und Assets. Kein Deployment.
+- Offen: visuelle Desktop-/Tablet-/Mobile-Prüfung, tatsächliche Tastatur-/Touchprüfung, Reduced Motion und Screenshot. Vollständige neue Startseiten-Reihenfolge und Produktdemonstrationen weiterhin nicht umgesetzt.
+
+
+## 2026-12-29 – Kfz-Anwendungsbeispiel: Startseiten-Teaser und Detailseite
+
+Status: in Arbeit
+
+- `homepage/index.html`: freigegebenen kompakten Kfz-Teaser nach der Leistungsübersicht und vor der Potenzialanalyse ergänzt, Anker `#anwendungsbeispiele`. Neun Werkzeug-IDs in einer Zeile, drei Beispielkarten, Nutzen-Claim, Detailseiten-Link und Fiktiv-Hinweis aus dem Nutzertext.
+- Neu: `homepage/anwendungsbeispiel-kfz.html` mit sechs beauftragten Abschnitten, Originaltexten, Ablauf-/Rollen-/Vorher-Nachher-Tabellen, drei Eingabe-/Ergebnisbeispielen und einmaligem Fiktiv-Hinweis oben. 11,00 € ausdrücklich im Zusammenhang mit der gelieferten Modellrechnungs-Einordnung dargestellt. Kein tatsächlicher Tool-Lauf oder öffentlicher Toolbox-Status behauptet.
+- Neu: `homepage/anwendungsbeispiel-kfz.css`, ausschließlich gekapselte `.nv-kfz*`-Komponenten. Bestehende Farb-/Gold-/Schrifttokens und detaillierte Iconvorlage verwendet; schwarze Iconflächen mit Goldrahmen. Responsive Karten, fokussierbare horizontal scrollbare Tabellen/Werkzeugzeile und Reduced-Motion-Regel. Keine neuen Farben oder !important-Regeln.
+- Neue Detailseite übernimmt Header und Footer unverändert aus `analyse.html`, vorhandene Breadcrumb-Navigation, Consent-/Engagement-Einbindungen und vorhandenen E-Mail-Handler. Seiten-Brotkrumen führen zur bestehenden Startseite und zum neuen Teaser-Anker. Die beiden Abschlusslinks führen zur Anwendungsbeispiel-Übersicht auf der Startseite; keine zusätzliche Übersichtsseite oder Live-Tool-URL erfunden.
+- `homepage/sitemap.xml`: neue Detailseite ergänzt, bestehende Einträge erhalten, kein erfundenes lastmod-Datum.
+- Geprüft: HTML-Parser, sechs Abschnitte/drei Beispiele/neun IDs, Originaltexte und Tabellen, eindeutige IDs/ARIA-Ziele, lokale Dateien/Anker, Header-/Footer-Gleichheit, Sitemap-XML, CSS-Syntax mit PostCSS, JavaScript-Syntax mit Node. Bestehende Startseite außerhalb neuer Stylesheet-Einbindung und Teaser bytegleich.
+- Nicht geändert: vorhandene Texte/Sektionen, Hero, Paketpreise, Header/Footer der bestehenden Seiten, Formulare, APIs, Tool-Funktionen, bestehende JavaScript-Dateien und Assets. Keine lokalen Projektdateien bearbeitet; kein Deployment.
+- Offen: tatsächliche Desktop-/Mobile-/Tastatur-/Reduced-Motion-Browserprüfung und Screenshot; die statischen Prüfungen ersetzen keine visuelle Abnahme. Keine neue Formularabgabe oder produktive Tool-Anfrage ausgeführt.
