@@ -3643,3 +3643,15 @@ Status: in Arbeit
 - Geprüft: HTML-Parser, sechs Abschnitte/drei Beispiele/neun IDs, Originaltexte und Tabellen, eindeutige IDs/ARIA-Ziele, lokale Dateien/Anker, Header-/Footer-Gleichheit, Sitemap-XML, CSS-Syntax mit PostCSS, JavaScript-Syntax mit Node. Bestehende Startseite außerhalb neuer Stylesheet-Einbindung und Teaser bytegleich.
 - Nicht geändert: vorhandene Texte/Sektionen, Hero, Paketpreise, Header/Footer der bestehenden Seiten, Formulare, APIs, Tool-Funktionen, bestehende JavaScript-Dateien und Assets. Keine lokalen Projektdateien bearbeitet; kein Deployment.
 - Offen: tatsächliche Desktop-/Mobile-/Tastatur-/Reduced-Motion-Browserprüfung und Screenshot; die statischen Prüfungen ersetzen keine visuelle Abnahme. Keine neue Formularabgabe oder produktive Tool-Anfrage ausgeführt.
+
+
+## 2026-12-29 – Audit-Layout: Potenzial-Dashboard und Prozessansicht
+
+Status: in Arbeit
+
+- `homepage/index.html`: vorhandenen Richtwertrechner mit den ergänzten Klassen `.nv-dashboard` und `.nv-dashboard__result` als ausgerichtetes Eingabe-/Ergebnis-Dashboard gestaltet. Bestehende Werte und Modellhinweise erhalten; vier Kennzahlflächen, vorhandener Gauge und klar gruppierte Regler/Segmentauswahl. Gunmetal-/Schwarzflächen, bestehendes Smaragd und Gold; Exo 2/Inter aus vorhandenen Tokens.
+- Zugehörige alte `.nv-analyse__grid*`-, `.nv-ametrics*`- und `.nv-agauge*`-Spezialregeln konsolidiert. Keine Änderung der Angebotskarten, Preise oder des Formulars. Gemeinsame Regeln für andere Komponenten erhalten.
+- `#prozess-zur-loesung`: bestehende sechs Schritte mit denselben Texten, Modulbildern und Sockeln als verbundene nummerierte Prozessknoten angeordnet; Desktop sechs Spalten, Tablet drei Spalten, bis 760 px vertikaler Ablauf. Zugehörige `.nv-process*`-Regeln konsolidiert; keine neuen Schritte, Statuswerte oder Ergebnisbehauptungen ergänzt.
+- Geprüft: gesamte CSS mit PostCSS geparst; alle nicht betroffenen CSS-Selektoren samt Deklarationen und Media-Kontexten unverändert. Sämtliche Skripte und der gesamte HTML-Quelltext außerhalb zweier ergänzter Klassen bytegleich. Rechner in isolierter JavaScript-VM mit DOM-/Canvas-Fixtures geprüft: Initialwerte, Teamgröße, Nullstunden, Datenwahl, Stundensatz, Kennzahlen und Formularübernahme bei normaler Animation und Reduced Motion.
+- Nicht geändert: Hero, Header/Breadcrumbs/Footer, Seitentexte, Paketpreise, bestehende Kfz-Seiten, öffentliche URLs, Assetpfade, Formulare, Consent, APIs und JavaScript. Keine neue Bibliothek, keine neue Farbe, kein neues !important. Keine lokalen Projektdateien bearbeitet, kein Deployment.
+- Offen: tatsächliche visuelle Desktop-/Tablet-/Mobile-Abnahme, Browserkonsole, Tastatur-/Touchprüfung und Screenshot. Die VM-Prüfung ersetzt diese Browserprüfung nicht. Reale Produktoberflächen und Kundenreferenzen werden durch diesen Layoutschritt nicht nachgewiesen.
