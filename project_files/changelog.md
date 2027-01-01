@@ -3604,3 +3604,11 @@ Status: in Arbeit
 - Geprüft: Formularstruktur und unveränderte Feldverträge mit HTML-Parser, Einwilligungen/Honeypot, Label-/Beschreibungziele; gültiges Sitemap-XML mit 20 eindeutigen URLs; erhaltene IDs, CSS, Preise und JavaScript außer Supportadresse. Vier vorhandene Formular-Regressionstests mit neuem HTML im Speicher bestanden: einmalige Session-Übergabe, Query-Prefill, defekte Übergabe, paralleler Startschutz und Wiederfreigabe. API und DOM-Ereignisse simuliert. Keine Produktivabgabe oder Zahlung ausgelöst.
 - Nicht geändert: Hero/Cube, Header-/Footer-Layout, Fonts, Farben, API-/Backend-/Lead-/Newsletterlogik, Preise, Produktfunktionen und Assets. Die unabhängig vorbereiteten Hero-Leisten-/Popup-Korrekturen bleiben in PR #132.
 - Offen: vollständige Browser-/Mobile-/Accessibility-/Performanceprüfung und Produktiv-Formularprüfung; tatsächliche Tool-Verfügbarkeit sowie veröffentlichbare Produktoberflächen, Hörbeispiele und Ergebnisnachweise.
+
+## 2027-01-01 – Tastaturfokus der Leistungskarten korrigiert
+
+Status: geprüft
+
+- `homepage/index.html`: Öffnungs- und Sichtbarkeitsregeln der `.nv-s7-card` verwenden `:focus-within` statt `:focus-visible`. Dadurch bleibt die Karte beim Wechsel des Tastaturfokus auf den vorhandenen CTA `.nv-s7-card__more` geöffnet. Die fokussierte Karte wird ohne Reveal-Verzögerung sichtbar; der CTA erhält einen Fokusrahmen mit dem bestehenden Gold-Token.
+- Nicht geändert: Kartenstruktur, Texte, Links, Preise, Assets, Grundlayout, JavaScript und Formulare.
+- Geprüft: Originalzustand und Korrektur im isolierten Chromium bei 1440 px, Korrektur zusätzlich bei 390 px: alle zehn auf main vorhandenen verlinkten Karten bleiben beim Tabben sichtbar; Shift+Tab und Enter funktionieren. Keine JavaScript-Seitenfehler und keine fehlenden lokalen Ressourcen in diesen Läufen. HTML/Formulare/Scripts unverändert. Kein Live-Formularversand oder Deployment.
