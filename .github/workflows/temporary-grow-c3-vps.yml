@@ -1,0 +1,90 @@
+name: Temporary Grow C3 isolated VPS compile
+# INTERIM BUILD ONLY. Never merge into homepage/main.
+on:
+  push:
+    branches: [ci/temporary-grow-c3-vps-20270102]
+    paths: [".github/workflows/temporary-grow-c3-vps.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  c3-esp32:
+    if: github.repository == 'd4sd1ng/homepage' && github.ref == 'refs/heads/ci/temporary-grow-c3-vps-20270102'
+    runs-on: [self-hosted, linux, vps]
+    timeout-minutes: 35
+    container:
+      image: debian:bookworm
+    steps:
+      - name: Install build-image prerequisites only
+        shell: bash
+        run: |
+          set -euo pipefail
+          apt-get update
+          apt-get install -y --no-install-recommends ca-certificates git curl python3 xz-utils unzip
+      - name: Checkout exact Grow Controller revision (public repository)
+        uses: actions/checkout@v4
+        with:
+          repository: d4sd1ng/grow_controller
+          ref: 2b9f6052a5e1413dd165a0bf7e6e539a0a8486cc
+          persist-credentials: false
+          path: grow-src
+      - name: Verify source and disabled outputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo "Runner: $RUNNER_NAME; Grow source: $(git -C grow-src rev-parse HEAD)"
+          test "$(git -C grow-src rev-parse HEAD)" = "2b9f6052a5e1413dd165a0bf7e6e539a0a8486cc"
+          test "$(git hash-object grow-src/firmware/C3/C3.ino)" = "030e97a88f81c95c4ff0b5ad49476189e41550e7"
+          grep -Eq 'HARDWARE_OUTPUTS_ARMED[[:space:]]*=[[:space:]]*false;' grow-src/firmware/C3/C3.ino
+          if grep -Eq 'PCA_FAN_FIRST|applyFan\(' grow-src/firmware/C3/C3.ino; then exit 1; fi
+      - name: Install Arduino CLI
+        uses: arduino/setup-arduino-cli@v2
+      - name: Isolate Arduino state and install dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          build_root="$(mktemp -d "$RUNNER_TEMP/grow-c3.XXXXXX")"
+          echo "C3_BUILD_ROOT=$build_root" >> "$GITHUB_ENV"
+          cat > "$build_root/arduino-cli.yaml" <<EOF
+          board_manager:
+            additional_urls:
+              - https://espressif.github.io/arduino-esp32/package_esp32_index.json
+          directories:
+            data: "$build_root/data"
+            downloads: "$build_root/downloads"
+            user: "$build_root/user"
+          EOF
+          arduino-cli --config-file "$build_root/arduino-cli.yaml" core update-index
+          arduino-cli --config-file "$build_root/arduino-cli.yaml" core install esp32:esp32@3.3.12
+          arduino-cli --config-file "$build_root/arduino-cli.yaml" lib update-index
+          arduino-cli --config-file "$build_root/arduino-cli.yaml" lib install "ArduinoJson@7.4.3"
+      - name: Compile C3 SuperMini, dummy credentials, no upload
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$C3_BUILD_ROOT/C3"
+          cp -a grow-src/firmware/C3/. "$C3_BUILD_ROOT/C3/"
+          cat > "$C3_BUILD_ROOT/C3/device_secrets.h" <<'EOF'
+          #pragma once
+          const char *WIFI_SSID = "CI_NO_WIFI";
+          const char *WIFI_PASS = "CI_NON_SECRET_PLACEHOLDER";
+          const char *TELEMETRY_API_KEY = "CI_DUMMY_KEY_ONLY";
+          EOF
+          arduino-cli --config-file "$C3_BUILD_ROOT/arduino-cli.yaml" compile \
+            --fqbn esp32:esp32:esp32c3 --warnings all "$C3_BUILD_ROOT/C3" \
+            2>&1 | tee "$C3_BUILD_ROOT/compile.log"
+      - name: Upload compilation log only
+        if: always() && env.C3_BUILD_ROOT != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: grow-c3-compile-log
+          path: ${{ env.C3_BUILD_ROOT }}/compile.log
+          if-no-files-found: warn
+      - name: Cleanup temporary build files
+        if: always()
+        shell: bash
+        run: |
+          if [[ -n "${C3_BUILD_ROOT:-}" && "$C3_BUILD_ROOT" == "$RUNNER_TEMP"/grow-c3.* ]]; then
+            rm -rf -- "$C3_BUILD_ROOT"
+          fi
