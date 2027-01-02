@@ -762,13 +762,13 @@ a:active .golden-button,
 .nv-s7-card:nth-child(11) { --card-index: 10; }
 .nv-s7-card:nth-child(10), .nv-s7-card:nth-child(11) { margin-left: 384px; }
 .nv-s7-card.is-visible { opacity: 1; transition-delay: calc(var(--card-index) * 45ms); }
-.nv-s7-card:hover, .nv-s7-card:focus-visible, .nv-s7-card.is-active { z-index: 3; height: 409.6px; border-color: #f7ef8a; background: var(--color-gunmetal-dark); outline: none; }
+.nv-s7-card:hover, .nv-s7-card:focus-within, .nv-s7-card.is-active { z-index: 3; height: 409.6px; border-color: #f7ef8a; background: var(--color-gunmetal-dark); outline: none; }
 .nv-s7-card__visual { position: absolute; inset: 0 0 0 auto; z-index: 0; width: 73%; height: 100%; object-fit: cover; object-position: center; opacity: 0; filter: brightness(0.62) contrast(1.08) saturate(0.72); transform: none; transition: opacity 0.38s ease 0.08s, filter 0.38s ease; }
 .nv-s7-card::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, #050706e6 0%, #050706cc 30%, #05070666 55%, #05070626 100%); opacity: 0; pointer-events: none; transition: opacity 0.35s ease; }
-.nv-s7-card:hover .nv-s7-card__visual, .nv-s7-card:focus-visible .nv-s7-card__visual, .nv-s7-card.is-active .nv-s7-card__visual { opacity: 1; }
-.nv-s7-card:hover::after, .nv-s7-card:focus-visible::after, .nv-s7-card.is-active::after { opacity: 1; }
+.nv-s7-card:hover .nv-s7-card__visual, .nv-s7-card:focus-within .nv-s7-card__visual, .nv-s7-card.is-active .nv-s7-card__visual { opacity: 1; }
+.nv-s7-card:hover::after, .nv-s7-card:focus-within::after, .nv-s7-card.is-active::after { opacity: 1; }
 .nv-s7-card__left { position: absolute; z-index: 3; left: 0; top: 0; bottom: 0; width: 32%; display: flex; flex-direction: column; justify-content: center; min-width: 0; padding: 31.2px 12.8px; opacity: 0; transform: translateY(-16px); transition: opacity 0.42s ease; }
-.nv-s7-card:hover .nv-s7-card__left, .nv-s7-card:focus-visible .nv-s7-card__left, .nv-s7-card.is-active .nv-s7-card__left { opacity: 1; transform: translateY(-16px); }
+.nv-s7-card:hover .nv-s7-card__left, .nv-s7-card:focus-within .nv-s7-card__left, .nv-s7-card.is-active .nv-s7-card__left { opacity: 1; transform: translateY(-16px); }
 .nv-s7-card__iconbox { display: grid; place-items: center; align-self: center; width: 98.4px; height: 98.4px; margin: 0 auto; position: relative; border: 0.8px solid #d4af37; border-radius: 5.6px; }
 .nv-s7-card__iconbox::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: #080b09d9; }
 .nv-s7-card__iconbox img { width: 98.4px; height: 98.4px; object-fit: contain; }
@@ -781,10 +781,12 @@ a:active .golden-button,
 .nv-s7-card__more { align-self: center; margin-top: 20.8px; min-width: 176px; font-size: 12.8px; text-decoration: none; }
 .nv-s7-card__more::after { content: none; }
 .nv-s7-card__more:hover, .nv-s7-card__more:focus-visible { color: var(--nv-gold-text-hover); border-color: var(--nv-gold-border-hover); background-size: 150% 150%; transform: translateY(-1.6px); box-shadow: 0 8px 16px var(--shadow-hover-1), 0 4.8px 4.8px var(--shadow-hover-2), inset 0 -1.6px 4px 0.8px var(--nv-gold-inner-mid), inset 0 -0.8px 0.8px 2.4px var(--nv-gold-highlight); outline: none; }
+.nv-s7-card__more:focus-visible { outline: 2px solid var(--nv-gold-highlight); outline-offset: 4px; }
+.nv-s7-card:focus-within { opacity: 1; transition-delay: 0s; }
 .nv-s7-card__divider { display: block; position: absolute; z-index: 5; left: 32%; top: 0; bottom: 0; width: 1.6px; background: linear-gradient(180deg, transparent, #d4af37 8%, #d4af37 92%, transparent); opacity: 0; visibility: hidden; transform: none; transition: opacity 0.42s ease; }
-.nv-s7-card:hover .nv-s7-card__divider, .nv-s7-card:focus-visible .nv-s7-card__divider, .nv-s7-card.is-active .nv-s7-card__divider { opacity: 1; visibility: visible; transform: none; }
+.nv-s7-card:hover .nv-s7-card__divider, .nv-s7-card:focus-within .nv-s7-card__divider, .nv-s7-card.is-active .nv-s7-card__divider { opacity: 1; visibility: visible; transform: none; }
 .nv-s7-card__main { position: absolute; z-index: 3; left: 0; top: 0; right: 0; bottom: 0; min-width: 0; transition: left 0.42s ease; }
-.nv-s7-card:hover .nv-s7-card__main, .nv-s7-card:focus-visible .nv-s7-card__main, .nv-s7-card.is-active .nv-s7-card__main { left: 32%; }
+.nv-s7-card:hover .nv-s7-card__main, .nv-s7-card:focus-within .nv-s7-card__main, .nv-s7-card.is-active .nv-s7-card__main { left: 32%; }
 .nv-s7-card__heading { position: absolute; top: 33.6px; left: 31.2px; right: 28px; display: flex; align-items: center; gap: 14.4px; }
 .nv-s7-card__number { position: relative; display: grid; place-items: center; width: 52px; height: 54px; flex: 0 0 52px; border: 0.8px solid #d4af37; border-radius: 5.6px; color: transparent; background: var(--gold-1); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; font: 700 24px / 1 Inter, Arial, sans-serif; }
 .nv-s7-card__number::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: #080b09d9; }
@@ -802,10 +804,10 @@ a:active .golden-button,
 .nv-s7-card__result-icon-inner::after { width: 10.4px; height: 2.8px; }
 .nv-s7-card__result > div { grid-column: 2; grid-row: 1; min-width: 0; }
 .nv-s7-card__result h4 { margin: 0; color: transparent; background: var(--gold-1); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; font: 600 var(--t-bildunterschrift) / 1.3 Inter, Arial, sans-serif; letter-spacing: 0.05em; text-transform: uppercase; }
-.nv-s7-card:hover .nv-s7-card__left-rule, .nv-s7-card:focus-visible .nv-s7-card__left-rule, .nv-s7-card.is-active .nv-s7-card__left-rule { opacity: 1; visibility: visible; }
-.nv-s7-card:hover .nv-s7-card__short-rule, .nv-s7-card:focus-visible .nv-s7-card__short-rule, .nv-s7-card.is-active .nv-s7-card__short-rule { opacity: 1; visibility: visible; }
-.nv-s7-card:hover .nv-s7-card__points, .nv-s7-card:focus-visible .nv-s7-card__points, .nv-s7-card.is-active .nv-s7-card__points { opacity: 1; }
-.nv-s7-card:hover .nv-s7-card__result, .nv-s7-card:focus-visible .nv-s7-card__result, .nv-s7-card.is-active .nv-s7-card__result { opacity: 1; }@media (max-width: 1699px) {
+.nv-s7-card:hover .nv-s7-card__left-rule, .nv-s7-card:focus-within .nv-s7-card__left-rule, .nv-s7-card.is-active .nv-s7-card__left-rule { opacity: 1; visibility: visible; }
+.nv-s7-card:hover .nv-s7-card__short-rule, .nv-s7-card:focus-within .nv-s7-card__short-rule, .nv-s7-card.is-active .nv-s7-card__short-rule { opacity: 1; visibility: visible; }
+.nv-s7-card:hover .nv-s7-card__points, .nv-s7-card:focus-within .nv-s7-card__points, .nv-s7-card.is-active .nv-s7-card__points { opacity: 1; }
+.nv-s7-card:hover .nv-s7-card__result, .nv-s7-card:focus-within .nv-s7-card__result, .nv-s7-card.is-active .nv-s7-card__result { opacity: 1; }@media (max-width: 1699px) {
   .nv-s7__cards { grid-template-columns: repeat(2, 720px); column-gap: 48px; }
   .nv-s7-card { left: auto; }
   .nv-s7-card:not(:nth-child(11)) { grid-column: auto; }
@@ -819,7 +821,7 @@ a:active .golden-button,
 @media (prefers-reduced-motion: reduce) {
   .nv-s7-card, .nv-s7-card *, .nv-s7-card::after { transition: none; }
   .nv-s7-card { opacity: 1; transform: none; }
-  .nv-s7-card:hover, .nv-s7-card:focus-visible, .nv-s7-card.is-active { transform: none; }
+  .nv-s7-card:hover, .nv-s7-card:focus-within, .nv-s7-card.is-active { transform: none; }
 }
 @media (max-width: 640px) {
   
@@ -2019,18 +2021,36 @@ canvas.nv-step-viz {
 .nv-about__body { position: relative; }
 .nv-about__intro > .seo-placement { top: 32px; right: 80px; }
 .nv-about__intro > .nv-about__text { width: min(760px, calc(100vw - 420px)); }
-.nv-pack__intro, .nv-pack__subtitle { max-width: calc(100% - 280px); }
-.nv-pack__inner > .seo-placement { top: 92px; }
+.nv-toolbox-grid .seo-placement { position: relative; top: auto; right: auto; margin: 0 auto; width: min(100%, 300px); }
 .downloads-section .section-head { position: relative; }
 .downloads-section .section-head > .seo-placement { top: calc(50% + 48px); left: calc(70.833% - 120px); right: auto; }
 @media (max-width: 900px) {
  .seo-placement { position: relative; top: auto; right: auto; width: 240px; max-width: 100%; }
  .nv-about__intro > .nv-about__text { width: 100%; }
  .nv-about__intro > .seo-placement { top: auto; right: auto; margin-bottom: 12px; }
- .nv-pack__intro, .nv-pack__subtitle { max-width: 100%; }
- .nv-pack__inner > .seo-placement, .downloads-section .section-head > .seo-placement { top: auto; left: auto; right: auto; margin-bottom: 12px; }
+ .downloads-section .section-head > .seo-placement { top: auto; left: auto; right: auto; margin-bottom: 12px; }
 }
 
+
+/* AP-007: vorhandene Projektstart-Sektion und Toolbox-Einstieg. */
+.nv-audit-problems { display: grid; gap: var(--space-2); margin: var(--space-4) 0 0; padding: 0 0 0 var(--space-5); color: var(--color-text-light); font: var(--w-fliesstext) var(--t-fliesstext)/1.5 var(--font-body); }
+.nv-audit-problems li::marker { color: var(--color-gold-light); }
+.nv-toolbox-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: var(--space-5); margin: var(--space-6) auto 0; width: min(100%, 1300px); align-items: start; }
+.nv-toolbox-seo-cta { margin-top: var(--space-4); }
+.nv-toolbox-grid .nv-kfz__card { color: var(--color-text-light); font: var(--w-fliesstext) var(--t-fliesstext)/1.5 var(--font-body); }
+.nv-toolbox-grid h3 { margin: 0 0 var(--space-3); font: var(--w-kartentitel) var(--t-kartentitel)/1.2 var(--font-display); color: var(--color-gold-light); }
+.nv-toolbox-grid p { margin: 0 0 var(--space-4); color: var(--color-text-muted); }
+.nv-toolbox-grid .nv-toolbox-modules { columns: 2; column-gap: var(--space-6); padding: 0 0 0 var(--space-5); margin: 0 0 var(--space-4); }
+.nv-toolbox-modules li strong, .nv-toolbox-modules li span { display: block; }
+.nv-toolbox-modules li span { color: var(--color-text-muted); }
+.nv-s7-group__related { margin: var(--space-4); color: var(--color-gold-light); }
+.nv-s7-group__related a { color: inherit; text-underline-offset: .2em; }
+.nv-s7-group__related a:focus-visible { outline: 2px solid var(--nv-gold-highlight); outline-offset: 4px; }
+.nv-toolbox-modules li { break-inside: avoid; margin: 0 0 var(--space-2); }
+.nv-toolbox-grid .nv-toolbox-example { display: inline-block; color: var(--color-gold-light); text-underline-offset: .2em; }
+.nv-toolbox-grid .nv-toolbox-example:focus-visible { outline: 2px solid var(--nv-gold-highlight); outline-offset: 4px; }
+@media (max-width: 900px) { .nv-toolbox-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 480px) { .nv-toolbox-grid .nv-toolbox-modules { columns: 1; } }
 
 /* ==========================================================================
    CRO: Comparison Table Styles
@@ -2120,7 +2140,9 @@ canvas.nv-step-viz {
         <div class="nv-breadcrumb__menu">
           <a href="detail_warum-nurovelle.html">Warum Nurovelle</a>
           <a href="#prozess-zur-loesung">Prozess</a>
+          <a href="#anwendungsbeispiele">Anwendungsbeispiele</a>
           <a href="#downloads">Downloads</a>
+          <a href="#toolbox">Toolbox</a>
           <a href="#kontakt">Kontakt</a>
           <a href="#faq">FAQ</a>
         </div>
@@ -2150,7 +2172,7 @@ canvas.nv-step-viz {
   <div class="hero-content">
     <p class="hero-kicker">INDIVIDUELLE KI-SYSTEME</p>
 
-    <h1><span class="hero-title-l1">KI-Agenten für echte</span><br />Geschäftsprozesse.</h1>
+    <h1><span class="hero-title-l1">Weniger manuelle Arbeit.</span><br />Intelligentere Geschäftsprozesse.</h1>
 
     <h2>
       <span class="hero-subtitle-l1">Nurovelle automatisiert wiederkehrende Aufgaben, macht Wissen nutzbar</span><br />
@@ -2193,45 +2215,6 @@ canvas.nv-step-viz {
 </div>
 </div>
 
-<section class="nv-about" id="warum-nurovelle" aria-labelledby="warum-nurovelle-title">
-  <div class="nv-about__inner">
-    <div class="nv-about__body">
-      <div class="nv-about__intro">
-        <p class="nv-about__kicker">Warum Nurovelle</p>
-        <h2 class="nv-about__title" id="warum-nurovelle-title">Warum Nurovelle</h2>
-        <p class="nv-about__text nv-about__text--subtitle">
-          KI schafft nur dann echten Nutzen, wenn sie zu den bestehenden
-          Prozessen,<br /> Daten und Systemen eines Unternehmens passt.
-        </p>
-        <p class="nv-about__text nv-about__text--before-bullets">
-          Deshalb beginnt Nurovelle nicht mit einem fertigen Tool, sondern mit der Frage, welcher Ablauf verbessert werden soll und welche technische Lösung dafür tatsächlich sinnvoll ist.
-        </p>
-
-        <ul class="nv-about__bullets">
-          <li><strong>Prozesse zuerst</strong></li>
-          <li><strong>Technologie nach Bedarf</strong></li>
-          <li><strong>Bestehende Systeme einbeziehen</strong></li>
-          <li><strong>Machbarkeit vor Entwicklung</strong></li>
-          <li><strong>Individuelle Umsetzung</strong></li>
-        </ul>
-      </div>
-      <div class="nv-about__mediacol">
-        <figure class="nv-about__media">
-          <picture><source srcset="assets/Fotos/12.webp" type="image/webp" /><img src="assets/Fotos/12.png" alt="Technische Arbeitsumgebung bei der Planung von KI-Systemen" loading="lazy" decoding="async" width="1600" height="1600" /></picture>
-          <span class="nv-about__play"></span>
-        </figure>
-      </div>
-    </div>
-    <div class="nv-about__mini">
-          <div><b>MCP</b><span>Tool- &amp; Datenanbindung</span></div>
-          <div><b>RAG</b><span>Wissenssysteme</span></div>
-          <div><b>Agents</b><span>autonome Workflows</span></div>
-          <div><b>API</b><span>System-Integration</span></div>
-        </div>
-      
-  </div>
-</section>
-
 <section class="nv-section-step" id="ki-projekt-start" aria-labelledby="ki-projekt-start-title">
   <div class="nv-section-step__inner">
     <div class="nv-section-step__content">
@@ -2239,6 +2222,11 @@ canvas.nv-step-viz {
       <h2 id="ki-projekt-start-title">Ihr erstes KI-Projekt</h2>
       <p class="nv-section-step__subtitle">Ob erste Orientierung oder konkrete Projektidee.</p>
       <p>Wir prüfen Prozesse, Daten und technische Voraussetzungen und zeigen den passenden nächsten Schritt.</p>
+      <ul class="nv-audit-problems" aria-label="Typische betriebliche Probleme">
+        <li>Wiederkehrende Aufgaben werden manuell erledigt.</li>
+        <li>Daten liegen in getrennten Systemen und werden mehrfach erfasst.</li>
+        <li>Unternehmenswissen ist über Dokumente und Ablagen verteilt.</li>
+      </ul>
     </div>
 
     <div class="nv-step-ladder" aria-label="Bausteine des ersten KI-Projektschritts">
@@ -2278,19 +2266,7 @@ canvas.nv-step-viz {
       </div>
     </div>
 
-    <div class="nv-section-step__actions">
-      <a class="hero-cta" href="analyse.html" aria-label="Kostenlose Potenzialanalyse starten">
-        <span class="golden-button">
-          <span class="golden-text">Kostenlose Potenzialanalyse</span>
-        </span>
-      </a>
-      <a class="hero-cta hero-cta--outline" href="https://calendly.com/d4sd1ng/30min" target="_blank" rel="noopener" aria-label="Erstgespräch vereinbaren">
-        <span class="golden-button">
-          <svg class="nv-calendly-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#nv-calendly-mark"></use></svg>
-          <span class="golden-text">Erstgespräch vereinbaren</span>
-        </span>
-      </a>
-    </div>
+    
   </div>
 </section>
 
@@ -2366,155 +2342,6 @@ canvas.nv-step-viz {
         </span>
       </a>
     </div>
-  </div>
-</section>
-
-
-<section class="nv-pack" id="pakete" aria-labelledby="nv-pack-title">
-  <div class="nv-pack__inner">
-    <p class="nv-pack__kicker">Pakete</p>
-    <h2 class="nv-pack__title" id="nv-pack-title">Automationspakete.</h2>
-    <p class="nv-pack__subtitle">Für wiederkehrende Abläufe in Betreuung, Handwerk und Büro — drei Pakete mit je vier Funktionen.</p>
-    <p class="nv-pack__intro">Wo sich Abläufe in vielen Betrieben gleichen, muss nichts neu entwickelt werden. Diese drei Pakete bündeln je vier Handgriffe, die im jeweiligen Arbeitsalltag täglich anfallen — in einem Programm, das Ihnen gehört und auf Ihrem eigenen Server läuft. Keine Fremd-Cloud nötig.</p>
-<aside class="seo-placement" data-seo-promo aria-label="Kostenloser SEO-Check">
-  <div class="seo-placement__display"><img src="assets/seo-check-preview-gunmetal.png" alt="" width="1536" height="1024" loading="lazy" decoding="async" />
-  <div class="seo-placement__copy"><strong>Kostenloser SEO-Check</strong><p>SEO-Probleme erkennen.<br />Potenziale entdecken.</p><a class="hero-cta" href="detail_seo.html"><span class="golden-button"><span class="golden-text">Website prüfen</span></span></a></div></div>
-</aside>
-    <div class="nv-pack__grid">
-      <article class="nv-acard nv-pack__card">
-        <p class="nv-acard__eyebrow">Betreuung</p>
-        <h3 class="nv-acard__title">Betreuungspaket</h3>
-        <p class="nv-pack__lead">Für nicht-medizinische Betreuungs- und Alltagsbegleitungsdienste: Dokumentation, Kommunikation und Leistungsnachweise.</p>
-        <div class="nv-pack__prices">
-          <p class="nv-pack__price"><b>799 €</b><span>Einrichtung, einmalig</span></p>
-          <p class="nv-pack__price"><b>69 €</b><span>Servicevertrag je Monat</span></p>
-        </div>
-        <a class="hero-cta" href="paket-betreuung.html" aria-label="Betreuungspaket ansehen">
-          <span class="golden-button">
-            <span class="golden-text">Betreuungspaket ansehen</span>
-          </span>
-        </a>
-        <ul class="nv-pack__features">
-          <li>Betreuungsbericht aus Sprachnachricht</li>
-          <li>Angehörige informieren</li>
-          <li>Verspätung melden</li>
-          <li>Leistungsnachweis prüfen</li>
-        </ul>
-      </article>
-      <article class="nv-acard nv-pack__card">
-        <p class="nv-acard__eyebrow">Handwerk</p>
-        <h3 class="nv-acard__title">Handwerkspaket</h3>
-        <p class="nv-pack__lead">Für Handwerksbetriebe auf der Baustelle: Regieberichte, Material, Abnahmen und Prüffristen.</p>
-        <div class="nv-pack__prices">
-          <p class="nv-pack__price"><b>799 €</b><span>Einrichtung, einmalig</span></p>
-          <p class="nv-pack__price"><b>69 €</b><span>Servicevertrag je Monat</span></p>
-        </div>
-        <a class="hero-cta" href="paket-handwerk.html" aria-label="Handwerkspaket ansehen">
-          <span class="golden-button">
-            <span class="golden-text">Handwerkspaket ansehen</span>
-          </span>
-        </a>
-        <ul class="nv-pack__features">
-          <li>Regiebericht aus Sprachnachricht</li>
-          <li>Material erfassen</li>
-          <li>Abnahme protokollieren</li>
-          <li>Prüffristen überwachen</li>
-        </ul>
-      </article>
-      <article class="nv-acard nv-pack__card">
-        <p class="nv-acard__eyebrow">Büro</p>
-        <h3 class="nv-acard__title">Büropaket</h3>
-        <p class="nv-pack__lead">Für kleine und mittlere Betriebe mit klassischem Büroalltag: Posteingang, Bewertungen, Wissen und Onboarding.</p>
-        <div class="nv-pack__prices">
-          <p class="nv-pack__price"><b>399 €</b><span>Einrichtung, einmalig</span></p>
-          <p class="nv-pack__price"><b>69 €</b><span>Servicevertrag je Monat</span></p>
-        </div>
-        <a class="hero-cta" href="paket-buero.html" aria-label="Büropaket ansehen">
-          <span class="golden-button">
-            <span class="golden-text">Büropaket ansehen</span>
-          </span>
-        </a>
-        <ul class="nv-pack__features">
-          <li>Posteingang sortieren</li>
-          <li>Bewertungen anfragen</li>
-          <li>Internes Wissen auffindbar machen</li>
-          <li>Onboarding-Unterlagen erstellen</li>
-        </ul>
-      </article>
-
-    </div>
-    <!-- CRO: 3-Tier Comparison Table -->
-    <div class="nv-pack__comparison">
-      <table>
-        <thead>
-          <tr>
-            <th>Merkmal</th>
-            <th>Betreuungspaket</th>
-            <th>Handwerkspaket</th>
-            <th>Büropaket</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Einrichtung (einmalig)</td>
-            <td class="price">799 €</td>
-            <td class="price">799 €</td>
-            <td class="price">399 €</td>
-          </tr>
-          <tr>
-            <td>Servicevertrag (monatliche Zahlung; nach 12 Monaten monatlich kündbar)</td>
-            <td class="price">69 €</td>
-            <td class="price">69 €</td>
-            <td class="price">69 €</td>
-          </tr>
-          <tr>
-            <td>Kernfunktionen (je 4 Handgriffe)</td>
-            <td class="check">✓</td>
-            <td class="check">✓</td>
-            <td class="check">✓</td>
-          </tr>
-          <tr>
-            <td>Eigener Server in DE (Ihnen gehört die Software)</td>
-            <td class="check">✓</td>
-            <td class="check">✓</td>
-            <td class="check">✓</td>
-          </tr>
-          <tr>
-            <td>Läuft ohne Servicevertrag weiter</td>
-            <td class="check">✓</td>
-            <td class="check">✓</td>
-            <td class="check">✓</td>
-          </tr>
-          <tr>
-            <td>30 Tage Geld-zurück-Garantie auf Einrichtung</td>
-            <td class="check">✓</td>
-            <td class="check">✓</td>
-            <td class="check">✓</td>
-          </tr>
-          <tr>
-            <td>DSGVO-konform / Keine US-Cloud</td>
-            <td class="check">✓</td>
-            <td class="check">✓</td>
-            <td class="check">✓</td>
-          </tr>
-          <tr>
-            <td>E-Mail-Support (&lt;24h Reaktionszeit)</td>
-            <td class="check">✓</td>
-            <td class="check">✓</td>
-            <td class="check">✓</td>
-          </tr>
-          <tr>
-            <td>Zusatzpaket auf gleicher Installation</td>
-            <td class="small">349 € / 39 € mtl.</td>
-            <td class="small">349 € / 39 € mtl.</td>
-            <td class="small">349 € / 39 € mtl.</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <button id="pp-feedback-trigger" class="hero-cta" type="button"><span class="golden-button"><span class="golden-text">Feedback?</span></span></button>
-    <p class="nv-pack__note">Einführungspreis, gültig für Abschlüsse bis 31.12.2026. Alle Beträge netto zzgl. 19 % MwSt. Der Servicevertrag umfasst Sicherheits- und Funktionsaktualisierungen, Fehlerbehebung und Unterstützung per E-Mail; Mindestlaufzeit 12 Monate, danach monatlich kündbar. Die Software gehört Ihnen und läuft auch ohne Servicevertrag weiter. Nicht enthalten, weil es direkt auf Ihren Namen läuft: der Server (empfohlen 4 Kerne / 8 GB, Standort Deutschland) sowie Versandgebühren Ihres Nachrichtenanbieters. Ein weiteres Paket auf derselben Installation kostet 349 € einmalig und 39 € je Monat.</p>
-
   </div>
 </section>
 
@@ -2626,6 +2453,7 @@ canvas.nv-step-viz {
         </div>
       </article>
         </div>
+        <p class="nv-s7-group__related"><a href="detail_prompt-engineering.html">Prompt Engineering</a></p>
       </details>
       <details class="nv-s7-group" id="loesung-automatisierung">
         <summary class="nv-s7-group__summary">
@@ -2801,6 +2629,7 @@ canvas.nv-step-viz {
         </div>
       </article>
         </div>
+        <p class="nv-s7-group__related"><a href="detail_prozessautomatisierung.html">Grundlagen der Prozessautomatisierung</a></p>
       </details>
       <details class="nv-s7-group" id="loesung-software">
         <summary class="nv-s7-group__summary">
@@ -2877,13 +2706,155 @@ canvas.nv-step-viz {
       <a class="hero-cta" href="#potenzialanalyse">
         <span class="golden-button"><span class="golden-text">Potenzialanalyse starten</span></span>
       </a>
-      <a class="hero-cta" href="#kontakt">
-        <span class="golden-button"><span class="golden-text">Erstgespräch vereinbaren</span></span>
-      </a>
+      
     </div>
   </div>
 </section>
 
+<section class="nv-pack" id="pakete" aria-labelledby="nv-pack-title">
+  <div class="nv-pack__inner">
+    <p class="nv-pack__kicker">Pakete</p>
+    <h2 class="nv-pack__title" id="nv-pack-title">Automationspakete.</h2>
+    <p class="nv-pack__subtitle">Für wiederkehrende Abläufe in Betreuung, Handwerk und Büro — drei Pakete mit je vier Funktionen.</p>
+    <p class="nv-pack__intro">Wo sich Abläufe in vielen Betrieben gleichen, muss nichts neu entwickelt werden. Diese drei Pakete bündeln je vier Handgriffe, die im jeweiligen Arbeitsalltag täglich anfallen — in einem Programm, das Ihnen gehört und auf Ihrem eigenen Server läuft. Keine Fremd-Cloud nötig.</p>
+
+    <div class="nv-pack__grid">
+      <article class="nv-acard nv-pack__card">
+        <p class="nv-acard__eyebrow">Betreuung</p>
+        <h3 class="nv-acard__title">Betreuungspaket</h3>
+        <p class="nv-pack__lead">Für nicht-medizinische Betreuungs- und Alltagsbegleitungsdienste: Dokumentation, Kommunikation und Leistungsnachweise.</p>
+        <div class="nv-pack__prices">
+          <p class="nv-pack__price"><b>799 €</b><span>Einrichtung, einmalig</span></p>
+          <p class="nv-pack__price"><b>69 €</b><span>Servicevertrag je Monat</span></p>
+        </div>
+        <a class="hero-cta" href="paket-betreuung.html" aria-label="Betreuungspaket ansehen">
+          <span class="golden-button">
+            <span class="golden-text">Betreuungspaket ansehen</span>
+          </span>
+        </a>
+        <ul class="nv-pack__features">
+          <li>Betreuungsbericht aus Sprachnachricht</li>
+          <li>Angehörige informieren</li>
+          <li>Verspätung melden</li>
+          <li>Leistungsnachweis prüfen</li>
+        </ul>
+      </article>
+      <article class="nv-acard nv-pack__card">
+        <p class="nv-acard__eyebrow">Handwerk</p>
+        <h3 class="nv-acard__title">Handwerkspaket</h3>
+        <p class="nv-pack__lead">Für Handwerksbetriebe auf der Baustelle: Regieberichte, Material, Abnahmen und Prüffristen.</p>
+        <div class="nv-pack__prices">
+          <p class="nv-pack__price"><b>799 €</b><span>Einrichtung, einmalig</span></p>
+          <p class="nv-pack__price"><b>69 €</b><span>Servicevertrag je Monat</span></p>
+        </div>
+        <a class="hero-cta" href="paket-handwerk.html" aria-label="Handwerkspaket ansehen">
+          <span class="golden-button">
+            <span class="golden-text">Handwerkspaket ansehen</span>
+          </span>
+        </a>
+        <ul class="nv-pack__features">
+          <li>Regiebericht aus Sprachnachricht</li>
+          <li>Material erfassen</li>
+          <li>Abnahme protokollieren</li>
+          <li>Prüffristen überwachen</li>
+        </ul>
+      </article>
+      <article class="nv-acard nv-pack__card">
+        <p class="nv-acard__eyebrow">Büro</p>
+        <h3 class="nv-acard__title">Büropaket</h3>
+        <p class="nv-pack__lead">Für kleine und mittlere Betriebe mit klassischem Büroalltag: Posteingang, Bewertungen, Wissen und Onboarding.</p>
+        <div class="nv-pack__prices">
+          <p class="nv-pack__price"><b>399 €</b><span>Einrichtung, einmalig</span></p>
+          <p class="nv-pack__price"><b>69 €</b><span>Servicevertrag je Monat</span></p>
+        </div>
+        <a class="hero-cta" href="paket-buero.html" aria-label="Büropaket ansehen">
+          <span class="golden-button">
+            <span class="golden-text">Büropaket ansehen</span>
+          </span>
+        </a>
+        <ul class="nv-pack__features">
+          <li>Posteingang sortieren</li>
+          <li>Bewertungen anfragen</li>
+          <li>Internes Wissen auffindbar machen</li>
+          <li>Onboarding-Unterlagen erstellen</li>
+        </ul>
+      </article>
+
+    </div>
+    <!-- CRO: 3-Tier Comparison Table -->
+    <div class="nv-pack__comparison">
+      <table>
+        <thead>
+          <tr>
+            <th>Merkmal</th>
+            <th>Betreuungspaket</th>
+            <th>Handwerkspaket</th>
+            <th>Büropaket</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Einrichtung (einmalig)</td>
+            <td class="price">799 €</td>
+            <td class="price">799 €</td>
+            <td class="price">399 €</td>
+          </tr>
+          <tr>
+            <td>Servicevertrag (monatliche Zahlung; nach 12 Monaten monatlich kündbar)</td>
+            <td class="price">69 €</td>
+            <td class="price">69 €</td>
+            <td class="price">69 €</td>
+          </tr>
+          <tr>
+            <td>Kernfunktionen (je 4 Handgriffe)</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+          </tr>
+          <tr>
+            <td>Eigener Server in DE (Ihnen gehört die Software)</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+          </tr>
+          <tr>
+            <td>Läuft ohne Servicevertrag weiter</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+          </tr>
+          <tr>
+            <td>30 Tage Geld-zurück-Garantie auf Einrichtung</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+          </tr>
+          <tr>
+            <td>DSGVO-konform / Keine US-Cloud</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+          </tr>
+          <tr>
+            <td>E-Mail-Support (&lt;24h Reaktionszeit)</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+          </tr>
+          <tr>
+            <td>Zusatzpaket auf gleicher Installation</td>
+            <td class="small">349 € / 39 € mtl.</td>
+            <td class="small">349 € / 39 € mtl.</td>
+            <td class="small">349 € / 39 € mtl.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <button id="pp-feedback-trigger" class="hero-cta" type="button"><span class="golden-button"><span class="golden-text">Feedback?</span></span></button>
+    <p class="nv-pack__note">Einführungspreis, gültig für Abschlüsse bis 31.12.2026. Alle Beträge netto zzgl. 19 % MwSt. Der Servicevertrag umfasst Sicherheits- und Funktionsaktualisierungen, Fehlerbehebung und Unterstützung per E-Mail; Mindestlaufzeit 12 Monate, danach monatlich kündbar. Die Software gehört Ihnen und läuft auch ohne Servicevertrag weiter. Nicht enthalten, weil es direkt auf Ihren Namen läuft: der Server (empfohlen 4 Kerne / 8 GB, Standort Deutschland) sowie Versandgebühren Ihres Nachrichtenanbieters. Ein weiteres Paket auf derselben Installation kostet 349 € einmalig und 39 € je Monat.</p>
+
+  </div>
+</section>
 
 <section class="nv-kfz nv-kfz--teaser" id="anwendungsbeispiele" aria-labelledby="kfz-teaser-title">
   <div class="nv-kfz__inner">
@@ -2916,6 +2887,577 @@ canvas.nv-step-viz {
     </div>
   </div>
 </section>
+
+<section
+      class="nv-process"
+      id="prozess-zur-loesung"
+      aria-labelledby="prozess-title"
+    >
+      <div class="nv-process__inner">
+        <header class="nv-process__head">
+          <p class="nv-process__kicker">ABLAUF</p>
+          <h2 class="nv-process__title" id="prozess-title">
+            Vom Geschäftsprozess<br>zur KI-Lösung
+          </h2>
+          <p class="nv-process__subtitle">
+            Sechs Schritte von der Aufgabe bis zum laufenden System.
+          </p>
+          <p class="nv-process__intro">
+            Von der Prozessaufnahme bis zur Umsetzung schafft jeder Schritt
+            Klarheit über Nutzen, Daten, Schnittstellen und technische
+            Machbarkeit.
+          </p>
+        </header>
+        <ol class="nv-process__steps">
+          <li class="nv-process__step">
+            <div class="nv-process__visual">
+              <picture><source srcset="assets/Module/Ablauf/aufgabe_erfassen.webp" type="image/webp" /><img
+                class="nv-process__module"
+                src="assets/Module/Ablauf/aufgabe_erfassen.png"
+                alt="Aufgabe erfassen"
+                aria-hidden="true"
+              loading="eager" decoding="async" width="524" height="578" /></picture><img
+                class="nv-process__base"
+                src="assets/Module/sockel.png"
+                alt=""
+                aria-hidden="true"
+              loading="eager" decoding="async" width="1067" height="759" />
+            </div>
+            <h3>Aufgabe erfassen</h3>
+          </li>
+          <li class="nv-process__step">
+            <div class="nv-process__visual">
+              <img
+                class="nv-process__module"
+                src="assets/Module/Ablauf/ki_potential.png"
+                alt="KI-Potenzial bewerten"
+                aria-hidden="true"
+              loading="eager" decoding="async" width="730" height="697" /><img
+                class="nv-process__base"
+                src="assets/Module/sockel.png"
+                alt=""
+                aria-hidden="true"
+              loading="eager" decoding="async" width="1067" height="759" />
+            </div>
+            <h3>KI-Potenzial bewerten</h3>
+          </li>
+          <li class="nv-process__step">
+            <div class="nv-process__visual">
+              <picture><source srcset="assets/Module/Ablauf/daten_prüfen1.webp" type="image/webp" /><img
+                class="nv-process__module"
+                src="assets/Module/Ablauf/daten_prüfen1.png"
+                alt="Daten prüfen"
+                aria-hidden="true"
+              loading="eager" decoding="async" width="658" height="595" /></picture><img
+                class="nv-process__base"
+                src="assets/Module/sockel.png"
+                alt=""
+                aria-hidden="true"
+              loading="eager" decoding="async" width="1067" height="759" />
+            </div>
+            <h3>Daten prüfen</h3>
+          </li>
+          <li class="nv-process__step">
+            <div class="nv-process__visual">
+              <picture><source srcset="assets/Module/Ablauf/Prozesse_planen.webp" type="image/webp" /><img
+                class="nv-process__module"
+                src="assets/Module/Ablauf/Prozesse_planen.png"
+                alt="Prozess modellieren"
+                aria-hidden="true"
+              loading="eager" decoding="async" width="506" height="673" /></picture><img
+                class="nv-process__base"
+                src="assets/Module/sockel.png"
+                alt=""
+                aria-hidden="true"
+              loading="eager" decoding="async" width="1067" height="759" />
+            </div>
+            <h3>Prozess modellieren</h3>
+          </li>
+          <li class="nv-process__step">
+            <div class="nv-process__visual">
+              <picture><source srcset="assets/Module/Ablauf/lösung_wählen.webp" type="image/webp" /><img
+                class="nv-process__module"
+                src="assets/Module/Ablauf/lösung_wählen.png"
+                alt="Lösung auswählen"
+                aria-hidden="true"
+              loading="eager" decoding="async" width="620" height="507" /></picture><img
+                class="nv-process__base"
+                src="assets/Module/sockel.png"
+                alt=""
+                aria-hidden="true"
+              loading="eager" decoding="async" width="1067" height="759" />
+            </div>
+            <h3>Lösung auswählen</h3>
+          </li>
+          <li class="nv-process__step">
+            <div class="nv-process__visual">
+              <img
+                class="nv-process__module"
+                src="assets/Module/Ablauf/umsetzung_struturieren.png"
+                alt="Umsetzung strukturieren"
+                aria-hidden="true"
+              loading="eager" decoding="async" width="594" height="635" /><img
+                class="nv-process__base"
+                src="assets/Module/sockel.png"
+                alt=""
+                aria-hidden="true"
+              loading="eager" decoding="async" width="1067" height="759" />
+            </div>
+            <h3>Umsetzung strukturieren</h3>
+          </li>
+        </ol>
+        <div class="nv-process__actions">
+          <a class="hero-cta" href="analyse.html" aria-label="Kostenlose Potenzialanalyse starten">
+            <span class="golden-button">
+              <span class="golden-text">Kostenlose Potenzialanalyse</span>
+            </span>
+          </a>
+          
+        </div>
+      
+      </div>
+    </section>
+
+<section class="nv-about" id="warum-nurovelle" aria-labelledby="warum-nurovelle-title">
+  <div class="nv-about__inner">
+    <div class="nv-about__body">
+      <div class="nv-about__intro">
+        <p class="nv-about__kicker">Warum Nurovelle</p>
+        <h2 class="nv-about__title" id="warum-nurovelle-title">Warum Nurovelle</h2>
+        <p class="nv-about__text nv-about__text--subtitle">
+          KI schafft nur dann echten Nutzen, wenn sie zu den bestehenden
+          Prozessen,<br /> Daten und Systemen eines Unternehmens passt.
+        </p>
+        <p class="nv-about__text nv-about__text--before-bullets">
+          Deshalb beginnt Nurovelle nicht mit einem fertigen Tool, sondern mit der Frage, welcher Ablauf verbessert werden soll und welche technische Lösung dafür tatsächlich sinnvoll ist.
+        </p>
+
+        <ul class="nv-about__bullets">
+          <li><strong>Prozesse zuerst</strong></li>
+          <li><strong>Technologie nach Bedarf</strong></li>
+          <li><strong>Bestehende Systeme einbeziehen</strong></li>
+          <li><strong>Machbarkeit vor Entwicklung</strong></li>
+          <li><strong>Individuelle Umsetzung</strong></li>
+        </ul>
+      </div>
+      <div class="nv-about__mediacol">
+        <figure class="nv-about__media">
+          <picture><source srcset="assets/Fotos/12.webp" type="image/webp" /><img src="assets/Fotos/12.png" alt="Technische Arbeitsumgebung bei der Planung von KI-Systemen" loading="lazy" decoding="async" width="1600" height="1600" /></picture>
+          <span class="nv-about__play"></span>
+        </figure>
+      </div>
+    </div>
+    <div class="nv-about__mini">
+          <div><b>MCP</b><span>Tool- &amp; Datenanbindung</span></div>
+          <div><b>RAG</b><span>Wissenssysteme</span></div>
+          <div><b>Agents</b><span>autonome Workflows</span></div>
+          <div><b>API</b><span>System-Integration</span></div>
+        </div>
+      
+  </div>
+</section>
+
+<section
+      class="section downloads-section"
+      id="downloads"
+      aria-labelledby="downloads-title"
+    >
+      <div class="section-inner">
+        <div class="section-head">
+          <div class="kicker">WISSEN FÜR DIE PRAXIS</div>
+          <h2 class="section-title" id="downloads-title">
+            Downloads für Ihre <span class="gold">KI-Projekte</span>
+          </h2>
+          <p class="downloads-section__subtitle">
+            Drei Dokumente zum Mitnehmen, ein Tool zum direkten Ausfüllen.
+          </p>
+          <p class="section-text">
+            Praxisnahe Guides, Checklisten und Vorlagen unterstützen Sie bei der
+            Bewertung und Umsetzung von KI- und Automatisierungspotenzialen.
+          </p>
+
+        </div>
+
+        <div class="download-display">
+          <div class="download-display__header">
+            <span>NUROVELLE DOWNLOAD-BIBLIOTHEK</span><span>3 DOKUMENTE · 1 TOOL</span>
+          </div>
+          <div class="download-display__grid">
+            <article class="download-item">
+              <div class="download-item__type">
+                <picture><source srcset="assets/dokument_icons/pdf.webp" type="image/webp" /><img
+                  src="assets/dokument_icons/pdf.png"
+                  alt="PDF-Dokument"
+                  aria-hidden="true"
+                loading="lazy" decoding="async" width="500" height="500" /></picture>
+              </div>
+              <div class="download-item__content">
+                <h3>Case Study KI-Automatisierung</h3>
+                <p>Modellhaftes Szenario: Ausgangslage, Lösungsweg und Beispielergebnisse, keine gemessenen Kundenergebnisse.</p>
+              </div>
+              <a
+                class="download-button"
+                data-available="true"
+                href="assets/downloads/CASE_STUDY_KI_AUTOMATISIERUNG_NUROVELLE_FINAL.pdf"
+                download
+                ><span class="download-button__idle"
+                  >Download</span
+                ><span class="download-button__success"
+                  >Danke – Download startet</span
+                ><span class="download-button__error"
+                  >Download fehlgeschlagen – erneut versuchen</span
+                ></a
+              >
+            </article>
+
+            <article class="download-item">
+              <div class="download-item__type">
+                <picture><source srcset="assets/dokument_icons/pdf.webp" type="image/webp" /><img
+                  src="assets/dokument_icons/pdf.png"
+                  alt="PDF-Dokument"
+                  aria-hidden="true"
+                loading="lazy" decoding="async" width="500" height="500" /></picture>
+              </div>
+              <div class="download-item__content">
+                <h3>ROI-Guide für KI-Automatisierung</h3>
+                <p>Formel, Schnellrechner und Priorisierungsmatrix zur Bewertung von Aufwand, Nutzen und ROI.</p>
+              </div>
+              <a
+                class="download-button"
+                data-available="true"
+                href="assets/downloads/ROI_GUIDE_KI_AUTOMATISIERUNG_NUROVELLE_Formatvorlagen_FINAL.pdf"
+                download
+                ><span class="download-button__idle"
+                  >Download</span
+                ><span class="download-button__success"
+                  >Danke – Download startet</span
+                ><span class="download-button__error"
+                  >Download fehlgeschlagen – erneut versuchen</span
+                ></a
+              >
+            </article>
+
+            <article class="download-item">
+              <div class="download-item__type">
+                <picture><source srcset="assets/dokument_icons/pdf.webp" type="image/webp" /><img
+                  src="assets/dokument_icons/pdf.png"
+                  alt="PDF-Dokument"
+                  aria-hidden="true"
+                loading="lazy" decoding="async" width="500" height="500" /></picture>
+              </div>
+              <div class="download-item__content">
+                <h3>Prompt Guide</h3>
+                <p>Praxistaugliche Prompts für präzisere KI-Ergebnisse.</p>
+              </div>
+              <a
+                class="download-button"
+                data-available="false"
+                href="assets/downloads/prompt_guide.pdf"
+                download
+                ><span class="download-button__idle"
+                  >Download</span
+                ><span class="download-button__success"
+                  >Danke – Download startet</span
+                ><span class="download-button__error"
+                  >Download fehlgeschlagen – erneut versuchen</span
+                ></a
+              >
+            </article>
+
+            <article class="download-item">
+              <div class="download-item__type">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                  <rect x="6" y="3" width="20" height="26" rx="2.4" stroke="currentColor" stroke-width="1.6"/>
+                  <path d="M11 3.5h10v3a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 11 6.5v-3Z" fill="currentColor" opacity="0.35"/>
+                  <path d="M10.5 14l2 2 3.5-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M17.5 14.5h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                  <path d="M10.5 20.5l2 2 3.5-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M17.5 21h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="download-item__content">
+                <h3>Checkliste KI-Potenziale</h3>
+                <p>5 Bereiche, 50 Prüfpunkte – direkt online ausfüllen und sofort auswerten.</p>
+              </div>
+              <button
+                type="button"
+                class="nv-checklist-open"
+                id="nvChecklistOpen"
+                aria-haspopup="dialog"
+                aria-controls="nvChecklistOverlay"
+                >Jetzt ausfüllen</button
+              >
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<div class="nv-checklist-overlay" id="nvChecklistOverlay" hidden>
+  <div class="nv-checklist-overlay__backdrop" data-nv-checklist-close></div>
+  <div class="nv-checklist-modal" role="dialog" aria-modal="true" aria-labelledby="nvChecklistTitle">
+    <button type="button" class="nv-checklist-modal__close" data-nv-checklist-close aria-label="Schließen">&times;</button>
+    <div class="nv-checklist-modal__head">
+      <p class="nv-checklist-modal__kicker">KI-Potenzial-Check</p>
+      <h3 id="nvChecklistTitle">Checkliste KI-Potenziale</h3>
+      <p class="nv-checklist-modal__intro">
+        Kreuzen Sie jede Aussage an, die auf Ihr Unternehmen zutrifft. Die Auswertung
+        aktualisiert sich sofort. Ihre Angaben werden nur lokal in Ihrem Browser
+        gespeichert und nicht übertragen.
+      </p>
+    </div>
+    <div id="nvChecklistBody"></div>
+    <div class="nv-checklist-modal__result">
+      <div class="nv-checklist-result__score">
+        <span class="nv-checklist-result__value" id="nvChecklistScore">0</span>
+        <span class="nv-checklist-result__max">/ 50 Punkte</span>
+      </div>
+      <p class="nv-checklist-result__label" id="nvChecklistLabel">Digitale Grundlagen vorhanden</p>
+      <p class="nv-checklist-result__desc" id="nvChecklistDesc"></p>
+      <ul class="nv-checklist-result__insights" id="nvChecklistInsights"></ul>
+      <a class="nv-checklist-result__cta golden-button" href="analyse.html">
+        <span class="golden-text">Kostenlose KI-Potenzialanalyse starten</span>
+      </a>
+      <p class="nv-checklist-result__note">
+        Richtwert auf Basis Ihrer Angaben – kein verbindliches Ergebnis.
+      </p>
+    </div>
+  </div>
+</div>
+
+<section class="nv-resource-section" id="toolbox" aria-labelledby="toolbox-title">
+  <div class="nv-resource-section__inner">
+    <header class="nv-resource-section__head">
+      <p class="nv-resource-section__kicker">Werkzeuge</p>
+      <h2 class="nv-resource-section__title" id="toolbox-title">Nurovelle Toolbox</h2>
+      <p class="nv-resource-section__subtitle">Eigenständige Werkzeuge für konkrete Aufgaben im Unternehmen.</p>
+    </header>
+    <div class="nv-toolbox-grid">
+      <article class="nv-kfz__card">
+        <h3>SEO Toolbox</h3>
+        <p>Website auf SEO-Probleme und Verbesserungspotenziale prüfen.</p>
+        <aside class="seo-placement" data-seo-promo aria-label="Kostenloser SEO-Check">
+  <div class="seo-placement__display"><img src="assets/seo-check-preview-gunmetal.png" alt="" width="1536" height="1024" loading="lazy" decoding="async" />
+  <div class="seo-placement__copy"><strong>Kostenloser SEO-Check</strong><p>SEO-Probleme erkennen.<br />Potenziale entdecken.</p></div></div>
+</aside>
+        <a class="hero-cta nv-toolbox-seo-cta" href="detail_seo.html"><span class="golden-button"><span class="golden-text">SEO Toolbox öffnen</span></span></a>
+      </article>
+      <article class="nv-kfz__card">
+        <h3>Business Toolbox</h3>
+        <p>In Entwicklung: neun eigenständige Module. Die folgenden Werkzeuge beschreiben den geplanten Funktionsumfang, keine öffentlich freigegebenen Anwendungen.</p>
+        <ol class="nv-toolbox-modules">
+          <li><strong>Angebotsgenerator</strong><span>Positionen und Preise → Angebotsentwurf</span></li>
+          <li><strong>Dokumentenanalyse</strong><span>Dokument und Frage → strukturierte Befunde</span></li>
+          <li><strong>Checklisten-Generator</strong><span>Prozessbeschreibung → Prüfschritte</span></li>
+          <li><strong>Wissensassistent</strong><span>Freigegebene Dokumente → Antworten mit Quellen</span></li>
+          <li><strong>Lead-Qualifizierung</strong><span>Anfrage und Kriterien → nachvollziehbare Bewertung</span></li>
+          <li><strong>Reklamationsassistent</strong><span>Reklamation und Regeln → Antwortentwurf</span></li>
+          <li><strong>Automatisierungsrechner</strong><span>Zeit und Kosten → Wirtschaftlichkeitsmodell</span></li>
+          <li><strong>Prozesskostenrechner</strong><span>Arbeitsschritte → Aufwand und Prozesskosten</span></li>
+          <li><strong>Automatisierungsberater</strong><span>Prozess und Systeme → Umsetzungsvorschläge</span></li>
+        </ol>
+        <a class="nv-toolbox-example" href="#anwendungsbeispiele">Illustratives Kfz-Anwendungsbeispiel ansehen</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="nv-resource-section" id="faq" aria-labelledby="faq-title">
+      <div class="nv-resource-section__inner">
+        <header class="nv-resource-section__head">
+          <p class="nv-resource-section__kicker">HÄUFIGE FRAGEN</p>
+          <h2 class="nv-resource-section__title" id="faq-title">
+            Fragen zu KI-Projekten und Zusammenarbeit
+          </h2>
+          <p class="nv-resource-section__subtitle">
+            Was Kunden vor dem ersten Projekt wissen wollen.
+          </p>
+          <p class="nv-resource-section__intro">
+            Die wichtigsten Fragen zur Potenzialanalyse, Umsetzung und zum
+            Umgang mit Daten.
+          </p>
+        </header>
+        <div class="nv-faq-layout">
+          <div class="nv-faq-grid">
+          <div class="nv-faq-col">
+            <details class="nv-faq-item">
+                          <summary class="golden-button">
+                            Muss ich bereits eine konkrete KI-Idee haben?
+                          </summary>
+                          <p>
+                            Nein. Die Potenzialanalyse eignet sich auch dann, wenn zunächst
+                            nur ein zeitaufwendiger oder fehleranfälliger Prozess bekannt
+                            ist. Gemeinsam wird geprüft, ob KI, Automatisierung, Software
+                            oder eine andere Prozessverbesserung sinnvoll ist.
+                          </p>
+                        </details>
+            <details class="nv-faq-item">
+                          <summary class="golden-button">
+                            Für welche Unternehmen eignet sich das Angebot?
+                          </summary>
+                          <p>
+                            Das Angebot richtet sich an Unternehmen, die wiederkehrende
+                            Abläufe verbessern, Informationen schneller nutzbar machen oder
+                            bestehende Systeme sinnvoll verbinden möchten. Entscheidend ist
+                            nicht die Unternehmensgröße, sondern ein klar abgrenzbarer
+                            Prozess oder konkreter Verbesserungsbedarf.
+                          </p>
+                        </details>
+            <details class="nv-faq-item">
+                          <summary class="golden-button">
+                            Können bestehende Systeme angebunden werden?
+                          </summary>
+                          <p>
+                            Grundsätzlich ja, sofern geeignete Schnittstellen, Datenzugriffe
+                            oder technische Integrationsmöglichkeiten vorhanden sind. Vor
+                            der Umsetzung wird geprüft, welche Systeme beteiligt sind und
+                            welche Anbindung realistisch und sicher möglich ist.
+                          </p>
+                        </details>
+            <details class="nv-faq-item">
+                          <summary class="golden-button">
+                            Wie lange dauert die Umsetzung?
+                          </summary>
+                          <p>
+                            Das hängt vom Umfang, der Datenlage, den beteiligten Systemen
+                            und dem Integrationsaufwand ab. Eine klar abgegrenzte
+                            Automatisierung kann deutlich schneller umgesetzt werden als ein
+                            komplexes System mit mehreren Schnittstellen und
+                            Freigabeprozessen.
+                          </p>
+                        </details>
+          </div>
+          <div class="nv-faq-col">
+            <details class="nv-faq-item">
+                          <summary class="golden-button">
+                            Was wird bei der KI-Potenzialanalyse geprüft?
+                          </summary>
+                          <p>
+                            Geprüft werden der aktuelle Ablauf, beteiligte Systeme und
+                            Datenquellen, manuelle Übergaben, wiederkehrende Aufgaben sowie
+                            der mögliche Nutzen einer technischen Lösung. Daraus entsteht
+                            eine erste Einordnung von Aufwand, Priorität und sinnvollem
+                            nächsten Schritt.
+                          </p>
+                        </details>
+            <details class="nv-faq-item">
+                          <summary class="golden-button">
+                            Entwickelt Nurovelle auch individuelle Lösungen?
+                          </summary>
+                          <p>
+                            Ja. Lösungen werden an den jeweiligen Prozess, die vorhandenen
+                            Systeme und die technischen Anforderungen angepasst. Dazu können
+                            KI-Agenten, Automatisierungen, Wissenssysteme, Schnittstellen
+                            oder individuelle Software gehören.
+                          </p>
+                        </details>
+            <details class="nv-faq-item">
+                          <summary class="golden-button">
+                            Wie läuft ein typisches Projekt ab?
+                          </summary>
+                          <p>
+                            Zu Beginn werden Aufgabe, Ziel, Datenlage und bestehende Abläufe
+                            geklärt. Danach folgen technische Prüfung, Auswahl des passenden
+                            Lösungstyps, Umsetzungsplanung, Entwicklung, Tests und die
+                            kontrollierte Einführung in den bestehenden Prozess.
+                          </p>
+                        </details>
+            <details class="nv-faq-item">
+                          <summary class="golden-button">
+                            Was passiert nach dem Absenden des Formulars?
+                          </summary>
+                          <p>
+                            Die Angaben werden geprüft und strukturiert eingeordnet.
+                            Anschließend erhalten Sie eine erste Rückmeldung zum möglichen
+                            Einsatzbereich, zu offenen Voraussetzungen und zum sinnvollsten
+                            nächsten Schritt. Falls weitere Informationen erforderlich sind,
+                            werden diese gezielt abgefragt.
+                          </p>
+                        </details>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+<section class="nv-contact" id="kontakt" aria-labelledby="kontakt-title">
+      <div class="nv-contact__inner">
+        <header class="nv-contact__head">
+          <p class="nv-contact__kicker">Kontakt</p>
+          <h2 class="nv-contact__title" id="kontakt-title">
+            Lassen Sie uns über Ihren nächsten Schritt sprechen
+          </h2>
+          <p class="nv-contact__subtitle">
+            Direkter Draht statt Formularschleife.
+          </p>
+          <p class="nv-contact__intro">
+            Ob erste Orientierung oder konkrete Projektidee: In einem
+            unverbindlichen Gespräch klären wir, worum es geht, welche
+            Voraussetzungen bereits vorhanden sind und welcher nächste Schritt
+            sinnvoll ist.
+          </p>
+        </header>
+        <div class="nv-contact__grid">
+          <article class="nv-contact__portrait">
+            <figure class="nv-contact__portrait-frame">
+              <picture>
+                <source srcset="assets/images/contact.png" type="image/png" />
+                <img
+                class="nv-contact__portrait-image"
+                src="assets/images/contact.png"
+                alt="Portrait von Tino Schneider"
+                loading="eager" decoding="async" width="342" height="456" />
+              </picture>
+            </figure>
+            <h3>Tino Schneider</h3>
+            <p>Nurovelle</p>
+            <div class="nv-contact__socials" aria-label="Social Media">
+              <span class="nv-contact__social" role="img" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.4 8.65 22 10.9 22 14.2V21h-4v-6c0-1.43-.03-3.27-2-3.27-2 0-2.3 1.56-2.3 3.17V21H9z"/></svg>
+              </span>
+              <span class="nv-contact__social" role="img" aria-label="YouTube">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12s0-3.2-.4-4.7a2.5 2.5 0 0 0-1.75-1.75C19.3 5.2 12 5.2 12 5.2s-7.3 0-8.85.35A2.5 2.5 0 0 0 1.4 7.3C1 8.8 1 12 1 12s0 3.2.4 4.7a2.5 2.5 0 0 0 1.75 1.75C4.7 18.8 12 18.8 12 18.8s7.3 0 8.85-.35A2.5 2.5 0 0 0 22.6 16.7C23 15.2 23 12 23 12zM9.75 15.02V8.98L15.5 12z"/></svg>
+              </span>
+              <span class="nv-contact__social" role="img" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.42.56.22.96.48 1.38.9.42.42.68.82.9 1.38.17.42.37 1.06.42 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.42 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.17-1.06.37-2.23.42-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.42a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.17-.42-.37-1.06-.42-2.23C2.21 15.58 2.2 15.2 2.2 12s.01-3.58.07-4.85c.05-1.17.25-1.8.42-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.17 1.06-.37 2.23-.42C8.42 2.21 8.8 2.2 12 2.2zm0 3.05A6.75 6.75 0 1 0 18.75 12 6.75 6.75 0 0 0 12 5.25zm0 11.13A4.38 4.38 0 1 1 16.38 12 4.38 4.38 0 0 1 12 16.38zm6.99-11.4a1.58 1.58 0 1 1-1.57-1.58 1.58 1.58 0 0 1 1.57 1.58z"/></svg>
+              </span>
+              <span class="nv-contact__social" role="img" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.5a10.5 10.5 0 0 0-3.32 20.47c.53.1.72-.23.72-.5v-1.9c-2.93.64-3.55-1.24-3.55-1.24-.48-1.22-1.17-1.55-1.17-1.55-.96-.65.07-.64.07-.64 1.06.08 1.62 1.09 1.62 1.09.94 1.6 2.46 1.14 3.06.87.1-.68.37-1.14.67-1.4-2.34-.27-4.8-1.17-4.8-5.2 0-1.15.4-2.09 1.08-2.83-.1-.27-.47-1.34.1-2.8 0 0 .88-.28 2.88 1.08a10 10 0 0 1 5.24 0c2-1.36 2.88-1.08 2.88-1.08.57 1.46.2 2.53.1 2.8.68.74 1.08 1.68 1.08 2.83 0 4.04-2.47 4.93-4.82 5.19.38.33.72.98.72 1.98v2.93c0 .28.19.61.73.5A10.5 10.5 0 0 0 12 1.5z"/></svg>
+              </span>
+            </div>
+            <ul>
+              <li>
+                <strong>E-Mail</strong
+                ><a class="nv-mail" href="mailto:mail@nurovelle.de">mail@nurovelle.de</a>
+              </li>
+              <li>
+                <strong>Standort</strong><span>Marburg, Deutschland</span>
+              </li>
+            </ul>
+          </article>
+          <article class="nv-contact__card">
+            <h3>Unverbindliches Erstgespräch</h3>
+            <p>
+              Sie möchten einen Prozess prüfen, eine konkrete KI-Idee einordnen
+              oder herausfinden, welche Lösung zu Ihrer Ausgangslage passt?
+            </p>
+            <p>
+              Wir besprechen den aktuellen Stand, die wichtigsten Anforderungen
+              und mögliche nächste Schritte – klar, strukturiert und ohne
+              Verkaufsdruck.
+            </p>
+            <a class="hero-cta nv-contact__cta" href="https://calendly.com/d4sd1ng/30min" target="_blank" rel="noopener">
+              <span class="golden-button">
+                <svg class="nv-calendly-icon" aria-hidden="true">
+                  <use href="#nv-calendly-mark"></use>
+                </svg>
+                <span class="golden-text">Erstgespräch vereinbaren</span>
+              </span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
 
 <section class="nv-analyse" id="potenzialanalyse" aria-labelledby="nv-analyse-title">
   <div class="nv-analyse__inner">
@@ -3136,507 +3678,6 @@ canvas.nv-step-viz {
 
   </div>
 </section>
-
-<section
-      class="nv-process"
-      id="prozess-zur-loesung"
-      aria-labelledby="prozess-title"
-    >
-      <div class="nv-process__inner">
-        <header class="nv-process__head">
-          <p class="nv-process__kicker">ABLAUF</p>
-          <h2 class="nv-process__title" id="prozess-title">
-            Vom Geschäftsprozess<br>zur KI-Lösung
-          </h2>
-          <p class="nv-process__subtitle">
-            Sechs Schritte von der Aufgabe bis zum laufenden System.
-          </p>
-          <p class="nv-process__intro">
-            Von der Prozessaufnahme bis zur Umsetzung schafft jeder Schritt
-            Klarheit über Nutzen, Daten, Schnittstellen und technische
-            Machbarkeit.
-          </p>
-        </header>
-        <ol class="nv-process__steps">
-          <li class="nv-process__step">
-            <div class="nv-process__visual">
-              <picture><source srcset="assets/Module/Ablauf/aufgabe_erfassen.webp" type="image/webp" /><img
-                class="nv-process__module"
-                src="assets/Module/Ablauf/aufgabe_erfassen.png"
-                alt="Aufgabe erfassen"
-                aria-hidden="true"
-              loading="eager" decoding="async" width="524" height="578" /></picture><img
-                class="nv-process__base"
-                src="assets/Module/sockel.png"
-                alt=""
-                aria-hidden="true"
-              loading="eager" decoding="async" width="1067" height="759" />
-            </div>
-            <h3>Aufgabe erfassen</h3>
-          </li>
-          <li class="nv-process__step">
-            <div class="nv-process__visual">
-              <img
-                class="nv-process__module"
-                src="assets/Module/Ablauf/ki_potential.png"
-                alt="KI-Potenzial bewerten"
-                aria-hidden="true"
-              loading="eager" decoding="async" width="730" height="697" /><img
-                class="nv-process__base"
-                src="assets/Module/sockel.png"
-                alt=""
-                aria-hidden="true"
-              loading="eager" decoding="async" width="1067" height="759" />
-            </div>
-            <h3>KI-Potenzial bewerten</h3>
-          </li>
-          <li class="nv-process__step">
-            <div class="nv-process__visual">
-              <picture><source srcset="assets/Module/Ablauf/daten_prüfen1.webp" type="image/webp" /><img
-                class="nv-process__module"
-                src="assets/Module/Ablauf/daten_prüfen1.png"
-                alt="Daten prüfen"
-                aria-hidden="true"
-              loading="eager" decoding="async" width="658" height="595" /></picture><img
-                class="nv-process__base"
-                src="assets/Module/sockel.png"
-                alt=""
-                aria-hidden="true"
-              loading="eager" decoding="async" width="1067" height="759" />
-            </div>
-            <h3>Daten prüfen</h3>
-          </li>
-          <li class="nv-process__step">
-            <div class="nv-process__visual">
-              <picture><source srcset="assets/Module/Ablauf/Prozesse_planen.webp" type="image/webp" /><img
-                class="nv-process__module"
-                src="assets/Module/Ablauf/Prozesse_planen.png"
-                alt="Prozess modellieren"
-                aria-hidden="true"
-              loading="eager" decoding="async" width="506" height="673" /></picture><img
-                class="nv-process__base"
-                src="assets/Module/sockel.png"
-                alt=""
-                aria-hidden="true"
-              loading="eager" decoding="async" width="1067" height="759" />
-            </div>
-            <h3>Prozess modellieren</h3>
-          </li>
-          <li class="nv-process__step">
-            <div class="nv-process__visual">
-              <picture><source srcset="assets/Module/Ablauf/lösung_wählen.webp" type="image/webp" /><img
-                class="nv-process__module"
-                src="assets/Module/Ablauf/lösung_wählen.png"
-                alt="Lösung auswählen"
-                aria-hidden="true"
-              loading="eager" decoding="async" width="620" height="507" /></picture><img
-                class="nv-process__base"
-                src="assets/Module/sockel.png"
-                alt=""
-                aria-hidden="true"
-              loading="eager" decoding="async" width="1067" height="759" />
-            </div>
-            <h3>Lösung auswählen</h3>
-          </li>
-          <li class="nv-process__step">
-            <div class="nv-process__visual">
-              <img
-                class="nv-process__module"
-                src="assets/Module/Ablauf/umsetzung_struturieren.png"
-                alt="Umsetzung strukturieren"
-                aria-hidden="true"
-              loading="eager" decoding="async" width="594" height="635" /><img
-                class="nv-process__base"
-                src="assets/Module/sockel.png"
-                alt=""
-                aria-hidden="true"
-              loading="eager" decoding="async" width="1067" height="759" />
-            </div>
-            <h3>Umsetzung strukturieren</h3>
-          </li>
-        </ol>
-        <div class="nv-process__actions">
-          <a class="hero-cta" href="analyse.html" aria-label="Kostenlose Potenzialanalyse starten">
-            <span class="golden-button">
-              <span class="golden-text">Kostenlose Potenzialanalyse</span>
-            </span>
-          </a>
-          <a class="hero-cta hero-cta--outline" href="https://calendly.com/d4sd1ng/30min" target="_blank" rel="noopener" aria-label="Erstgespräch vereinbaren">
-            <span class="golden-button">
-              <svg class="nv-calendly-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#nv-calendly-mark"></use></svg>
-              <span class="golden-text">Erstgespräch vereinbaren</span>
-            </span>
-          </a>
-        </div>
-      
-      </div>
-    </section>
-
-<section class="nv-contact" id="kontakt" aria-labelledby="kontakt-title">
-      <div class="nv-contact__inner">
-        <header class="nv-contact__head">
-          <p class="nv-contact__kicker">Kontakt</p>
-          <h2 class="nv-contact__title" id="kontakt-title">
-            Lassen Sie uns über Ihren nächsten Schritt sprechen
-          </h2>
-          <p class="nv-contact__subtitle">
-            Direkter Draht statt Formularschleife.
-          </p>
-          <p class="nv-contact__intro">
-            Ob erste Orientierung oder konkrete Projektidee: In einem
-            unverbindlichen Gespräch klären wir, worum es geht, welche
-            Voraussetzungen bereits vorhanden sind und welcher nächste Schritt
-            sinnvoll ist.
-          </p>
-        </header>
-        <div class="nv-contact__grid">
-          <article class="nv-contact__portrait">
-            <figure class="nv-contact__portrait-frame">
-              <picture>
-                <source srcset="assets/images/contact.png" type="image/png" />
-                <img
-                class="nv-contact__portrait-image"
-                src="assets/images/contact.png"
-                alt="Portrait von Tino Schneider"
-                loading="eager" decoding="async" width="342" height="456" />
-              </picture>
-            </figure>
-            <h3>Tino Schneider</h3>
-            <p>Nurovelle</p>
-            <div class="nv-contact__socials" aria-label="Social Media">
-              <span class="nv-contact__social" role="img" aria-label="LinkedIn">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.4 8.65 22 10.9 22 14.2V21h-4v-6c0-1.43-.03-3.27-2-3.27-2 0-2.3 1.56-2.3 3.17V21H9z"/></svg>
-              </span>
-              <span class="nv-contact__social" role="img" aria-label="YouTube">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12s0-3.2-.4-4.7a2.5 2.5 0 0 0-1.75-1.75C19.3 5.2 12 5.2 12 5.2s-7.3 0-8.85.35A2.5 2.5 0 0 0 1.4 7.3C1 8.8 1 12 1 12s0 3.2.4 4.7a2.5 2.5 0 0 0 1.75 1.75C4.7 18.8 12 18.8 12 18.8s7.3 0 8.85-.35A2.5 2.5 0 0 0 22.6 16.7C23 15.2 23 12 23 12zM9.75 15.02V8.98L15.5 12z"/></svg>
-              </span>
-              <span class="nv-contact__social" role="img" aria-label="Instagram">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.42.56.22.96.48 1.38.9.42.42.68.82.9 1.38.17.42.37 1.06.42 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.42 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.17-1.06.37-2.23.42-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.42a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.17-.42-.37-1.06-.42-2.23C2.21 15.58 2.2 15.2 2.2 12s.01-3.58.07-4.85c.05-1.17.25-1.8.42-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.17 1.06-.37 2.23-.42C8.42 2.21 8.8 2.2 12 2.2zm0 3.05A6.75 6.75 0 1 0 18.75 12 6.75 6.75 0 0 0 12 5.25zm0 11.13A4.38 4.38 0 1 1 16.38 12 4.38 4.38 0 0 1 12 16.38zm6.99-11.4a1.58 1.58 0 1 1-1.57-1.58 1.58 1.58 0 0 1 1.57 1.58z"/></svg>
-              </span>
-              <span class="nv-contact__social" role="img" aria-label="GitHub">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.5a10.5 10.5 0 0 0-3.32 20.47c.53.1.72-.23.72-.5v-1.9c-2.93.64-3.55-1.24-3.55-1.24-.48-1.22-1.17-1.55-1.17-1.55-.96-.65.07-.64.07-.64 1.06.08 1.62 1.09 1.62 1.09.94 1.6 2.46 1.14 3.06.87.1-.68.37-1.14.67-1.4-2.34-.27-4.8-1.17-4.8-5.2 0-1.15.4-2.09 1.08-2.83-.1-.27-.47-1.34.1-2.8 0 0 .88-.28 2.88 1.08a10 10 0 0 1 5.24 0c2-1.36 2.88-1.08 2.88-1.08.57 1.46.2 2.53.1 2.8.68.74 1.08 1.68 1.08 2.83 0 4.04-2.47 4.93-4.82 5.19.38.33.72.98.72 1.98v2.93c0 .28.19.61.73.5A10.5 10.5 0 0 0 12 1.5z"/></svg>
-              </span>
-            </div>
-            <ul>
-              <li>
-                <strong>E-Mail</strong
-                ><a class="nv-mail" href="mailto:mail@nurovelle.de">mail@nurovelle.de</a>
-              </li>
-              <li>
-                <strong>Standort</strong><span>Marburg, Deutschland</span>
-              </li>
-            </ul>
-          </article>
-          <article class="nv-contact__card">
-            <h3>Unverbindliches Erstgespräch</h3>
-            <p>
-              Sie möchten einen Prozess prüfen, eine konkrete KI-Idee einordnen
-              oder herausfinden, welche Lösung zu Ihrer Ausgangslage passt?
-            </p>
-            <p>
-              Wir besprechen den aktuellen Stand, die wichtigsten Anforderungen
-              und mögliche nächste Schritte – klar, strukturiert und ohne
-              Verkaufsdruck.
-            </p>
-            <a class="hero-cta nv-contact__cta" href="https://calendly.com/d4sd1ng/30min" target="_blank" rel="noopener">
-              <span class="golden-button">
-                <svg class="nv-calendly-icon" aria-hidden="true">
-                  <use href="#nv-calendly-mark"></use>
-                </svg>
-                <span class="golden-text">Erstgespräch vereinbaren</span>
-              </span>
-            </a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-
-<section
-      class="section downloads-section"
-      id="downloads"
-      aria-labelledby="downloads-title"
-    >
-      <div class="section-inner">
-        <div class="section-head">
-          <div class="kicker">WISSEN FÜR DIE PRAXIS</div>
-          <h2 class="section-title" id="downloads-title">
-            Downloads für Ihre <span class="gold">KI-Projekte</span>
-          </h2>
-          <p class="downloads-section__subtitle">
-            Drei Dokumente zum Mitnehmen, ein Tool zum direkten Ausfüllen.
-          </p>
-          <p class="section-text">
-            Praxisnahe Guides, Checklisten und Vorlagen unterstützen Sie bei der
-            Bewertung und Umsetzung von KI- und Automatisierungspotenzialen.
-          </p>
-
-        </div>
-
-        <div class="download-display">
-          <div class="download-display__header">
-            <span>NUROVELLE DOWNLOAD-BIBLIOTHEK</span><span>3 DOKUMENTE · 1 TOOL</span>
-          </div>
-          <div class="download-display__grid">
-            <article class="download-item">
-              <div class="download-item__type">
-                <picture><source srcset="assets/dokument_icons/pdf.webp" type="image/webp" /><img
-                  src="assets/dokument_icons/pdf.png"
-                  alt="PDF-Dokument"
-                  aria-hidden="true"
-                loading="lazy" decoding="async" width="500" height="500" /></picture>
-              </div>
-              <div class="download-item__content">
-                <h3>Case Study KI-Automatisierung</h3>
-                <p>Ausgangslage, Lösungsweg und Ergebnisse eines KI-Projekts.</p>
-              </div>
-              <a
-                class="download-button"
-                data-available="true"
-                href="assets/downloads/CASE_STUDY_KI_AUTOMATISIERUNG_NUROVELLE_FINAL.pdf"
-                download
-                ><span class="download-button__idle"
-                  >Download</span
-                ><span class="download-button__success"
-                  >Danke – Download startet</span
-                ><span class="download-button__error"
-                  >Download fehlgeschlagen – erneut versuchen</span
-                ></a
-              >
-            </article>
-
-            <article class="download-item">
-              <div class="download-item__type">
-                <picture><source srcset="assets/dokument_icons/pdf.webp" type="image/webp" /><img
-                  src="assets/dokument_icons/pdf.png"
-                  alt="PDF-Dokument"
-                  aria-hidden="true"
-                loading="lazy" decoding="async" width="500" height="500" /></picture>
-              </div>
-              <div class="download-item__content">
-                <h3>ROI-Guide für KI-Automatisierung</h3>
-                <p>Formel, Schnellrechner und Priorisierungsmatrix zur Bewertung von Aufwand, Nutzen und ROI.</p>
-              </div>
-              <a
-                class="download-button"
-                data-available="true"
-                href="assets/downloads/ROI_GUIDE_KI_AUTOMATISIERUNG_NUROVELLE_Formatvorlagen_FINAL.pdf"
-                download
-                ><span class="download-button__idle"
-                  >Download</span
-                ><span class="download-button__success"
-                  >Danke – Download startet</span
-                ><span class="download-button__error"
-                  >Download fehlgeschlagen – erneut versuchen</span
-                ></a
-              >
-            </article>
-
-            <article class="download-item">
-              <div class="download-item__type">
-                <picture><source srcset="assets/dokument_icons/pdf.webp" type="image/webp" /><img
-                  src="assets/dokument_icons/pdf.png"
-                  alt="PDF-Dokument"
-                  aria-hidden="true"
-                loading="lazy" decoding="async" width="500" height="500" /></picture>
-              </div>
-              <div class="download-item__content">
-                <h3>Prompt Guide</h3>
-                <p>Praxistaugliche Prompts für präzisere KI-Ergebnisse.</p>
-              </div>
-              <a
-                class="download-button"
-                data-available="false"
-                href="assets/downloads/prompt_guide.pdf"
-                download
-                ><span class="download-button__idle"
-                  >Download</span
-                ><span class="download-button__success"
-                  >Danke – Download startet</span
-                ><span class="download-button__error"
-                  >Download fehlgeschlagen – erneut versuchen</span
-                ></a
-              >
-            </article>
-
-            <article class="download-item">
-              <div class="download-item__type">
-                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-                  <rect x="6" y="3" width="20" height="26" rx="2.4" stroke="currentColor" stroke-width="1.6"/>
-                  <path d="M11 3.5h10v3a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 11 6.5v-3Z" fill="currentColor" opacity="0.35"/>
-                  <path d="M10.5 14l2 2 3.5-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-                  <path d="M17.5 14.5h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-                  <path d="M10.5 20.5l2 2 3.5-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-                  <path d="M17.5 21h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-                </svg>
-              </div>
-              <div class="download-item__content">
-                <h3>Checkliste KI-Potenziale</h3>
-                <p>5 Bereiche, 50 Prüfpunkte – direkt online ausfüllen und sofort auswerten.</p>
-              </div>
-              <button
-                type="button"
-                class="nv-checklist-open"
-                id="nvChecklistOpen"
-                aria-haspopup="dialog"
-                aria-controls="nvChecklistOverlay"
-                >Jetzt ausfüllen</button
-              >
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-<div class="nv-checklist-overlay" id="nvChecklistOverlay" hidden>
-  <div class="nv-checklist-overlay__backdrop" data-nv-checklist-close></div>
-  <div class="nv-checklist-modal" role="dialog" aria-modal="true" aria-labelledby="nvChecklistTitle">
-    <button type="button" class="nv-checklist-modal__close" data-nv-checklist-close aria-label="Schließen">&times;</button>
-    <div class="nv-checklist-modal__head">
-      <p class="nv-checklist-modal__kicker">KI-Potenzial-Check</p>
-      <h3 id="nvChecklistTitle">Checkliste KI-Potenziale</h3>
-      <p class="nv-checklist-modal__intro">
-        Kreuzen Sie jede Aussage an, die auf Ihr Unternehmen zutrifft. Die Auswertung
-        aktualisiert sich sofort. Ihre Angaben werden nur lokal in Ihrem Browser
-        gespeichert und nicht übertragen.
-      </p>
-    </div>
-    <div id="nvChecklistBody"></div>
-    <div class="nv-checklist-modal__result">
-      <div class="nv-checklist-result__score">
-        <span class="nv-checklist-result__value" id="nvChecklistScore">0</span>
-        <span class="nv-checklist-result__max">/ 50 Punkte</span>
-      </div>
-      <p class="nv-checklist-result__label" id="nvChecklistLabel">Digitale Grundlagen vorhanden</p>
-      <p class="nv-checklist-result__desc" id="nvChecklistDesc"></p>
-      <ul class="nv-checklist-result__insights" id="nvChecklistInsights"></ul>
-      <a class="nv-checklist-result__cta golden-button" href="analyse.html">
-        <span class="golden-text">Kostenlose KI-Potenzialanalyse starten</span>
-      </a>
-      <p class="nv-checklist-result__note">
-        Richtwert auf Basis Ihrer Angaben – kein verbindliches Ergebnis.
-      </p>
-    </div>
-  </div>
-</div>
-
-<section class="nv-resource-section" id="faq" aria-labelledby="faq-title">
-      <div class="nv-resource-section__inner">
-        <header class="nv-resource-section__head">
-          <p class="nv-resource-section__kicker">HÄUFIGE FRAGEN</p>
-          <h2 class="nv-resource-section__title" id="faq-title">
-            Fragen zu KI-Projekten und Zusammenarbeit
-          </h2>
-          <p class="nv-resource-section__subtitle">
-            Was Kunden vor dem ersten Projekt wissen wollen.
-          </p>
-          <p class="nv-resource-section__intro">
-            Die wichtigsten Fragen zur Potenzialanalyse, Umsetzung und zum
-            Umgang mit Daten.
-          </p>
-        </header>
-        <div class="nv-faq-layout">
-          <div class="nv-faq-grid">
-          <div class="nv-faq-col">
-            <details class="nv-faq-item">
-                          <summary class="golden-button">
-                            Muss ich bereits eine konkrete KI-Idee haben?
-                          </summary>
-                          <p>
-                            Nein. Die Potenzialanalyse eignet sich auch dann, wenn zunächst
-                            nur ein zeitaufwendiger oder fehleranfälliger Prozess bekannt
-                            ist. Gemeinsam wird geprüft, ob KI, Automatisierung, Software
-                            oder eine andere Prozessverbesserung sinnvoll ist.
-                          </p>
-                        </details>
-            <details class="nv-faq-item">
-                          <summary class="golden-button">
-                            Für welche Unternehmen eignet sich das Angebot?
-                          </summary>
-                          <p>
-                            Das Angebot richtet sich an Unternehmen, die wiederkehrende
-                            Abläufe verbessern, Informationen schneller nutzbar machen oder
-                            bestehende Systeme sinnvoll verbinden möchten. Entscheidend ist
-                            nicht die Unternehmensgröße, sondern ein klar abgrenzbarer
-                            Prozess oder konkreter Verbesserungsbedarf.
-                          </p>
-                        </details>
-            <details class="nv-faq-item">
-                          <summary class="golden-button">
-                            Können bestehende Systeme angebunden werden?
-                          </summary>
-                          <p>
-                            Grundsätzlich ja, sofern geeignete Schnittstellen, Datenzugriffe
-                            oder technische Integrationsmöglichkeiten vorhanden sind. Vor
-                            der Umsetzung wird geprüft, welche Systeme beteiligt sind und
-                            welche Anbindung realistisch und sicher möglich ist.
-                          </p>
-                        </details>
-            <details class="nv-faq-item">
-                          <summary class="golden-button">
-                            Wie lange dauert die Umsetzung?
-                          </summary>
-                          <p>
-                            Das hängt vom Umfang, der Datenlage, den beteiligten Systemen
-                            und dem Integrationsaufwand ab. Eine klar abgegrenzte
-                            Automatisierung kann deutlich schneller umgesetzt werden als ein
-                            komplexes System mit mehreren Schnittstellen und
-                            Freigabeprozessen.
-                          </p>
-                        </details>
-          </div>
-          <div class="nv-faq-col">
-            <details class="nv-faq-item">
-                          <summary class="golden-button">
-                            Was wird bei der KI-Potenzialanalyse geprüft?
-                          </summary>
-                          <p>
-                            Geprüft werden der aktuelle Ablauf, beteiligte Systeme und
-                            Datenquellen, manuelle Übergaben, wiederkehrende Aufgaben sowie
-                            der mögliche Nutzen einer technischen Lösung. Daraus entsteht
-                            eine erste Einordnung von Aufwand, Priorität und sinnvollem
-                            nächsten Schritt.
-                          </p>
-                        </details>
-            <details class="nv-faq-item">
-                          <summary class="golden-button">
-                            Entwickelt Nurovelle auch individuelle Lösungen?
-                          </summary>
-                          <p>
-                            Ja. Lösungen werden an den jeweiligen Prozess, die vorhandenen
-                            Systeme und die technischen Anforderungen angepasst. Dazu können
-                            KI-Agenten, Automatisierungen, Wissenssysteme, Schnittstellen
-                            oder individuelle Software gehören.
-                          </p>
-                        </details>
-            <details class="nv-faq-item">
-                          <summary class="golden-button">
-                            Wie läuft ein typisches Projekt ab?
-                          </summary>
-                          <p>
-                            Zu Beginn werden Aufgabe, Ziel, Datenlage und bestehende Abläufe
-                            geklärt. Danach folgen technische Prüfung, Auswahl des passenden
-                            Lösungstyps, Umsetzungsplanung, Entwicklung, Tests und die
-                            kontrollierte Einführung in den bestehenden Prozess.
-                          </p>
-                        </details>
-            <details class="nv-faq-item">
-                          <summary class="golden-button">
-                            Was passiert nach dem Absenden des Formulars?
-                          </summary>
-                          <p>
-                            Die Angaben werden geprüft und strukturiert eingeordnet.
-                            Anschließend erhalten Sie eine erste Rückmeldung zum möglichen
-                            Einsatzbereich, zu offenen Voraussetzungen und zum sinnvollsten
-                            nächsten Schritt. Falls weitere Informationen erforderlich sind,
-                            werden diese gezielt abgefragt.
-                          </p>
-                        </details>
-          </div>
-        </div>
-        </div>
-      </div>
-    </section>
 
 <footer class="footer" id="footer">
       <div class="footer-inner">

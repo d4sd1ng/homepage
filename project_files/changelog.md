@@ -3655,3 +3655,23 @@ Status: in Arbeit
 - Geprüft: gesamte CSS mit PostCSS geparst; alle nicht betroffenen CSS-Selektoren samt Deklarationen und Media-Kontexten unverändert. Sämtliche Skripte und der gesamte HTML-Quelltext außerhalb zweier ergänzter Klassen bytegleich. Rechner in isolierter JavaScript-VM mit DOM-/Canvas-Fixtures geprüft: Initialwerte, Teamgröße, Nullstunden, Datenwahl, Stundensatz, Kennzahlen und Formularübernahme bei normaler Animation und Reduced Motion.
 - Nicht geändert: Hero, Header/Breadcrumbs/Footer, Seitentexte, Paketpreise, bestehende Kfz-Seiten, öffentliche URLs, Assetpfade, Formulare, Consent, APIs und JavaScript. Keine neue Bibliothek, keine neue Farbe, kein neues !important. Keine lokalen Projektdateien bearbeitet, kein Deployment.
 - Offen: tatsächliche visuelle Desktop-/Tablet-/Mobile-Abnahme, Browserkonsole, Tastatur-/Touchprüfung und Screenshot. Die VM-Prüfung ersetzt diese Browserprüfung nicht. Reale Produktoberflächen und Kundenreferenzen werden durch diesen Layoutschritt nicht nachgewiesen.
+
+## 2027-01-01 – Tastaturfokus der Leistungskarten korrigiert
+
+Status: geprüft
+
+- `homepage/index.html`: Öffnungs- und Sichtbarkeitsregeln der `.nv-s7-card` verwenden `:focus-within` statt `:focus-visible`. Dadurch bleibt die Karte beim Wechsel des Tastaturfokus auf den vorhandenen CTA `.nv-s7-card__more` geöffnet. Die fokussierte Karte wird ohne Reveal-Verzögerung sichtbar; der CTA erhält einen Fokusrahmen mit dem bestehenden Gold-Token.
+- Nicht geändert: Kartenstruktur, Texte, Links, Preise, Assets, Grundlayout, JavaScript und Formulare.
+- Geprüft: Originalzustand und Korrektur im isolierten Chromium bei 1440 px, Korrektur zusätzlich bei 390 px: alle zehn auf main vorhandenen verlinkten Karten bleiben beim Tabben sichtbar; Shift+Tab und Enter funktionieren. Keine JavaScript-Seitenfehler und keine fehlenden lokalen Ressourcen in diesen Läufen. HTML/Formulare/Scripts unverändert. Kein Live-Formularversand oder Deployment.
+
+## 2027-01-02 – AP-007: zusammenhängende Startseiten-Vorschau
+
+Status: in Arbeit (Draft-PR zur visuellen Abnahme; kein Deployment)
+
+- Die Entwürfe #134 und #135 sowie die geprüfte Fokuskorrektur #136 in einem Stand zusammengeführt. Alle bisherigen Sektionen, bestehenden Anker, vollständigen Paketkarten/Preise und elf Leistungskarten erhalten. Reihenfolge: Hero/Nutzenleiste → Projektstart mit betrieblichen Problemen → Projektideen → Leistungen → Pakete → Kfz-Beispiel → Prozess → Warum Nurovelle → Downloads → Toolbox → FAQ → Kontakt → Potenzialanalyse → Footer.
+- Hero-H1 aus AP-007 übernommen; Cube, Nutzenleiste, beide Hero-CTAs, Farben, Fonts und Assetpfade bleiben unverändert. Drei typische Probleme in der bestehenden Projektstart-Sektion ergänzt. Wiederholte allgemeine CTAs reduziert: Projektstart hat weiterhin drei Kartenlinks; Leistungen und Prozess behalten den primären Analysepfad.
+- Ergänzende vorhandene Detailseiten Prompt Engineering und Grundlagen der Prozessautomatisierung in den zugehörigen Lösungsgruppen verlinkt; kein neues Leistungsversprechen, keine zusätzlichen Leistungskarten.
+- Neuer Toolbox-Einstieg auf der Startseite: vorhandene SEO-Toolbox mit normalem Gold-CTA (bisheriger Callout aus dem Paketabschnitt hierher verschoben); Business-Toolbox als Entwicklungsstand mit neun Modulen und geplantem Input/Output, ohne erfundene Live-Links. Zwei neue Anker im bestehenden Zusammenarbeit-Menü.
+- Kfz-Demonstration bleibt klar fiktiv. Bestehenden PDF-Download als modellhaftes Szenario gekennzeichnet; PDF-Neufassung und echte Kunden-/Ergebnisnachweise bleiben eigenständige offene Arbeit. Keine neuen Produktivfähigkeiten oder Messwerte behauptet.
+- Nicht geändert: sämtliche Skripte und beide Formulare in index.html, Consent/Honeypot/API-/Lead-/Newsletterlogik, Rechnerwerte, alle Preise und Vergleichsbedingungen, Assets und übrige Seiten außerhalb der aus #134 übernommenen Kfz-Detailseite/CSS/Sitemap. Keine Änderung an main, kein Deployment.
+- Statisch geprüft: CSS-Parser, 17 Skriptblöcke und zwei Formulare bytegleich zur Basis #135, bestehende IDs eindeutig und erhalten, keine neuen fehlenden lokalen Links; Hero-Nutzenleiste, Hero-CTAs, Paket-Grid, alle elf Leistungskarten, Kfz-Teaser, Prozessschritte, Analyse und Checklistenmodal inhaltlich identisch. Browserprüfung: 1440 px, 11/11 Karten mit Tab und Shift+Tab, Gruppen öffnen/schließen per Tastatur, Rechner mit Nullstunden und geänderten Eingaben einschließlich versteckter Formularwerte sowie FAQ geprüft. Weitere Browserbreiten und visuelle Prüfung werden im PR dokumentiert.
